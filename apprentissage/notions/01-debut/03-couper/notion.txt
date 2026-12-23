@@ -1,4 +1,4 @@
-titre: Garder une part pour l'examen final
+titre: Garder une part pour l'essai final
 genre: liens
 
 ressource: Google, cours d'apprentissage automatique, Ensembles de données, généralisation et surapprentissage | https://developers.google.com/machine-learning/crash-course/overfitting?hl=fr | français | cours | CC BY

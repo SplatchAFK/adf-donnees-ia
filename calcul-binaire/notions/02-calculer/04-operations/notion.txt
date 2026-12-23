@@ -1,4 +1,4 @@
-titre: Jouer avec les bits
+titre: Allumer et éteindre des bits
 genre: liens
 
 ressource: Wikilivres, Les circuits de calcul logique et bit à bit | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_de_calcul_logique_et_bit_%C3%A0_bit | français | cours | CC BY-SA

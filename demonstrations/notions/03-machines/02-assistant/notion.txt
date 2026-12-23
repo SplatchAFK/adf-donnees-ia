@@ -1,11 +1,11 @@
 titre: Une machine qui vérifie
 genre: liens
 
-ressource: Wikibooks, The Curry–Howard isomorphism | https://en.wikibooks.org/wiki/Haskell/The_Curry%E2%80%93Howard_isomorphism | anglais | cours | CC BY-SA
+ressource: Wikibooks, The Curry-Howard isomorphism | https://en.wikibooks.org/wiki/Haskell/The_Curry-Howard_isomorphism | anglais | cours | CC BY-SA
 ressource: Wikipédia, Assistant de preuve | https://fr.wikipedia.org/wiki/Assistant_de_preuve | français | article | CC BY-SA
 ressource: Wikipédia, Rocq (logiciel) | https://fr.wikipedia.org/wiki/Rocq_(logiciel) | français | article | CC BY-SA
 ressource: Wikipédia, Théorème des quatre couleurs | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_quatre_couleurs | français | article | CC BY-SA
 ressource: Wikipedia, Proof assistant | https://en.wikipedia.org/wiki/Proof_assistant | anglais | article | CC BY-SA
 ressource: Wikipedia, Lean (proof assistant) | https://en.wikipedia.org/wiki/Lean_(proof_assistant) | anglais | article | CC BY-SA
-ressource: Wikipedia, Curry–Howard correspondence | https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence | anglais | article | CC BY-SA
+ressource: Wikipedia, Curry-Howard correspondence | https://en.wikipedia.org/wiki/Curry-Howard_correspondence | anglais | article | CC BY-SA
 ressource: Wikipedia, Computer-assisted proof | https://en.wikipedia.org/wiki/Computer-assisted_proof | anglais | article | CC BY-SA
