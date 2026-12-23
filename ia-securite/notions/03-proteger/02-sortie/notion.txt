@@ -1,0 +1,10 @@
+titre: Ne pas croire sa réponse
+genre: liens
+
+ressource: OWASP, IA générative, OWASP LLM05: 2025 Improper Output Handling | https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Cross-site scripting | https://fr.wikipedia.org/wiki/Cross-site_scripting | français | article | CC BY-SA
+ressource: Wikipedia, Hallucination (artificial intelligence) | https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence) | anglais | article | CC BY-SA
+ressource: Wikipedia, Improper input validation | https://en.wikipedia.org/wiki/Improper_input_validation | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Authorization Decisions and Output Handling Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Decisions_And_Output_Handling_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Cross Site Scripting Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Input Validation Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html | anglais | référence | CC BY-SA

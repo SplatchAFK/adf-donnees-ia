@@ -1,0 +1,10 @@
+titre: Le protéger
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Securing ai applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/13-securing-ai-applications/README.md | anglais | cours | MIT
+ressource: OWASP, IA générative, LLMRisks Archive | https://genai.owasp.org/llm-top-10/ | anglais | cours | CC BY-SA
+ressource: Wikipedia, Prompt injection | https://en.wikipedia.org/wiki/Prompt_injection | anglais | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, LLM Prompt Injection Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, AI Agent Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html | anglais | référence | CC BY-SA

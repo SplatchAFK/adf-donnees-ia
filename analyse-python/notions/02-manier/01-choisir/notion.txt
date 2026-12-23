@@ -1,0 +1,10 @@
+titre: Choisir lignes et colonnes
+genre: liens
+
+ressource: Data Carpentry, Indexing, Slicing and Subsetting DataFrames in Python | https://datacarpentry.github.io/python-ecology-lesson/03-index-slice-subset.html | anglais | cours | CC BY
+ressource: Documentation de pandas, How do I select a subset of a DataFrame? | https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html | anglais | cours | BSD
+ressource: Documentation de pandas, Indexing and selecting data | https://pandas.pydata.org/docs/user_guide/indexing.html | anglais | cours | BSD
+ressource: Documentation de pandas, Cookbook | https://pandas.pydata.org/docs/user_guide/cookbook.html | anglais | cours | BSD
+ressource: Documentation de pandas, Comparison with SQL | https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sql.html | anglais | cours | BSD
+ressource: Wikipedia, Relational algebra | https://en.wikipedia.org/wiki/Relational_algebra | anglais | article | CC BY-SA
+ressource: Wikipedia, Array slicing | https://en.wikipedia.org/wiki/Array_slicing | anglais | article | CC BY-SA

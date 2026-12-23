@@ -1,0 +1,12 @@
+titre: Jouer avec les bits
+genre: liens
+
+ressource: Wikilivres, Les circuits de calcul logique et bit à bit | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Les_circuits_de_calcul_logique_et_bit_%C3%A0_bit | français | cours | CC BY-SA
+ressource: CP-Algorithms, Bit manipulation | https://cp-algorithms.com/algebra/bit-manipulation.html | anglais | cours | CC BY-SA
+ressource: Exercism, Poignée de main secrète | https://exercism.org/fr/tracks/python/exercises/secret-handshake | français | exercice | MIT
+ressource: Exercism, Allergies | https://exercism.org/fr/tracks/python/exercises/allergies | français | exercice | MIT
+ressource: Rosetta Code, Bitwise operations | https://rosettacode.org/wiki/Bitwise_operations | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Population count | https://rosettacode.org/wiki/Population_count | anglais | exemples | GNU FDL
+ressource: Wikipédia, Opération bit à bit | https://fr.wikipedia.org/wiki/Op%C3%A9ration_bit_%C3%A0_bit | français | article | CC BY-SA
+ressource: Wikipédia, Masquage | https://fr.wikipedia.org/wiki/Masquage | français | article | CC BY-SA
+ressource: Wikipedia, Bitwise operation | https://en.wikipedia.org/wiki/Bitwise_operation | anglais | article | CC BY-SA

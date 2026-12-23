@@ -1,0 +1,11 @@
+titre: Relier deux tables
+genre: liens
+
+ressource: Software Carpentry, Combining Data | https://swcarpentry.github.io/sql-novice-survey/07-join.html | anglais | cours | CC BY
+ressource: Data Carpentry, Combining Data With Joins | https://datacarpentry.github.io/sql-ecology-lesson/03-sql-joins.html | anglais | cours | CC BY
+ressource: Wikibooks, SELECT: Join Operation | https://en.wikibooks.org/wiki/Structured_Query_Language/SELECT:_Join_Operation | anglais | cours | CC BY-SA
+ressource: SQL Murder Mystery, une enquête à résoudre en SQL | https://github.com/NUKnightLab/sql-mysteries | anglais | exercice | MIT
+ressource: Rosetta Code, Merge and aggregate datasets | https://rosettacode.org/wiki/Merge_and_aggregate_datasets | anglais | exemples | GNU FDL
+ressource: Wikipédia, Jointure (informatique) | https://fr.wikipedia.org/wiki/Jointure_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Clé étrangère | https://fr.wikipedia.org/wiki/Cl%C3%A9_%C3%A9trang%C3%A8re | français | article | CC BY-SA
+ressource: Wikipedia, Join (SQL) | https://en.wikipedia.org/wiki/Join_(SQL) | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Le cas des visages
+genre: liens
+
+ressource: Programming Historian, Facial Recognition in Historical Photographs with Artificial Intelligence in Python | https://programminghistorian.org/en/lessons/facial-recognition-ai-python | anglais | cours | CC BY
+ressource: Exposing the Invisible, the kit, The Making of an Anti-biometric Mass Surveillance Campaign | https://kit.exposingtheinvisible.org/en/anti-biometric.html | anglais | cours | CC BY-SA
+ressource: Microsoft, ML for Beginners, Fairness | https://github.com/microsoft/ML-For-Beginners/blob/main/1-Introduction/3-fairness/README.md | anglais | cours | MIT
+ressource: Wikipédia, Système de reconnaissance faciale | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_reconnaissance_faciale | français | article | CC BY-SA
+ressource: Wikipédia, Biométrie | https://fr.wikipedia.org/wiki/Biom%C3%A9trie | français | article | CC BY-SA
+ressource: Wikipedia, Facial recognition system | https://en.wikipedia.org/wiki/Facial_recognition_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Clearview AI | https://en.wikipedia.org/wiki/Clearview_AI | anglais | article | CC BY-SA

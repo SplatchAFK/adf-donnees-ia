@@ -1,0 +1,9 @@
+id: donnees-ouvertes
+genre: cursus
+nom: Les données ouvertes
+description: Des milliers de fichiers publics, prêts à être utilisés.
+version: 0.1.0
+base: 0.1.0
+groupe: trouver | Trouver
+groupe: utiliser | Utiliser
+groupe: rendre | Rendre

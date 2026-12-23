@@ -1,0 +1,12 @@
+titre: Dans quel ordre calculer
+genre: liens
+
+ressource: Wikibooks, Chapter 1/Order of Operations | https://en.wikibooks.org/wiki/Algebra/Chapter_1/Order_of_Operations | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 1/Arithmetic | https://en.wikibooks.org/wiki/Algebra/Chapter_1/Arithmetic | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Arithmetic evaluation | https://rosettacode.org/wiki/Arithmetic_evaluation | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Operator precedence | https://rosettacode.org/wiki/Operator_precedence | anglais | exemples | GNU FDL
+ressource: Wikipédia, Ordre des opérations | https://fr.wikipedia.org/wiki/Ordre_des_op%C3%A9rations | français | article | CC BY-SA
+ressource: Wikipédia, Distributivité | https://fr.wikipedia.org/wiki/Distributivit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Parenthèse | https://fr.wikipedia.org/wiki/Parenth%C3%A8se | français | article | CC BY-SA
+ressource: Wikipedia, Order of operations | https://en.wikipedia.org/wiki/Order_of_operations | anglais | article | CC BY-SA
+ressource: Wikipedia, Distributive property | https://en.wikipedia.org/wiki/Distributive_property | anglais | article | CC BY-SA

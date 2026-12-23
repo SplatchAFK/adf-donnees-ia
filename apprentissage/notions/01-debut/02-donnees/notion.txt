@@ -1,0 +1,10 @@
+titre: Préparer les données
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Travailler avec des données numériques | https://developers.google.com/machine-learning/crash-course/numerical-data?hl=fr | français | cours | CC BY
+ressource: Google, cours d'apprentissage automatique, Travailler avec des données catégorielles | https://developers.google.com/machine-learning/crash-course/categorical-data?hl=fr | français | cours | CC BY
+ressource: MOOC scikit-learn, Inria, First model with scikit-learn | https://inria.github.io/scikit-learn-mooc/python_scripts/02_numerical_pipeline_introduction.html | anglais | cours | CC BY
+ressource: Microsoft, ML for Beginners, Data | https://github.com/microsoft/ML-For-Beginners/blob/main/2-Regression/2-Data/README.md | anglais | cours | MIT
+ressource: Wikipedia, Feature engineering | https://en.wikipedia.org/wiki/Feature_engineering | anglais | article | CC BY-SA
+ressource: Wikipedia, Feature scaling | https://en.wikipedia.org/wiki/Feature_scaling | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Preprocessing data | https://scikit-learn.org/stable/modules/preprocessing.html | anglais | référence | BSD

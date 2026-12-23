@@ -1,0 +1,11 @@
+titre: Des résultats étranges
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Stats and probability | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/04-stats-and-probability/README.md | anglais | cours | MIT
+ressource: Wikipédia, Paradoxe de Simpson | https://fr.wikipedia.org/wiki/Paradoxe_de_Simpson | français | article | CC BY-SA
+ressource: Wikipédia, Biais des survivants | https://fr.wikipedia.org/wiki/Biais_des_survivants | français | article | CC BY-SA
+ressource: Wikipédia, Régression vers la moyenne | https://fr.wikipedia.org/wiki/R%C3%A9gression_vers_la_moyenne | français | article | CC BY-SA
+ressource: Wikipedia, Simpson's paradox | https://en.wikipedia.org/wiki/Simpson's_paradox | anglais | article | CC BY-SA
+ressource: Wikipedia, Survivorship bias | https://en.wikipedia.org/wiki/Survivorship_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Regression toward the mean | https://en.wikipedia.org/wiki/Regression_toward_the_mean | anglais | article | CC BY-SA
+ressource: Wikipedia, Berkson's paradox | https://en.wikipedia.org/wiki/Berkson's_paradox | anglais | article | CC BY-SA

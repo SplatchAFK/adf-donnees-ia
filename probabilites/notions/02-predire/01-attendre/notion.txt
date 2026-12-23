@@ -1,0 +1,10 @@
+titre: Ce qu'on peut espérer
+genre: liens
+
+ressource: Wikiversité, Définitions | https://fr.wikiversity.org/wiki/Variables_al%C3%A9atoires_discr%C3%A8tes/D%C3%A9finitions | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Autour de la loi uniforme | https://fr.wikiversity.org/wiki/Variables_al%C3%A9atoires_discr%C3%A8tes/Exercices/Autour_de_la_loi_uniforme | français | exercice | CC BY-SA
+ressource: Wikipédia, Espérance mathématique | https://fr.wikipedia.org/wiki/Esp%C3%A9rance_math%C3%A9matique | français | article | CC BY-SA
+ressource: Wikipédia, Variable aléatoire | https://fr.wikipedia.org/wiki/Variable_al%C3%A9atoire | français | article | CC BY-SA
+ressource: Wikipédia, Variance (mathématiques) | https://fr.wikipedia.org/wiki/Variance_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipedia, Expected value | https://en.wikipedia.org/wiki/Expected_value | anglais | article | CC BY-SA
+ressource: Wikipedia, Random variable | https://en.wikipedia.org/wiki/Random_variable | anglais | article | CC BY-SA

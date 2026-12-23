@@ -1,0 +1,10 @@
+titre: Les grandes familles
+genre: liens
+
+ressource: Zeste de Savoir, La notion de complexité | https://zestedesavoir.com/tutoriels/621/algorithmique-pour-lapprenti-programmeur/399_presentation-de-la-notion-de-complexite-algorithmique/2020_la-notion-de-complexite/ | français | cours | CC BY-SA
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/python/exercises/grains | français | exercice | MIT
+ressource: Rosetta Code, Binary search | https://rosettacode.org/wiki/Binary_search | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Towers of Hanoi | https://rosettacode.org/wiki/Towers_of_Hanoi | anglais | exemples | GNU FDL
+ressource: Wikipédia, Complexité en temps | https://fr.wikipedia.org/wiki/Complexit%C3%A9_en_temps | français | article | CC BY-SA
+ressource: Wikipedia, Time complexity | https://en.wikipedia.org/wiki/Time_complexity | anglais | article | CC BY-SA
+ressource: Wikipedia, Exponential growth | https://en.wikipedia.org/wiki/Exponential_growth | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Un rapport qui se refait seul
+genre: liens
+
+ressource: Wikilivres, Communication | https://fr.wikibooks.org/wiki/Programmer_en_R/Communication | français | cours | CC BY-SA
+ressource: Software Carpentry, Producing Reports With knitr | https://swcarpentry.github.io/r-novice-gapminder/14-knitr-markdown.html | anglais | cours | CC BY
+ressource: Wikibooks, Publication quality output | https://en.wikibooks.org/wiki/R_Programming/Publication_quality_output | anglais | cours | CC BY-SA
+ressource: Programming Historian, Making an Interactive Web Application with R and Shiny | https://programminghistorian.org/en/lessons/shiny-leaflet-newspaper-map-tutorial | anglais | cours | CC BY
+ressource: Wikipédia, Programmation lettrée | https://fr.wikipedia.org/wiki/Programmation_lettr%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Knitr | https://en.wikipedia.org/wiki/Knitr | anglais | article | CC BY-SA
+ressource: Wikipedia, Literate programming | https://en.wikipedia.org/wiki/Literate_programming | anglais | article | CC BY-SA
+ressource: Wikipedia, Reproducibility | https://en.wikipedia.org/wiki/Reproducibility | anglais | article | CC BY-SA

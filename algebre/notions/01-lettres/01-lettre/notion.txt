@@ -1,0 +1,9 @@
+titre: Une lettre pour un nombre
+genre: liens
+
+ressource: Wikibooks, Chapter 2/Formulas | https://en.wikibooks.org/wiki/Algebra/Chapter_2/Formulas | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 3/Literal Equations | https://en.wikibooks.org/wiki/Algebra/Chapter_3/Literal_Equations | anglais | cours | CC BY-SA
+ressource: Wikipédia, Algèbre | https://fr.wikipedia.org/wiki/Alg%C3%A8bre | français | article | CC BY-SA
+ressource: Wikipédia, Inconnue (mathématiques) | https://fr.wikipedia.org/wiki/Inconnue_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipedia, Variable (mathematics) | https://en.wikipedia.org/wiki/Variable_(mathematics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Elementary algebra | https://en.wikipedia.org/wiki/Elementary_algebra | anglais | article | CC BY-SA

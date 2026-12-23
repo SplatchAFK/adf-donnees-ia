@@ -1,0 +1,10 @@
+titre: Une équation simple
+genre: liens
+
+ressource: Wikibooks, Chapter 3/Solving Equations | https://en.wikibooks.org/wiki/Algebra/Chapter_3/Solving_Equations | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 3/Exercises | https://en.wikibooks.org/wiki/Algebra/Chapter_3/Exercises | anglais | exercice | CC BY-SA
+ressource: Wikipédia, Équation | https://fr.wikipedia.org/wiki/%C3%89quation | français | article | CC BY-SA
+ressource: Wikipédia, Équation du premier degré | https://fr.wikipedia.org/wiki/%C3%89quation_du_premier_degr%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Inéquation | https://fr.wikipedia.org/wiki/In%C3%A9quation | français | article | CC BY-SA
+ressource: Wikipedia, Linear equation | https://en.wikipedia.org/wiki/Linear_equation | anglais | article | CC BY-SA
+ressource: Wikipedia, Equation solving | https://en.wikipedia.org/wiki/Equation_solving | anglais | article | CC BY-SA

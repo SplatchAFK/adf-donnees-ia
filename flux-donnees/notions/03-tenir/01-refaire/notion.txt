@@ -1,0 +1,11 @@
+titre: Relancer sans tout doubler
+genre: liens
+
+ressource: Documentation d'Apache Airflow, Best Practices | https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html | anglais | cours | Apache 2.0
+ressource: School of SRE, Fault Tolerance | https://linkedin.github.io/school-of-sre/level101/systems_design/fault-tolerance/ | anglais | cours | CC BY
+ressource: Wikipédia, Idempotence | https://fr.wikipedia.org/wiki/Idempotence | français | article | CC BY-SA
+ressource: Wikipedia, Idempotence | https://en.wikipedia.org/wiki/Idempotence | anglais | article | CC BY-SA
+ressource: Wikipedia, Fault tolerance | https://en.wikipedia.org/wiki/Fault_tolerance | anglais | article | CC BY-SA
+ressource: Wikipedia, Exponential backoff | https://en.wikipedia.org/wiki/Exponential_backoff | anglais | article | CC BY-SA
+ressource: Wikipedia, Application checkpointing | https://en.wikipedia.org/wiki/Application_checkpointing | anglais | article | CC BY-SA
+ressource: Wikipedia, Data consistency | https://en.wikipedia.org/wiki/Data_consistency | anglais | article | CC BY-SA

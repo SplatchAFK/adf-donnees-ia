@@ -1,0 +1,9 @@
+id: statistiques
+genre: cursus
+nom: Les statistiques
+description: Savoir ce qu'un chiffre dit, et ce qu'il ne dit pas.
+version: 0.1.0
+base: 0.1.0
+groupe: resumer | Résumer
+groupe: conclure | Conclure
+groupe: pieges | Les pièges

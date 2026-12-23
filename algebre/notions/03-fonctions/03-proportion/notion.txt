@@ -1,0 +1,11 @@
+titre: Proportions et pourcentages
+genre: liens
+
+ressource: Wikibooks, Chapter 3/Percent | https://en.wikibooks.org/wiki/Algebra/Chapter_3/Percent | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 3/Ratios | https://en.wikibooks.org/wiki/Algebra/Chapter_3/Ratios | anglais | cours | CC BY-SA
+ressource: Wikipédia, Proportionnalité | https://fr.wikipedia.org/wiki/Proportionnalit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Pourcentage | https://fr.wikipedia.org/wiki/Pourcentage | français | article | CC BY-SA
+ressource: Wikipédia, Règle de trois | https://fr.wikipedia.org/wiki/R%C3%A8gle_de_trois | français | article | CC BY-SA
+ressource: Wikipedia, Percentage | https://en.wikipedia.org/wiki/Percentage | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross-multiplication | https://en.wikipedia.org/wiki/Cross-multiplication | anglais | article | CC BY-SA
+ressource: Wikipedia, Ratio | https://en.wikipedia.org/wiki/Ratio | anglais | article | CC BY-SA

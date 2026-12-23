@@ -1,0 +1,11 @@
+titre: Tout, ou rien
+genre: liens
+
+ressource: Wikibooks, Transactions | https://en.wikibooks.org/wiki/Structured_Query_Language/Transactions | anglais | cours | CC BY-SA
+ressource: Wikibooks, COMMIT and ROLLBACK | https://en.wikibooks.org/wiki/Structured_Query_Language/COMMIT_and_ROLLBACK | anglais | cours | CC BY-SA
+ressource: Wikipédia, Transaction informatique | https://fr.wikipedia.org/wiki/Transaction_informatique | français | article | CC BY-SA
+ressource: Wikipédia, Propriétés ACID | https://fr.wikipedia.org/wiki/Propri%C3%A9t%C3%A9s_ACID | français | article | CC BY-SA
+ressource: Wikipedia, ACID | https://en.wikipedia.org/wiki/ACID | anglais | article | CC BY-SA
+ressource: Wikipedia, Database transaction | https://en.wikipedia.org/wiki/Database_transaction | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, Transaction | https://sqlite.org/lang_transaction.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, Atomic Commit In SQLite | https://sqlite.org/atomiccommit.html | anglais | référence | domaine public

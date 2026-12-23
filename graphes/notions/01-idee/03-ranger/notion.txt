@@ -1,0 +1,10 @@
+titre: Le ranger en mémoire
+genre: liens
+
+ressource: Wikibooks, Graphs | https://en.wikibooks.org/wiki/Data_Structures/Graphs | anglais | cours | CC BY-SA
+ressource: Exercism, Dominos | https://exercism.org/fr/tracks/python/exercises/dominoes | français | exercice | MIT
+ressource: JavaScript Algorithms, Graph | https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/graph | anglais | exemples | MIT
+ressource: Wikipédia, Liste d'adjacence | https://fr.wikipedia.org/wiki/Liste_d'adjacence | français | article | CC BY-SA
+ressource: Wikipédia, Matrice d'adjacence | https://fr.wikipedia.org/wiki/Matrice_d'adjacence | français | article | CC BY-SA
+ressource: Wikipedia, Adjacency list | https://en.wikipedia.org/wiki/Adjacency_list | anglais | article | CC BY-SA
+ressource: Wikipedia, Adjacency matrix | https://en.wikipedia.org/wiki/Adjacency_matrix | anglais | article | CC BY-SA

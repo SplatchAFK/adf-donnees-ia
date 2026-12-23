@@ -1,0 +1,9 @@
+titre: Des cas réels
+genre: liens
+
+ressource: Exposing the Invisible, the kit, The Making of an Anti-biometric Mass Surveillance Campaign | https://kit.exposingtheinvisible.org/en/anti-biometric.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Biais algorithmique | https://fr.wikipedia.org/wiki/Biais_algorithmique | français | article | CC BY-SA
+ressource: Wikipedia, COMPAS (software) | https://en.wikipedia.org/wiki/COMPAS_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Dutch childcare benefits scandal | https://en.wikipedia.org/wiki/Dutch_childcare_benefits_scandal | anglais | article | CC BY-SA
+ressource: Wikipedia, Predictive policing | https://en.wikipedia.org/wiki/Predictive_policing | anglais | article | CC BY-SA
+ressource: Wikipedia, Weapons of Math Destruction | https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction | anglais | article | CC BY-SA

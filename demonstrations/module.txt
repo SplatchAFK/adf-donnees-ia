@@ -1,0 +1,9 @@
+id: demonstrations
+genre: cursus
+nom: Prouver
+description: Convaincre sans laisser de place au doute.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: methodes | Les méthodes
+groupe: machines | Avec les machines

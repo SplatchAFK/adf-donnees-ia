@@ -1,0 +1,10 @@
+titre: Ne rien écrire deux fois
+genre: liens
+
+ressource: Software Carpentry, Data Hygiene | https://swcarpentry.github.io/sql-novice-survey/08-hygiene.html | anglais | cours | CC BY
+ressource: Wikipédia, Forme normale (bases de données relationnelles) | https://fr.wikipedia.org/wiki/Forme_normale_(bases_de_donn%C3%A9es_relationnelles) | français | article | CC BY-SA
+ressource: Wikipedia, Database normalization | https://en.wikipedia.org/wiki/Database_normalization | anglais | article | CC BY-SA
+ressource: Wikipedia, Third normal form | https://en.wikipedia.org/wiki/Third_normal_form | anglais | article | CC BY-SA
+ressource: Wikipedia, Denormalization | https://en.wikipedia.org/wiki/Denormalization | anglais | article | CC BY-SA
+ressource: Wikipedia, Functional dependency | https://en.wikipedia.org/wiki/Functional_dependency | anglais | article | CC BY-SA
+ressource: Wikipedia, Data redundancy | https://en.wikipedia.org/wiki/Data_redundancy | anglais | article | CC BY-SA

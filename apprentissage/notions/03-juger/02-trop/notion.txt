@@ -1,0 +1,10 @@
+titre: Il a trop appris par cœur
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Ensembles de données, généralisation et surapprentissage | https://developers.google.com/machine-learning/crash-course/overfitting?hl=fr | français | cours | CC BY
+ressource: Dive into Deep Learning, Generalization | https://d2l.ai/chapter_linear-regression/generalization.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Surapprentissage | https://fr.wikipedia.org/wiki/Surapprentissage | français | article | CC BY-SA
+ressource: Wikipedia, Overfitting | https://en.wikipedia.org/wiki/Overfitting | anglais | article | CC BY-SA
+ressource: Wikipedia, Bias–variance tradeoff | https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff | anglais | article | CC BY-SA
+ressource: Wikipedia, Regularization (mathematics) | https://en.wikipedia.org/wiki/Regularization_(mathematics) | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Validation curves: plotting scores to evaluate models | https://scikit-learn.org/stable/modules/learning_curve.html | anglais | référence | BSD

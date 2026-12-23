@@ -1,0 +1,9 @@
+titre: Ce qui peut être attaqué
+genre: liens
+
+ressource: OWASP, IA générative, LLMRisks Archive | https://genai.owasp.org/llm-top-10/ | anglais | cours | CC BY-SA
+ressource: Microsoft, Generative AI for Beginners, Securing ai applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/13-securing-ai-applications/README.md | anglais | cours | MIT
+ressource: Wikipedia, Adversarial machine learning | https://en.wikipedia.org/wiki/Adversarial_machine_learning | anglais | article | CC BY-SA
+ressource: Wikipedia, AI safety | https://en.wikipedia.org/wiki/AI_safety | anglais | article | CC BY-SA
+ressource: Wikipedia, Attack surface | https://en.wikipedia.org/wiki/Attack_surface | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Secure AI/ML Model Ops Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.html | anglais | référence | CC BY-SA

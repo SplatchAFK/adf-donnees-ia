@@ -1,0 +1,11 @@
+titre: Les trouver vite
+genre: liens
+
+ressource: Wikiversité, Annexe/Crible d'Ératosthène | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Annexe/Crible_d'%C3%89ratosth%C3%A8ne | français | cours | CC BY-SA
+ressource: CP-Algorithms, Sieve of Eratosthenes | https://cp-algorithms.com/algebra/sieve-of-eratosthenes.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Primality tests | https://cp-algorithms.com/algebra/primality_tests.html | anglais | cours | CC BY-SA
+ressource: Exercism, Crible | https://exercism.org/fr/tracks/python/exercises/sieve | français | exercice | MIT
+ressource: Rosetta Code, Sieve of Eratosthenes | https://rosettacode.org/wiki/Sieve_of_Eratosthenes | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Miller-Rabin primality test | https://rosettacode.org/wiki/Miller-Rabin_primality_test | anglais | exemples | GNU FDL
+ressource: Wikipédia, Crible d'Ératosthène | https://fr.wikipedia.org/wiki/Crible_d'%C3%89ratosth%C3%A8ne | français | article | CC BY-SA
+ressource: Wikipedia, Sieve of Eratosthenes | https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes | anglais | article | CC BY-SA

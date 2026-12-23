@@ -1,0 +1,11 @@
+titre: Quand le tableur ne suffit plus
+genre: liens
+
+ressource: Programming Historian, Analyser des données tabulaires avec R | https://programminghistorian.org/fr/lecons/analyse-donnees-tabulaires-R | français | cours | CC BY
+ressource: Data Carpentry, Before we start | https://datacarpentry.github.io/python-ecology-lesson/00-before-we-start.html | anglais | cours | CC BY
+ressource: Data Carpentry, Introducing Databases and SQL | https://datacarpentry.github.io/sql-ecology-lesson/00-sql-introduction.html | anglais | cours | CC BY
+ressource: Data Carpentry, Introduction | https://datacarpentry.github.io/openrefine-socialsci/01-introduction.html | anglais | cours | CC BY
+ressource: Wikipédia, Pandas | https://fr.wikipedia.org/wiki/Pandas | français | article | CC BY-SA
+ressource: Wikipédia, Microsoft Excel | https://fr.wikipedia.org/wiki/Microsoft_Excel | français | article | CC BY-SA
+ressource: Wikipedia, Pandas (software) | https://en.wikipedia.org/wiki/Pandas_(software) | anglais | article | CC BY-SA
+ressource: Wikipedia, Microsoft Excel | https://en.wikipedia.org/wiki/Microsoft_Excel | anglais | article | CC BY-SA

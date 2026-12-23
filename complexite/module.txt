@@ -1,0 +1,9 @@
+id: complexite
+genre: cursus
+nom: Mesurer un algorithme
+description: Prévoir la durée avant de lancer.
+version: 0.1.0
+base: 0.1.0
+groupe: compter | Compter les étapes
+groupe: ameliorer | Faire mieux
+groupe: limites | Les limites

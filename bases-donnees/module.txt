@@ -1,0 +1,9 @@
+id: bases-donnees
+genre: cursus
+nom: Concevoir une base
+description: Ranger les données pour ne rien répéter ni perdre.
+version: 0.1.0
+base: 0.1.0
+groupe: dessiner | Dessiner
+groupe: tenir | Tenir
+groupe: choisir | Choisir

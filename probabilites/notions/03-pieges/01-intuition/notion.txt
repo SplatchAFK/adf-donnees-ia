@@ -1,0 +1,11 @@
+titre: L'intuition se trompe
+genre: liens
+
+ressource: Wikilivres, Probabilité | https://fr.wikibooks.org/wiki/Statistiques/Probabilit%C3%A9 | français | cours | CC BY-SA
+ressource: Rosetta Code, Birthday problem | https://rosettacode.org/wiki/Birthday_problem | anglais | exemples | GNU FDL
+ressource: Wikipédia, Problème de Monty Hall | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall | français | article | CC BY-SA
+ressource: Wikipédia, Paradoxe des anniversaires | https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires | français | article | CC BY-SA
+ressource: Wikipédia, Erreur du parieur | https://fr.wikipedia.org/wiki/Erreur_du_parieur | français | article | CC BY-SA
+ressource: Wikipedia, Birthday problem | https://en.wikipedia.org/wiki/Birthday_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Gambler's fallacy | https://en.wikipedia.org/wiki/Gambler's_fallacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Monty Hall problem | https://en.wikipedia.org/wiki/Monty_Hall_problem | anglais | article | CC BY-SA

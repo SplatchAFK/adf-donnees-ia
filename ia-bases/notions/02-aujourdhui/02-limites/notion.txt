@@ -1,0 +1,10 @@
+titre: Où ça se trompe
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Ensembles de données, généralisation et surapprentissage | https://developers.google.com/machine-learning/crash-course/overfitting?hl=fr | français | cours | CC BY
+ressource: Cours de Hugging Face, Biais et limitations | https://huggingface.co/learn/llm-course/fr/chapter1/8 | français | cours | Apache 2.0
+ressource: Wikipédia, Hallucination (intelligence artificielle) | https://fr.wikipedia.org/wiki/Hallucination_(intelligence_artificielle) | français | article | CC BY-SA
+ressource: Wikipédia, Biais algorithmique | https://fr.wikipedia.org/wiki/Biais_algorithmique | français | article | CC BY-SA
+ressource: Wikipedia, Hallucination (artificial intelligence) | https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence) | anglais | article | CC BY-SA
+ressource: Wikipedia, Stochastic parrot | https://en.wikipedia.org/wiki/Stochastic_parrot | anglais | article | CC BY-SA
+ressource: Wikipedia, Explainable artificial intelligence | https://en.wikipedia.org/wiki/Explainable_artificial_intelligence | anglais | article | CC BY-SA

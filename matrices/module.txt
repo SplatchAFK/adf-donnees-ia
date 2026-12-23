@@ -1,0 +1,9 @@
+id: matrices
+genre: cursus
+nom: Vecteurs et matrices
+description: La langue de la 3D et de l'IA.
+version: 0.1.0
+base: 0.1.0
+groupe: vecteurs | Vecteurs
+groupe: matrices | Matrices
+groupe: usage | S'en servir

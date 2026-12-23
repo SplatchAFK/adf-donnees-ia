@@ -1,0 +1,9 @@
+titre: Quand il n'y a rien
+genre: liens
+
+ressource: Wikilivres, NULL | https://fr.wikibooks.org/wiki/MySQL/NULL | français | cours | CC BY-SA
+ressource: Software Carpentry, Missing Data | https://swcarpentry.github.io/sql-novice-survey/05-null.html | anglais | cours | CC BY
+ressource: Wikibooks, NULLs and the Three Valued Logic | https://en.wikibooks.org/wiki/Structured_Query_Language/NULLs_and_the_Three_Valued_Logic | anglais | cours | CC BY-SA
+ressource: Wikipedia, Null (SQL) | https://en.wikipedia.org/wiki/Null_(SQL) | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, NULL Handling in SQLite | https://sqlite.org/nulls.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, Built-In Scalar SQL Functions | https://sqlite.org/lang_corefunc.html | anglais | référence | domaine public

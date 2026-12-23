@@ -1,0 +1,10 @@
+titre: Partir de la question
+genre: liens
+
+ressource: Programming Historian, Créer des visualisations interactives avec Plotly | https://programminghistorian.org/fr/lecons/visualisations-interactives-plotly | français | cours | CC BY
+ressource: Microsoft, Data Science for Beginners, Visualization quantities | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/09-visualization-quantities/README.md | anglais | cours | MIT
+ressource: Wikipédia, Visualisation de données | https://fr.wikipedia.org/wiki/Visualisation_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Edward Tufte | https://fr.wikipedia.org/wiki/Edward_Tufte | français | article | CC BY-SA
+ressource: Wikipedia, Data and information visualization | https://en.wikipedia.org/wiki/Data_and_information_visualization | anglais | article | CC BY-SA
+ressource: Wikipedia, Chart | https://en.wikipedia.org/wiki/Chart | anglais | article | CC BY-SA
+ressource: Wikipedia, Edward Tufte | https://en.wikipedia.org/wiki/Edward_Tufte | anglais | article | CC BY-SA

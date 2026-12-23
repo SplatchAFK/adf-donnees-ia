@@ -1,0 +1,11 @@
+titre: Seize chiffres, pour écrire court
+genre: liens
+
+ressource: Wikilivres, Le codage des nombres | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_codage_des_nombres | français | cours | CC BY-SA
+ressource: Exercism, Hexadécimal | https://exercism.org/fr/tracks/python/exercises/hexadecimal | français | exercice | MIT
+ressource: Exercism, All Your Base | https://exercism.org/fr/tracks/python/exercises/all-your-base | français | exercice | MIT
+ressource: Rosetta Code, Non-decimal radices/Convert | https://rosettacode.org/wiki/Non-decimal_radices/Convert | anglais | exemples | GNU FDL
+ressource: tldr, xxd | https://github.com/tldr-pages/tldr/blob/main/pages/common/xxd.md | anglais | exemples | CC BY
+ressource: Wikipédia, Système hexadécimal | https://fr.wikipedia.org/wiki/Syst%C3%A8me_hexad%C3%A9cimal | français | article | CC BY-SA
+ressource: Wikipédia, Système octal | https://fr.wikipedia.org/wiki/Syst%C3%A8me_octal | français | article | CC BY-SA
+ressource: Wikipedia, Hexadecimal | https://en.wikipedia.org/wiki/Hexadecimal | anglais | article | CC BY-SA

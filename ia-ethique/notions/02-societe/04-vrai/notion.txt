@@ -1,0 +1,11 @@
+titre: Le vrai et le faux
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Exposing the Invisible, the kit, How to Track Online Disinformation Networks | https://kit.exposingtheinvisible.org/en/disinformation.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Deepfake | https://fr.wikipedia.org/wiki/Deepfake | français | article | CC BY-SA
+ressource: Wikipedia, Deepfake | https://en.wikipedia.org/wiki/Deepfake | anglais | article | CC BY-SA
+ressource: Wikipedia, Dead Internet theory | https://en.wikipedia.org/wiki/Dead_Internet_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Synthetic media | https://en.wikipedia.org/wiki/Synthetic_media | anglais | article | CC BY-SA
+ressource: Wikipedia, Liar's dividend | https://en.wikipedia.org/wiki/Liar's_dividend | anglais | article | CC BY-SA
+ressource: Wikipedia, AI slop | https://en.wikipedia.org/wiki/AI_slop | anglais | article | CC BY-SA

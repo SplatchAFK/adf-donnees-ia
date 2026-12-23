@@ -1,0 +1,9 @@
+titre: De proche en proche
+genre: liens
+
+ressource: Wikibooks, Methods of Proof/Proof by Induction | https://en.wikibooks.org/wiki/Mathematical_Proof/Methods_of_Proof/Proof_by_Induction | anglais | cours | CC BY-SA
+ressource: Wikipédia, Raisonnement par récurrence | https://fr.wikipedia.org/wiki/Raisonnement_par_r%C3%A9currence | français | article | CC BY-SA
+ressource: Wikipédia, Entier naturel | https://fr.wikipedia.org/wiki/Entier_naturel | français | article | CC BY-SA
+ressource: Wikipedia, Mathematical induction | https://en.wikipedia.org/wiki/Mathematical_induction | anglais | article | CC BY-SA
+ressource: Wikipedia, Structural induction | https://en.wikipedia.org/wiki/Structural_induction | anglais | article | CC BY-SA
+ressource: Wikipedia, All horses are the same color | https://en.wikipedia.org/wiki/All_horses_are_the_same_color | anglais | article | CC BY-SA

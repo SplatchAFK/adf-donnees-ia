@@ -1,0 +1,10 @@
+titre: Tester une idée
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Stats and probability | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/04-stats-and-probability/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Welch's t-test | https://rosettacode.org/wiki/Welch's_t-test | anglais | exemples | GNU FDL
+ressource: Wikipédia, Test statistique | https://fr.wikipedia.org/wiki/Test_statistique | français | article | CC BY-SA
+ressource: Wikipédia, Valeur p | https://fr.wikipedia.org/wiki/Valeur_p | français | article | CC BY-SA
+ressource: Wikipedia, Statistical hypothesis test | https://en.wikipedia.org/wiki/Statistical_hypothesis_test | anglais | article | CC BY-SA
+ressource: Wikipedia, P-value | https://en.wikipedia.org/wiki/P-value | anglais | article | CC BY-SA
+ressource: Wikipedia, Student's t-test | https://en.wikipedia.org/wiki/Student's_t-test | anglais | article | CC BY-SA

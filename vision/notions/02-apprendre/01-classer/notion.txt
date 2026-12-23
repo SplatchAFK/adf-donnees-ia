@@ -1,0 +1,10 @@
+titre: Dire ce qu'il y a sur l'image
+genre: liens
+
+ressource: Programming Historian, La vision par ordinateur pour les sciences humaines : introduction à la classification d'images par apprentissage profond (partie 1) | https://programminghistorian.org/fr/lecons/vision-par-ordinateur-apprentissage-profond-pt1 | français | cours | CC BY
+ressource: Microsoft, AI for Beginners, ConvNets | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/07-ConvNets/README.md | anglais | cours | MIT
+ressource: Programming Historian, Creating Deep Convolutional Neural Networks for Image Classification | https://programminghistorian.org/en/lessons/image-classification-neural-networks | anglais | cours | CC BY
+ressource: Dive into Deep Learning, Image Classification Data | https://d2l.ai/chapter_linear-classification/image-classification-dataset.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Réseau neuronal convolutif | https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif | français | article | CC BY-SA
+ressource: Wikipedia, MNIST database | https://en.wikipedia.org/wiki/MNIST_database | anglais | article | CC BY-SA
+ressource: Wikipedia, ImageNet | https://en.wikipedia.org/wiki/ImageNet | anglais | article | CC BY-SA

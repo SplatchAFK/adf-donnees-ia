@@ -1,0 +1,11 @@
+titre: La cloche, et les autres
+genre: liens
+
+ressource: Wikibooks, Distributions/Normal (Gaussian) | https://en.wikibooks.org/wiki/Statistics/Distributions/Normal_(Gaussian) | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Statistics/Normal distribution | https://rosettacode.org/wiki/Statistics/Normal_distribution | anglais | exemples | GNU FDL
+ressource: Wikipédia, Loi normale | https://fr.wikipedia.org/wiki/Loi_normale | français | article | CC BY-SA
+ressource: Wikipédia, Théorème central limite | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_central_limite | français | article | CC BY-SA
+ressource: Wikipedia, Normal distribution | https://en.wikipedia.org/wiki/Normal_distribution | anglais | article | CC BY-SA
+ressource: Wikipedia, Central limit theorem | https://en.wikipedia.org/wiki/Central_limit_theorem | anglais | article | CC BY-SA
+ressource: Wikipedia, Long tail | https://en.wikipedia.org/wiki/Long_tail | anglais | article | CC BY-SA
+ressource: Wikipedia, Power law | https://en.wikipedia.org/wiki/Power_law | anglais | article | CC BY-SA

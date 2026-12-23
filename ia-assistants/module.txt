@@ -1,0 +1,9 @@
+id: ia-assistants
+genre: cursus
+nom: Bien utiliser un assistant
+description: Poser une bonne question, et vérifier la réponse.
+version: 0.1.0
+base: 0.1.0
+groupe: demander | Bien demander
+groupe: verifier | Vérifier
+groupe: limites | Garder la main

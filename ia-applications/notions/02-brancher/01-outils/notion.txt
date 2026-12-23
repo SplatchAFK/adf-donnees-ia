@@ -1,0 +1,10 @@
+titre: Lui donner des outils
+genre: liens
+
+ressource: Guide des requêtes, Function Calling with LLMs | https://www.promptingguide.ai/fr/applications/function_calling | français | cours | MIT
+ressource: Guide des requêtes, ReAct | https://www.promptingguide.ai/fr/techniques/react | français | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Integrating with function calling | https://github.com/microsoft/generative-ai-for-beginners/blob/main/11-integrating-with-function-calling/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Ai agents | https://github.com/microsoft/generative-ai-for-beginners/blob/main/17-ai-agents/README.md | anglais | cours | MIT
+ressource: Wikipedia, Intelligent agent | https://en.wikipedia.org/wiki/Intelligent_agent | anglais | article | CC BY-SA
+ressource: Wikipedia, AI agent | https://en.wikipedia.org/wiki/AI_agent | anglais | article | CC BY-SA
+ressource: Wikipedia, Model Context Protocol | https://en.wikipedia.org/wiki/Model_Context_Protocol | anglais | article | CC BY-SA

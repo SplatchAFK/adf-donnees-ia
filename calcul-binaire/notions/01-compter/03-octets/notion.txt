@@ -1,0 +1,11 @@
+titre: Bits et octets
+genre: liens
+
+ressource: Wikilivres, L'encodage des données | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'encodage_des_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Rosetta Code, Binary strings | https://rosettacode.org/wiki/Binary_strings | anglais | exemples | GNU FDL
+ressource: Wikipédia, Octet | https://fr.wikipedia.org/wiki/Octet | français | article | CC BY-SA
+ressource: Wikipédia, Bit | https://fr.wikipedia.org/wiki/Bit | français | article | CC BY-SA
+ressource: Wikipédia, Préfixe binaire | https://fr.wikipedia.org/wiki/Pr%C3%A9fixe_binaire | français | article | CC BY-SA
+ressource: Wikipedia, Byte | https://en.wikipedia.org/wiki/Byte | anglais | article | CC BY-SA
+ressource: Wikipedia, Units of information | https://en.wikipedia.org/wiki/Units_of_information | anglais | article | CC BY-SA
+ressource: Wikipedia, Endianness | https://en.wikipedia.org/wiki/Endianness | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Compter pour prouver
+genre: liens
+
+ressource: CP-Algorithms, The Inclusion-Exclusion Principle | https://cp-algorithms.com/combinatorics/inclusion-exclusion.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Principe des tiroirs | https://fr.wikipedia.org/wiki/Principe_des_tiroirs | français | article | CC BY-SA
+ressource: Wikipédia, Principe d'inclusion-exclusion | https://fr.wikipedia.org/wiki/Principe_d'inclusion-exclusion | français | article | CC BY-SA
+ressource: Wikipédia, Preuve combinatoire | https://fr.wikipedia.org/wiki/Preuve_combinatoire | français | article | CC BY-SA
+ressource: Wikipedia, Pigeonhole principle | https://en.wikipedia.org/wiki/Pigeonhole_principle | anglais | article | CC BY-SA
+ressource: Wikipedia, Combinatorial proof | https://en.wikipedia.org/wiki/Combinatorial_proof | anglais | article | CC BY-SA
+ressource: Wikipedia, Double counting (proof technique) | https://en.wikipedia.org/wiki/Double_counting_(proof_technique) | anglais | article | CC BY-SA

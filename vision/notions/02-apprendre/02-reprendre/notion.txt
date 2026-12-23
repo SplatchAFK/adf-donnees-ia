@@ -1,0 +1,10 @@
+titre: Partir d'un modèle déjà entraîné
+genre: liens
+
+ressource: Microsoft, AI for Beginners, TransferLearning | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/08-TransferLearning/README.md | anglais | cours | MIT
+ressource: Programming Historian, Computer Vision for the Humanities: An Introduction to Deep Learning for Image Classification (Part 1) | https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1 | anglais | cours | CC BY
+ressource: Programming Historian, Computer Vision for the Humanities: An Introduction to Deep Learning for Image Classification (Part 2) | https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt2 | anglais | cours | CC BY
+ressource: Dive into Deep Learning, Fine-Tuning | https://d2l.ai/chapter_computer-vision/fine-tuning.html | anglais | cours | CC BY-SA
+ressource: Tutoriels de PyTorch, Transfer Learning for Computer Vision Tutorial | https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html | anglais | exemples | BSD
+ressource: Wikipédia, Apprentissage par transfert | https://fr.wikipedia.org/wiki/Apprentissage_par_transfert | français | article | CC BY-SA
+ressource: Wikipedia, Transfer learning | https://en.wikipedia.org/wiki/Transfer_learning | anglais | article | CC BY-SA

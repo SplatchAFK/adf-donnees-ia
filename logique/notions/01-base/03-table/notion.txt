@@ -1,0 +1,10 @@
+titre: Une table de vérité
+genre: liens
+
+ressource: Wikiversité, Algèbre de Boole | https://fr.wikiversity.org/wiki/Logique_de_base/Alg%C3%A8bre_de_Boole | français | cours | CC BY-SA
+ressource: forall x, Calgary, Chapter 10 Truth-functional connectives | https://forallx.openlogicproject.org/html/Ch10.html | anglais | cours | CC BY
+ressource: Wikiversité, Exercices/Algèbre de Boole | https://fr.wikiversity.org/wiki/Logique_de_base/Exercices/Alg%C3%A8bre_de_Boole | français | exercice | CC BY-SA
+ressource: Rosetta Code, Truth table | https://rosettacode.org/wiki/Truth_table | anglais | exemples | GNU FDL
+ressource: Wikipédia, Table de vérité | https://fr.wikipedia.org/wiki/Table_de_v%C3%A9rit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Truth table | https://en.wikipedia.org/wiki/Truth_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Tautology (logic) | https://en.wikipedia.org/wiki/Tautology_(logic) | anglais | article | CC BY-SA

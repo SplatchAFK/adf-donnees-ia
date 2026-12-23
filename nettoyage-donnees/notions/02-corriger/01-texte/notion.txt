@@ -1,0 +1,11 @@
+titre: Des mots écrits de dix façons
+genre: liens
+
+ressource: Programming Historian, Nettoyer ses données avec OpenRefine | https://programminghistorian.org/fr/lecons/nettoyer-ses-donnees-avec-openrefine | français | cours | CC BY
+ressource: Data Carpentry, Working with OpenRefine | https://datacarpentry.github.io/openrefine-socialsci/02-working-with-openrefine.html | anglais | cours | CC BY
+ressource: Rosetta Code, Levenshtein distance | https://rosettacode.org/wiki/Levenshtein_distance | anglais | exemples | GNU FDL
+ressource: Wikipédia, Distance de Levenshtein | https://fr.wikipedia.org/wiki/Distance_de_Levenshtein | français | article | CC BY-SA
+ressource: Wikipedia, Fuzzy matching (computer-assisted translation) | https://en.wikipedia.org/wiki/Fuzzy_matching_(computer-assisted_translation) | anglais | article | CC BY-SA
+ressource: Wikipedia, Levenshtein distance | https://en.wikipedia.org/wiki/Levenshtein_distance | anglais | article | CC BY-SA
+ressource: Wikipedia, Approximate string matching | https://en.wikipedia.org/wiki/Approximate_string_matching | anglais | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Cell editing | https://openrefine.org/docs/manual/cellediting | anglais | référence | CC BY

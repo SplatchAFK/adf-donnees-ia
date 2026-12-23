@@ -1,0 +1,11 @@
+titre: De la source au résultat
+genre: liens
+
+ressource: School of SRE, Big Data | https://linkedin.github.io/school-of-sre/level101/big_data/intro/ | anglais | cours | CC BY
+ressource: Documentation d'Apache Airflow, Airflow 101: Building Your First Workflow | https://airflow.apache.org/docs/apache-airflow/stable/tutorial/fundamentals.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Extract-transform-load | https://fr.wikipedia.org/wiki/Extract-transform-load | français | article | CC BY-SA
+ressource: Wikipédia, Entrepôt de données | https://fr.wikipedia.org/wiki/Entrep%C3%B4t_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Extract, transform, load | https://en.wikipedia.org/wiki/Extract,_transform,_load | anglais | article | CC BY-SA
+ressource: Wikipedia, Pipeline (computing) | https://en.wikipedia.org/wiki/Pipeline_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Data engineering | https://en.wikipedia.org/wiki/Data_engineering | anglais | article | CC BY-SA
+ressource: Wikipedia, Data warehouse | https://en.wikipedia.org/wiki/Data_warehouse | anglais | article | CC BY-SA

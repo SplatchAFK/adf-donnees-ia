@@ -1,0 +1,10 @@
+titre: Jusqu'au bout d'une branche
+genre: liens
+
+ressource: Wikiversité, Parcours | https://fr.wikiversity.org/wiki/Th%C3%A9orie_des_graphes/Parcours | français | cours | CC BY-SA
+ressource: CP-Algorithms, Depth First Search | https://cp-algorithms.com/graph/depth-first-search.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Checking a graph for acyclicity and finding a cycle in $O(M)$ | https://cp-algorithms.com/graph/finding-cycle.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Depth first search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/depth-first-search | anglais | exemples | MIT
+ressource: Rosetta Code, Maze generation | https://rosettacode.org/wiki/Maze_generation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme de parcours en profondeur | https://fr.wikipedia.org/wiki/Algorithme_de_parcours_en_profondeur | français | article | CC BY-SA
+ressource: Wikipedia, Depth-first search | https://en.wikipedia.org/wiki/Depth-first_search | anglais | article | CC BY-SA

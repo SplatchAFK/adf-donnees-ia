@@ -1,0 +1,11 @@
+titre: De très grandes puissances
+genre: liens
+
+ressource: CP-Algorithms, Binary Exponentiation | https://cp-algorithms.com/algebra/binary-exp.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Euler's totient function | https://cp-algorithms.com/algebra/phi-function.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Modular exponentiation | https://rosettacode.org/wiki/Modular_exponentiation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Exponentiation modulaire | https://fr.wikipedia.org/wiki/Exponentiation_modulaire | français | article | CC BY-SA
+ressource: Wikipédia, Exponentiation rapide | https://fr.wikipedia.org/wiki/Exponentiation_rapide | français | article | CC BY-SA
+ressource: Wikipédia, Petit théorème de Fermat | https://fr.wikipedia.org/wiki/Petit_th%C3%A9or%C3%A8me_de_Fermat | français | article | CC BY-SA
+ressource: Wikipedia, Modular exponentiation | https://en.wikipedia.org/wiki/Modular_exponentiation | anglais | article | CC BY-SA
+ressource: Wikipedia, Fermat's little theorem | https://en.wikipedia.org/wiki/Fermat's_little_theorem | anglais | article | CC BY-SA

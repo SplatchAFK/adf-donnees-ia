@@ -1,0 +1,10 @@
+titre: Remonter l'erreur
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Réseaux de neurones: entraînement à l'aide de la rétropropagation | https://developers.google.com/machine-learning/crash-course/neural-networks/backpropagation?hl=fr | français | cours | CC BY
+ressource: Dive into Deep Learning, Backpropagation | https://d2l.ai/chapter_multilayer-perceptrons/backprop.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Automatic Differentiation | https://d2l.ai/chapter_preliminaries/autograd.html | anglais | cours | CC BY-SA
+ressource: Tutoriels de PyTorch, Automatic Differentiation with torch.autograd | https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html | anglais | exemples | BSD
+ressource: Wikipédia, Rétropropagation du gradient | https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_du_gradient | français | article | CC BY-SA
+ressource: Wikipedia, Backpropagation | https://en.wikipedia.org/wiki/Backpropagation | anglais | article | CC BY-SA
+ressource: Wikipedia, Automatic differentiation | https://en.wikipedia.org/wiki/Automatic_differentiation | anglais | article | CC BY-SA

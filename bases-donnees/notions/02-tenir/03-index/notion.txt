@@ -1,0 +1,11 @@
+titre: Un index bien choisi
+genre: liens
+
+ressource: Wikilivres, Optimisation | https://fr.wikibooks.org/wiki/MySQL/Optimisation | français | cours | CC BY-SA
+ressource: School of SRE, InnoDB | https://linkedin.github.io/school-of-sre/level101/databases_sql/innodb/ | anglais | cours | CC BY
+ressource: Wikipédia, Index (base de données) | https://fr.wikipedia.org/wiki/Index_(base_de_donn%C3%A9es) | français | article | CC BY-SA
+ressource: Wikipédia, Arbre B | https://fr.wikipedia.org/wiki/Arbre_B | français | article | CC BY-SA
+ressource: Wikipedia, B-tree | https://en.wikipedia.org/wiki/B-tree | anglais | article | CC BY-SA
+ressource: Wikipedia, Database index | https://en.wikipedia.org/wiki/Database_index | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, Query Planning | https://sqlite.org/queryplanner.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, CREATE INDEX | https://sqlite.org/lang_createindex.html | anglais | référence | domaine public

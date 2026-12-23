@@ -1,0 +1,10 @@
+titre: Des énigmes
+genre: liens
+
+ressource: forall x, Calgary, Chapter 1 Arguments | https://forallx.openlogicproject.org/html/Ch1.html | anglais | cours | CC BY
+ressource: Exercism, Énigme du zèbre | https://exercism.org/fr/tracks/python/exercises/zebra-puzzle | français | exercice | MIT
+ressource: Rosetta Code, Zebra puzzle | https://rosettacode.org/wiki/Zebra_puzzle | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Twelve statements | https://rosettacode.org/wiki/Twelve_statements | anglais | exemples | GNU FDL
+ressource: Wikipédia, Paradoxe du menteur | https://fr.wikipedia.org/wiki/Paradoxe_du_menteur | français | article | CC BY-SA
+ressource: Wikipedia, Knights and Knaves | https://en.wikipedia.org/wiki/Knights_and_Knaves | anglais | article | CC BY-SA
+ressource: Wikipedia, Zebra Puzzle | https://en.wikipedia.org/wiki/Zebra_Puzzle | anglais | article | CC BY-SA

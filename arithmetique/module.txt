@@ -1,0 +1,10 @@
+id: arithmetique
+genre: cursus
+nom: Nombres et divisibilité
+description: Les nombres premiers qui protègent tes messages.
+version: 0.1.0
+base: 0.1.0
+groupe: diviser | Diviser
+groupe: premiers | Les nombres premiers
+groupe: modulo | Compter en rond
+groupe: usage | S'en servir

@@ -1,0 +1,11 @@
+titre: Mesurer un angle
+genre: liens
+
+ressource: Interactive Linear Algebra, Dot Products and Orthogonality | https://textbooks.math.gatech.edu/ila/dot-product.html | anglais | cours | GNU FDL
+ressource: Rosetta Code, Dot product | https://rosettacode.org/wiki/Dot_product | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Vector products | https://rosettacode.org/wiki/Vector_products | anglais | exemples | GNU FDL
+ressource: Wikipédia, Produit scalaire | https://fr.wikipedia.org/wiki/Produit_scalaire | français | article | CC BY-SA
+ressource: Wikipédia, Produit vectoriel | https://fr.wikipedia.org/wiki/Produit_vectoriel | français | article | CC BY-SA
+ressource: Wikipedia, Dot product | https://en.wikipedia.org/wiki/Dot_product | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross product | https://en.wikipedia.org/wiki/Cross_product | anglais | article | CC BY-SA
+ressource: Wikipedia, Cosine similarity | https://en.wikipedia.org/wiki/Cosine_similarity | anglais | article | CC BY-SA

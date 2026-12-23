@@ -1,0 +1,11 @@
+titre: Quand elle grandit
+genre: liens
+
+ressource: Wikilivres, Réplication | https://fr.wikibooks.org/wiki/MySQL/R%C3%A9plication | français | cours | CC BY-SA
+ressource: School of SRE, MySQL Replication | https://linkedin.github.io/school-of-sre/level101/databases_sql/replication/ | anglais | cours | CC BY
+ressource: System Design Primer, Database | https://github.com/donnemartin/system-design-primer#database | anglais | cours | CC BY
+ressource: Wikipédia, Réplication (informatique) | https://fr.wikipedia.org/wiki/R%C3%A9plication_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Replication (computing) | https://en.wikipedia.org/wiki/Replication_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Shard (database architecture) | https://en.wikipedia.org/wiki/Shard_(database_architecture) | anglais | article | CC BY-SA
+ressource: Wikipedia, Partition (database) | https://en.wikipedia.org/wiki/Partition_(database) | anglais | article | CC BY-SA
+ressource: Wikipedia, Schema migration | https://en.wikipedia.org/wiki/Schema_migration | anglais | article | CC BY-SA

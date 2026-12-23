@@ -1,0 +1,11 @@
+titre: Un seul contre-exemple
+genre: liens
+
+ressource: Wikibooks, Methods of Proof/Counterexamples | https://en.wikibooks.org/wiki/Mathematical_Proof/Methods_of_Proof/Counterexamples | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Goldbach's comet | https://rosettacode.org/wiki/Goldbach's_comet | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Hailstone sequence | https://rosettacode.org/wiki/Hailstone_sequence | anglais | exemples | GNU FDL
+ressource: Wikipédia, Contre-exemple | https://fr.wikipedia.org/wiki/Contre-exemple | français | article | CC BY-SA
+ressource: Wikipédia, Conjecture de Goldbach | https://fr.wikipedia.org/wiki/Conjecture_de_Goldbach | français | article | CC BY-SA
+ressource: Wikipédia, Conjecture de Syracuse | https://fr.wikipedia.org/wiki/Conjecture_de_Syracuse | français | article | CC BY-SA
+ressource: Wikipedia, Counterexample | https://en.wikipedia.org/wiki/Counterexample | anglais | article | CC BY-SA
+ressource: Wikipedia, Collatz conjecture | https://en.wikipedia.org/wiki/Collatz_conjecture | anglais | article | CC BY-SA

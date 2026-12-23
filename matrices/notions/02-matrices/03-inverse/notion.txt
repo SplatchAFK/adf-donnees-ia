@@ -1,0 +1,11 @@
+titre: Revenir en arrière
+genre: liens
+
+ressource: Wikiversité, Inverse | https://fr.wikiversity.org/wiki/Matrice/Inverse | français | cours | CC BY-SA
+ressource: Wikiversité, Déterminant | https://fr.wikiversity.org/wiki/Matrice/D%C3%A9terminant | français | cours | CC BY-SA
+ressource: Interactive Linear Algebra, Matrix Inverses | https://textbooks.math.gatech.edu/ila/matrix-inverses.html | anglais | cours | GNU FDL
+ressource: Wikiversité, Exercices/Déterminant | https://fr.wikiversity.org/wiki/Matrice/Exercices/D%C3%A9terminant | français | exercice | CC BY-SA
+ressource: Rosetta Code, Gauss-Jordan matrix inversion | https://rosettacode.org/wiki/Gauss-Jordan_matrix_inversion | anglais | exemples | GNU FDL
+ressource: Wikipédia, Matrice inversible | https://fr.wikipedia.org/wiki/Matrice_inversible | français | article | CC BY-SA
+ressource: Wikipédia, Déterminant (mathématiques) | https://fr.wikipedia.org/wiki/D%C3%A9terminant_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipedia, Determinant | https://en.wikipedia.org/wiki/Determinant | anglais | article | CC BY-SA

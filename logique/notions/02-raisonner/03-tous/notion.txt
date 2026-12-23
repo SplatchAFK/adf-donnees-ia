@@ -1,0 +1,10 @@
+titre: Pour tous, il existe
+genre: liens
+
+ressource: forall x, Calgary, Chapter 22 Soundness and completeness | https://forallx.openlogicproject.org/html/Ch22.html | anglais | cours | CC BY
+ressource: Wikipédia, Calcul des prédicats | https://fr.wikipedia.org/wiki/Calcul_des_pr%C3%A9dicats | français | article | CC BY-SA
+ressource: Wikipédia, Syllogisme | https://fr.wikipedia.org/wiki/Syllogisme | français | article | CC BY-SA
+ressource: Wikipedia, Quantifier (logic) | https://en.wikipedia.org/wiki/Quantifier_(logic) | anglais | article | CC BY-SA
+ressource: Wikipedia, First-order logic | https://en.wikipedia.org/wiki/First-order_logic | anglais | article | CC BY-SA
+ressource: Wikipedia, Universal quantification | https://en.wikipedia.org/wiki/Universal_quantification | anglais | article | CC BY-SA
+ressource: Wikipedia, Existential quantification | https://en.wikipedia.org/wiki/Existential_quantification | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Une consigne qui tient
+genre: liens
+
+ressource: Guide des requêtes, Few-Shot Prompting | https://www.promptingguide.ai/fr/techniques/fewshot | français | cours | MIT
+ressource: Guide des requêtes, Conseils Généraux Pour La Conception Des Prompts | https://www.promptingguide.ai/fr/introduction/tips | français | cours | MIT
+ressource: Guide des requêtes, Meta Prompting | https://www.promptingguide.ai/techniques/meta-prompting | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Prompt engineering fundamentals | https://github.com/microsoft/generative-ai-for-beginners/blob/main/04-prompt-engineering-fundamentals/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Advanced prompts | https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md | anglais | cours | MIT
+ressource: Wikipedia, Prompt engineering | https://en.wikipedia.org/wiki/Prompt_engineering | anglais | article | CC BY-SA
+ressource: Wikipedia, Regular expression | https://en.wikipedia.org/wiki/Regular_expression | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+id: logique
+genre: cursus
+nom: La logique
+description: Vrai, faux, et ce qu'on peut en déduire.
+version: 0.1.0
+base: 0.1.0
+groupe: base | La base
+groupe: raisonner | Raisonner
+groupe: pieges | Les pièges

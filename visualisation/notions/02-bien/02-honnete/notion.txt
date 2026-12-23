@@ -1,0 +1,9 @@
+titre: Ne tromper personne
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Meaningful visualizations | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/13-meaningful-visualizations/README.md | anglais | cours | MIT
+ressource: Exposing the Invisible, the kit, Evaluating Evidence and Information Sources | https://kit.exposingtheinvisible.org/en/evaluate-evidence.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Quartet d'Anscombe | https://fr.wikipedia.org/wiki/Quartet_d'Anscombe | français | article | CC BY-SA
+ressource: Wikipedia, Misleading graph | https://en.wikipedia.org/wiki/Misleading_graph | anglais | article | CC BY-SA
+ressource: Wikipedia, Chartjunk | https://en.wikipedia.org/wiki/Chartjunk | anglais | article | CC BY-SA
+ressource: Wikipedia, Misuse of statistics | https://en.wikipedia.org/wiki/Misuse_of_statistics | anglais | article | CC BY-SA

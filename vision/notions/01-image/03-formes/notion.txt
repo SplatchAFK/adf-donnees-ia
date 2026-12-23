@@ -1,0 +1,9 @@
+titre: Repérer des formes
+genre: liens
+
+ressource: Microsoft, AI for Beginners, Segmentation | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/12-Segmentation/README.md | anglais | cours | MIT
+ressource: Documentation d'OpenCV, Goal | https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html | anglais | exemples | Apache 2.0
+ressource: Wikipédia, Segmentation d'image | https://fr.wikipedia.org/wiki/Segmentation_d'image | français | article | CC BY-SA
+ressource: Wikipédia, Méthode d'Otsu | https://fr.wikipedia.org/wiki/M%C3%A9thode_d'Otsu | français | article | CC BY-SA
+ressource: Wikipedia, Thresholding (image processing) | https://en.wikipedia.org/wiki/Thresholding_(image_processing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Hough transform | https://en.wikipedia.org/wiki/Hough_transform | anglais | article | CC BY-SA

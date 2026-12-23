@@ -1,0 +1,11 @@
+titre: Protéger un message
+genre: liens
+
+ressource: Practical Cryptography, Asymmetric Key Ciphers | https://cryptobook.nakov.com/asymmetric-key-ciphers | anglais | cours | MIT
+ressource: Practical Cryptography, Key Exchange and DHKE | https://cryptobook.nakov.com/key-exchange | anglais | cours | MIT
+ressource: CP-Algorithms, Discrete Logarithm | https://cp-algorithms.com/algebra/discrete-log.html | anglais | cours | CC BY-SA
+ressource: Exercism, Chiffrement affine | https://exercism.org/fr/tracks/python/exercises/affine-cipher | français | exercice | MIT
+ressource: Rosetta Code, RSA code | https://rosettacode.org/wiki/RSA_code | anglais | exemples | GNU FDL
+ressource: Wikipédia, Chiffrement RSA | https://fr.wikipedia.org/wiki/Chiffrement_RSA | français | article | CC BY-SA
+ressource: Wikipédia, Logarithme discret | https://fr.wikipedia.org/wiki/Logarithme_discret | français | article | CC BY-SA
+ressource: Wikipedia, RSA cryptosystem | https://en.wikipedia.org/wiki/RSA_cryptosystem | anglais | article | CC BY-SA

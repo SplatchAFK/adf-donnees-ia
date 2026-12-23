@@ -1,0 +1,10 @@
+titre: Un outil fait pour ça
+genre: liens
+
+ressource: Programming Historian, Nettoyer ses données avec OpenRefine | https://programminghistorian.org/fr/lecons/nettoyer-ses-donnees-avec-openrefine | français | cours | CC BY
+ressource: Data Carpentry, Introduction | https://datacarpentry.github.io/openrefine-socialsci/01-introduction.html | anglais | cours | CC BY
+ressource: Programming Historian, Cleaning Data with OpenRefine | https://programminghistorian.org/en/lessons/cleaning-data-with-openrefine | anglais | cours | CC BY
+ressource: Wikipédia, OpenRefine | https://fr.wikipedia.org/wiki/OpenRefine | français | article | CC BY-SA
+ressource: Wikipedia, OpenRefine | https://en.wikipedia.org/wiki/OpenRefine | anglais | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Starting a project | https://openrefine.org/docs/manual/starting | anglais | référence | CC BY
+ressource: Documentation d'OpenRefine, Installing OpenRefine | https://openrefine.org/docs/manual/installing | anglais | référence | CC BY

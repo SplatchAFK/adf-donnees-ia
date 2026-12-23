@@ -1,0 +1,10 @@
+titre: De beaux graphiques
+genre: liens
+
+ressource: Wikilivres, Comprendre la grammaire des graphiques | https://fr.wikibooks.org/wiki/Programmer_en_R/Comprendre_la_grammaire_des_graphiques | français | cours | CC BY-SA
+ressource: Software Carpentry, Creating Publication-Quality Graphics with ggplot2 | https://swcarpentry.github.io/r-novice-gapminder/08-plot-ggplot2.html | anglais | cours | CC BY
+ressource: Wikibooks, Grammar of graphics | https://en.wikibooks.org/wiki/R_Programming/Grammar_of_graphics | anglais | cours | CC BY-SA
+ressource: Programming Historian, Visualizing Urban and Demographic Data in R with ggplot2 | https://programminghistorian.org/en/lessons/urban-demographic-data-r-ggplot2 | anglais | cours | CC BY
+ressource: Microsoft, Data Science for Beginners, Visualization quantities | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/R/09-visualization-quantities/README.md | anglais | cours | MIT
+ressource: Wikipédia, Ggplot2 | https://fr.wikipedia.org/wiki/Ggplot2 | français | article | CC BY-SA
+ressource: Wikipedia, Ggplot2 | https://en.wikipedia.org/wiki/Ggplot2 | anglais | article | CC BY-SA

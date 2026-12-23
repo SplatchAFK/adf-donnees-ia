@@ -1,0 +1,11 @@
+titre: L'appeler depuis un programme
+genre: liens
+
+ressource: Documentation de Python, Guide pratique : récupérer des ressources web en utilisant le module urllib | https://docs.python.org/fr/3.11/howto/urllib2.html | français | cours | PSF
+ressource: Microsoft, Generative AI for Beginners, Text generation apps | https://github.com/microsoft/generative-ai-for-beginners/blob/main/06-text-generation-apps/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Building chat applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/07-building-chat-applications/README.md | anglais | cours | MIT
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: Wikipédia, Interface de programmation | https://fr.wikipedia.org/wiki/Interface_de_programmation | français | article | CC BY-SA
+ressource: Wikipedia, API | https://en.wikipedia.org/wiki/API | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Api | https://github.com/ollama/ollama/blob/main/docs/api.md | anglais | référence | MIT
+ressource: llama.cpp, Server | https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md | anglais | référence | MIT

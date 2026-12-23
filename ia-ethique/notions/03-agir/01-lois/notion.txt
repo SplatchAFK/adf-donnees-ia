@@ -1,0 +1,10 @@
+titre: Ce que dit la loi
+genre: liens
+
+ressource: Microsoft, AI for Beginners, Ethics | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/7-Ethics/README.md | anglais | cours | MIT
+ressource: Wikipédia, Règlement sur l'intelligence artificielle | https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l'intelligence_artificielle | français | article | CC BY-SA
+ressource: Wikipédia, Règlement général sur la protection des données | https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Éthique de l'intelligence artificielle | https://fr.wikipedia.org/wiki/%C3%89thique_de_l'intelligence_artificielle | français | article | CC BY-SA
+ressource: Wikipedia, Artificial Intelligence Act | https://en.wikipedia.org/wiki/Artificial_Intelligence_Act | anglais | article | CC BY-SA
+ressource: Wikipedia, Regulation of artificial intelligence | https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Ethics of artificial intelligence | https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence | anglais | article | CC BY-SA

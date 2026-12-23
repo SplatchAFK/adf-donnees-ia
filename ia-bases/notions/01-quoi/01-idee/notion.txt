@@ -1,0 +1,10 @@
+titre: Ce que c'est, ce que ce n'est pas
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Présentation du machine learning | https://developers.google.com/machine-learning/intro-to-ml?hl=fr | français | cours | CC BY
+ressource: Microsoft, AI for Beginners, Intro | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/1-Intro/README.md | anglais | cours | MIT
+ressource: Microsoft, ML for Beginners, Intro to ML | https://github.com/microsoft/ML-For-Beginners/blob/main/1-Introduction/1-intro-to-ML/README.md | anglais | cours | MIT
+ressource: Wikipédia, Intelligence artificielle | https://fr.wikipedia.org/wiki/Intelligence_artificielle | français | article | CC BY-SA
+ressource: Wikipédia, Intelligence artificielle générale | https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rale | français | article | CC BY-SA
+ressource: Wikipedia, Artificial intelligence | https://en.wikipedia.org/wiki/Artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, AI effect | https://en.wikipedia.org/wiki/AI_effect | anglais | article | CC BY-SA

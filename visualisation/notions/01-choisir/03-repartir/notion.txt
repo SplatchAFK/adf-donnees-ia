@@ -1,0 +1,10 @@
+titre: Montrer une répartition
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Visualization distributions | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/10-visualization-distributions/README.md | anglais | cours | MIT
+ressource: Wikibooks, Displaying Data/Histograms | https://en.wikibooks.org/wiki/Statistics/Displaying_Data/Histograms | anglais | cours | CC BY-SA
+ressource: Wikipédia, Histogramme | https://fr.wikipedia.org/wiki/Histogramme | français | article | CC BY-SA
+ressource: Wikipédia, Boîte à moustaches | https://fr.wikipedia.org/wiki/Bo%C3%AEte_%C3%A0_moustaches | français | article | CC BY-SA
+ressource: Wikipedia, Histogram | https://en.wikipedia.org/wiki/Histogram | anglais | article | CC BY-SA
+ressource: Wikipedia, Box plot | https://en.wikipedia.org/wiki/Box_plot | anglais | article | CC BY-SA
+ressource: Wikipedia, Violin plot | https://en.wikipedia.org/wiki/Violin_plot | anglais | article | CC BY-SA

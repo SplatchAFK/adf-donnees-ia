@@ -1,0 +1,10 @@
+titre: Corriger mille lignes d'un coup
+genre: liens
+
+ressource: Programming Historian, Comprendre les expressions régulières | https://programminghistorian.org/fr/lecons/comprendre-les-expressions-regulieres | français | cours | CC BY
+ressource: Learn Regex, Les expressions régulières en clair | https://github.com/ziishaned/learn-regex/blob/master/translations/README-fr.md | français | cours | MIT
+ressource: Programming Historian, Normaliser des données textuelles avec Python | https://programminghistorian.org/fr/lecons/normaliser-donnees-textuelles-python | français | cours | CC BY
+ressource: Programming Historian, Cleaning OCR’d text with Regular Expressions | https://programminghistorian.org/en/lessons/cleaning-ocrd-text-with-regular-expressions | anglais | cours | CC BY
+ressource: tldr, sed | https://github.com/tldr-pages/tldr/blob/main/pages/common/sed.md | anglais | exemples | CC BY
+ressource: Wikipédia, Expression régulière | https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re | français | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Expressions | https://openrefine.org/docs/manual/expressions | anglais | référence | CC BY

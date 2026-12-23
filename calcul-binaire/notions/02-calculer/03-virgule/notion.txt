@@ -1,0 +1,10 @@
+titre: Les nombres à virgule
+genre: liens
+
+ressource: Documentation de Python, Arithmétique en nombres à virgule flottante : problèmes et limites | https://docs.python.org/fr/3.11/tutorial/floatingpoint.html | français | cours | PSF
+ressource: Wikilivres, Le codage des nombres | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_codage_des_nombres | français | cours | CC BY-SA
+ressource: Rosetta Code, Pathological floating point problems | https://rosettacode.org/wiki/Pathological_floating_point_problems | anglais | exemples | GNU FDL
+ressource: Wikipédia, IEEE 754 | https://fr.wikipedia.org/wiki/IEEE_754 | français | article | CC BY-SA
+ressource: Wikipédia, Virgule flottante | https://fr.wikipedia.org/wiki/Virgule_flottante | français | article | CC BY-SA
+ressource: Wikipedia, Floating-point arithmetic | https://en.wikipedia.org/wiki/Floating-point_arithmetic | anglais | article | CC BY-SA
+ressource: Wikipedia, Round-off error | https://en.wikipedia.org/wiki/Round-off_error | anglais | article | CC BY-SA

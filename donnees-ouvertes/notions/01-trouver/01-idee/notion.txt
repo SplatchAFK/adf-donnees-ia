@@ -1,0 +1,11 @@
+titre: Des données pour tout le monde
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Vous Êtes Déjà Investigat⋅rice⋅eur | https://kit.exposingtheinvisible.org/fr/preamble.html | français | cours | CC BY-SA
+ressource: Microsoft, Data Science for Beginners, Defining data | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/03-defining-data/README.md | anglais | cours | MIT
+ressource: Wikipédia, Données ouvertes | https://fr.wikipedia.org/wiki/Donn%C3%A9es_ouvertes | français | article | CC BY-SA
+ressource: Wikipédia, Données ouvertes en France | https://fr.wikipedia.org/wiki/Donn%C3%A9es_ouvertes_en_France | français | article | CC BY-SA
+ressource: Wikipédia, Data.gouv.fr | https://fr.wikipedia.org/wiki/Data.gouv.fr | français | article | CC BY-SA
+ressource: Wikipédia, Gouvernement ouvert | https://fr.wikipedia.org/wiki/Gouvernement_ouvert | français | article | CC BY-SA
+ressource: Wikipedia, Open data | https://en.wikipedia.org/wiki/Open_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Data.gov | https://en.wikipedia.org/wiki/Data.gov | anglais | article | CC BY-SA

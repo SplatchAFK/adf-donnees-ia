@@ -1,0 +1,10 @@
+titre: Des questions en arbre
+genre: liens
+
+ressource: Microsoft, ML for Beginners, Classifiers 2 | https://github.com/microsoft/ML-For-Beginners/blob/main/4-Classification/3-Classifiers-2/README.md | anglais | cours | MIT
+ressource: Wikipédia, Arbre de décision (apprentissage) | https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9cision_(apprentissage) | français | article | CC BY-SA
+ressource: Wikipédia, Forêt d'arbres décisionnels | https://fr.wikipedia.org/wiki/For%C3%AAt_d'arbres_d%C3%A9cisionnels | français | article | CC BY-SA
+ressource: Wikipedia, Random forest | https://en.wikipedia.org/wiki/Random_forest | anglais | article | CC BY-SA
+ressource: Wikipedia, Gradient boosting | https://en.wikipedia.org/wiki/Gradient_boosting | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Decision Trees | https://scikit-learn.org/stable/modules/tree.html | anglais | référence | BSD
+ressource: Documentation de scikit-learn, Ensembles: Gradient boosting, random forests, bagging, voting, stacking | https://scikit-learn.org/stable/modules/ensemble.html | anglais | référence | BSD

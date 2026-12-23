@@ -1,0 +1,9 @@
+id: ia-securite
+genre: cursus
+nom: Sécurité de l'IA
+description: Tromper un modèle, et l'en protéger.
+version: 0.1.0
+base: 0.1.0
+groupe: comprendre | Comprendre
+groupe: donnees | Les données
+groupe: proteger | Protéger

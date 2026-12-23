@@ -1,0 +1,10 @@
+titre: Apprendre avec, pas à sa place
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipédia, Maïeutique (philosophie) | https://fr.wikipedia.org/wiki/Ma%C3%AFeutique_(philosophie) | français | article | CC BY-SA
+ressource: Wikipedia, Desirable difficulty | https://en.wikipedia.org/wiki/Desirable_difficulty | anglais | article | CC BY-SA
+ressource: Wikipedia, Testing effect | https://en.wikipedia.org/wiki/Testing_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Worked-example effect | https://en.wikipedia.org/wiki/Worked-example_effect | anglais | article | CC BY-SA
+ressource: Wikipedia, Intelligence amplification | https://en.wikipedia.org/wiki/Intelligence_amplification | anglais | article | CC BY-SA
+ressource: Wikipedia, Artificial intelligence in education | https://en.wikipedia.org/wiki/Artificial_intelligence_in_education | anglais | article | CC BY-SA

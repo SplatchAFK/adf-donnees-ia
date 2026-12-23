@@ -1,0 +1,11 @@
+titre: Nombres, dates et accents
+genre: liens
+
+ressource: Documentation de Python, Guide Unicode | https://docs.python.org/fr/3.11/howto/unicode.html | français | cours | PSF
+ressource: Data Carpentry, Examining Numbers in OpenRefine | https://datacarpentry.github.io/openrefine-socialsci/04-numbers.html | anglais | cours | CC BY
+ressource: Data Carpentry, Dates as data | https://datacarpentry.github.io/spreadsheet-ecology-lesson/03-dates-as-data.html | anglais | cours | CC BY
+ressource: Wikipédia, UTF-8 | https://fr.wikipedia.org/wiki/UTF-8 | français | article | CC BY-SA
+ressource: Wikipédia, Mojibake | https://fr.wikipedia.org/wiki/Mojibake | français | article | CC BY-SA
+ressource: Wikipédia, ISO 8601 | https://fr.wikipedia.org/wiki/ISO_8601 | français | article | CC BY-SA
+ressource: Wikipedia, Mojibake | https://en.wikipedia.org/wiki/Mojibake | anglais | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Transforming data | https://openrefine.org/docs/manual/transforming | anglais | référence | CC BY

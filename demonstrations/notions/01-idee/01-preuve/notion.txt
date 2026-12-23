@@ -1,0 +1,11 @@
+titre: Pourquoi prouver
+genre: liens
+
+ressource: forall x, Calgary, Chapter 1 Arguments | https://forallx.openlogicproject.org/html/Ch1.html | anglais | cours | CC BY
+ressource: Wikibooks, Introduction to Set Theory | https://en.wikibooks.org/wiki/Mathematical_Proof/Introduction_to_Set_Theory | anglais | cours | CC BY-SA
+ressource: Wikipédia, Démonstration (logique et mathématiques) | https://fr.wikipedia.org/wiki/D%C3%A9monstration_(logique_et_math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Axiome | https://fr.wikipedia.org/wiki/Axiome | français | article | CC BY-SA
+ressource: Wikipédia, Conjecture | https://fr.wikipedia.org/wiki/Conjecture | français | article | CC BY-SA
+ressource: Wikipédia, Théorème | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me | français | article | CC BY-SA
+ressource: Wikipedia, Mathematical proof | https://en.wikipedia.org/wiki/Mathematical_proof | anglais | article | CC BY-SA
+ressource: Wikipedia, Conjecture | https://en.wikipedia.org/wiki/Conjecture | anglais | article | CC BY-SA

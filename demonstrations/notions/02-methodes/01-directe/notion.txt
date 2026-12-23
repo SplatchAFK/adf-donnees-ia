@@ -1,0 +1,11 @@
+titre: Tout droit
+genre: liens
+
+ressource: Wikibooks, Methods of Proof/Direct Proof | https://en.wikibooks.org/wiki/Mathematical_Proof/Methods_of_Proof/Direct_Proof | anglais | cours | CC BY-SA
+ressource: Wikipédia, Modus ponens | https://fr.wikipedia.org/wiki/Modus_ponens | français | article | CC BY-SA
+ressource: Wikipédia, Parité (arithmétique) | https://fr.wikipedia.org/wiki/Parit%C3%A9_(arithm%C3%A9tique) | français | article | CC BY-SA
+ressource: Wikipédia, Déduction logique | https://fr.wikipedia.org/wiki/D%C3%A9duction_logique | français | article | CC BY-SA
+ressource: Wikipédia, Déduction naturelle | https://fr.wikipedia.org/wiki/D%C3%A9duction_naturelle | français | article | CC BY-SA
+ressource: Wikipedia, Direct proof | https://en.wikipedia.org/wiki/Direct_proof | anglais | article | CC BY-SA
+ressource: Wikipedia, Parity (mathematics) | https://en.wikipedia.org/wiki/Parity_(mathematics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Natural deduction | https://en.wikipedia.org/wiki/Natural_deduction | anglais | article | CC BY-SA

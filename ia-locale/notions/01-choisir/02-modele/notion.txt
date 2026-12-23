@@ -1,0 +1,11 @@
+titre: Quel modèle
+genre: liens
+
+ressource: Cours de Hugging Face, Les modèles basés sur l’encodeur | https://huggingface.co/learn/llm-course/fr/chapter1/5 | français | cours | Apache 2.0
+ressource: Microsoft, Generative AI for Beginners, Exploring and comparing different llms | https://github.com/microsoft/generative-ai-for-beginners/blob/main/02-exploring-and-comparing-different-llms/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Open source models | https://github.com/microsoft/generative-ai-for-beginners/blob/main/16-open-source-models/README.md | anglais | cours | MIT
+ressource: Wikipédia, Mistral AI | https://fr.wikipedia.org/wiki/Mistral_AI | français | article | CC BY-SA
+ressource: Wikipedia, List of large language models | https://en.wikipedia.org/wiki/List_of_large_language_models | anglais | article | CC BY-SA
+ressource: Wikipedia, Open-source artificial intelligence | https://en.wikipedia.org/wiki/Open-source_artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Llama (language model) | https://en.wikipedia.org/wiki/Llama_(language_model) | anglais | article | CC BY-SA
+ressource: Wikipedia, Mistral AI | https://en.wikipedia.org/wiki/Mistral_AI | anglais | article | CC BY-SA

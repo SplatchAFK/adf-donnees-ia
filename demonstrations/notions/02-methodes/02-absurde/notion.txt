@@ -1,0 +1,10 @@
+titre: Par l'absurde
+genre: liens
+
+ressource: Wikibooks, Methods of Proof/Proof by Contradiction | https://en.wikibooks.org/wiki/Mathematical_Proof/Methods_of_Proof/Proof_by_Contradiction | anglais | cours | CC BY-SA
+ressource: Wikipédia, Raisonnement par l'absurde | https://fr.wikipedia.org/wiki/Raisonnement_par_l'absurde | français | article | CC BY-SA
+ressource: Wikipédia, Racine carrée de 2 | https://fr.wikipedia.org/wiki/Racine_carr%C3%A9e_de_2 | français | article | CC BY-SA
+ressource: Wikipédia, Théorème d'Euclide sur les nombres premiers | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_d'Euclide_sur_les_nombres_premiers | français | article | CC BY-SA
+ressource: Wikipedia, Reductio ad absurdum | https://en.wikipedia.org/wiki/Reductio_ad_absurdum | anglais | article | CC BY-SA
+ressource: Wikipedia, Square root of 2 | https://en.wikipedia.org/wiki/Square_root_of_2 | anglais | article | CC BY-SA
+ressource: Wikipedia, Euclid's theorem | https://en.wikipedia.org/wiki/Euclid's_theorem | anglais | article | CC BY-SA

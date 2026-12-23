@@ -1,0 +1,9 @@
+id: apprentissage
+genre: cursus
+nom: L'apprentissage automatique
+description: Apprendre à partir d'exemples, plutôt que de règles.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Partir du bon pied
+groupe: modeles | Des modèles
+groupe: juger | Juger

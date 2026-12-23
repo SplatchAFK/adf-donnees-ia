@@ -1,0 +1,11 @@
+titre: Ce qu'il ne faut pas lui donner
+genre: liens
+
+ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | français | cours | CC BY
+ressource: Privacy Guides, Chat IA | https://www.privacyguides.org/fr/ai-chat/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Votre plan de sécurité | https://ssd.eff.org/fr/module/votre-plan-de-s%C3%A9curit%C3%A9 | français | cours | CC BY
+ressource: Wikipédia, Donnée personnelle | https://fr.wikipedia.org/wiki/Donn%C3%A9e_personnelle | français | article | CC BY-SA
+ressource: Wikipédia, Fuite d'information | https://fr.wikipedia.org/wiki/Fuite_d'information | français | article | CC BY-SA
+ressource: Wikipedia, Information privacy | https://en.wikipedia.org/wiki/Information_privacy | anglais | article | CC BY-SA
+ressource: Wikipedia, Leakage (machine learning) | https://en.wikipedia.org/wiki/Leakage_(machine_learning) | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, LLM Prompt Injection Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA

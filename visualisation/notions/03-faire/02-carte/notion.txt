@@ -1,0 +1,11 @@
+titre: Sur une carte
+genre: liens
+
+ressource: Introduction aux SIG, QGIS, La production de cartes | https://docs.qgis.org/3.44/fr/docs/gentle_gis_introduction/map_production.html | français | cours | GNU FDL
+ressource: Programming Historian, Creating Choropleth Maps with Python and Folium | https://programminghistorian.org/en/lessons/choropleth-maps-python-folium | anglais | cours | CC BY
+ressource: Programming Historian, Web Mapping with Python and Leaflet | https://programminghistorian.org/en/lessons/mapping-with-python-leaflet | anglais | cours | CC BY
+ressource: Programming Historian, Making an Interactive Web Application with R and Shiny | https://programminghistorian.org/en/lessons/shiny-leaflet-newspaper-map-tutorial | anglais | cours | CC BY
+ressource: Wikipédia, Carte choroplèthe | https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the | français | article | CC BY-SA
+ressource: Wikipédia, Cartogramme | https://fr.wikipedia.org/wiki/Cartogramme | français | article | CC BY-SA
+ressource: Wikipedia, Choropleth map | https://en.wikipedia.org/wiki/Choropleth_map | anglais | article | CC BY-SA
+ressource: Wikipedia, Cartogram | https://en.wikipedia.org/wiki/Cartogram | anglais | article | CC BY-SA

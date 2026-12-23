@@ -1,0 +1,10 @@
+titre: Un carnet pour analyser
+genre: liens
+
+ressource: Programming Historian, Introduction aux carnets Jupyter | https://programminghistorian.org/fr/lecons/introduction-aux-carnets-jupyter-notebooks | français | cours | CC BY
+ressource: Data Carpentry, Before we start | https://datacarpentry.github.io/python-ecology-lesson/00-before-we-start.html | anglais | cours | CC BY
+ressource: Microsoft, Data Science for Beginners, Python | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/2-Working-With-Data/07-python/README.md | anglais | cours | MIT
+ressource: Wikipédia, Jupyter | https://fr.wikipedia.org/wiki/Jupyter | français | article | CC BY-SA
+ressource: Wikipedia, Project Jupyter | https://en.wikipedia.org/wiki/Project_Jupyter | anglais | article | CC BY-SA
+ressource: Wikipedia, Notebook interface | https://en.wikipedia.org/wiki/Notebook_interface | anglais | article | CC BY-SA
+ressource: Wikipedia, Literate programming | https://en.wikipedia.org/wiki/Literate_programming | anglais | article | CC BY-SA

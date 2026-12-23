@@ -1,0 +1,11 @@
+titre: Changer d'avis avec Bayes
+genre: liens
+
+ressource: Dive into Deep Learning, Probability and Statistics | https://d2l.ai/chapter_preliminaries/probability.html | anglais | cours | CC BY-SA
+ressource: Programming Historian, Supervised Classification: The Naive Bayesian Returns to the Old Bailey | https://programminghistorian.org/en/lessons/naive-bayesian | anglais | cours | CC BY
+ressource: Wikipédia, Théorème de Bayes | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Bayes | français | article | CC BY-SA
+ressource: Wikipédia, Inférence bayésienne | https://fr.wikipedia.org/wiki/Inf%C3%A9rence_bay%C3%A9sienne | français | article | CC BY-SA
+ressource: Wikipédia, Sophisme de la fréquence de base | https://fr.wikipedia.org/wiki/Sophisme_de_la_fr%C3%A9quence_de_base | français | article | CC BY-SA
+ressource: Wikipedia, Bayes' theorem | https://en.wikipedia.org/wiki/Bayes'_theorem | anglais | article | CC BY-SA
+ressource: Wikipedia, Bayesian inference | https://en.wikipedia.org/wiki/Bayesian_inference | anglais | article | CC BY-SA
+ressource: Wikipedia, Base rate fallacy | https://en.wikipedia.org/wiki/Base_rate_fallacy | anglais | article | CC BY-SA

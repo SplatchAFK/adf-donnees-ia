@@ -1,0 +1,11 @@
+titre: Des données dans le temps
+genre: liens
+
+ressource: Documentation de pandas, How to handle time series data with ease | https://pandas.pydata.org/docs/getting_started/intro_tutorials/09_timeseries.html | anglais | cours | BSD
+ressource: Documentation de pandas, Time series / date functionality | https://pandas.pydata.org/docs/user_guide/timeseries.html | anglais | cours | BSD
+ressource: Microsoft, ML for Beginners, Introduction | https://github.com/microsoft/ML-For-Beginners/blob/main/7-TimeSeries/1-Introduction/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Averages/Simple moving average | https://rosettacode.org/wiki/Averages/Simple_moving_average | anglais | exemples | GNU FDL
+ressource: Wikipédia, Série temporelle | https://fr.wikipedia.org/wiki/S%C3%A9rie_temporelle | français | article | CC BY-SA
+ressource: Wikipédia, Moyenne mobile | https://fr.wikipedia.org/wiki/Moyenne_mobile | français | article | CC BY-SA
+ressource: Wikipedia, Time series | https://en.wikipedia.org/wiki/Time_series | anglais | article | CC BY-SA
+ressource: Wikipedia, Moving average | https://en.wikipedia.org/wiki/Moving_average | anglais | article | CC BY-SA

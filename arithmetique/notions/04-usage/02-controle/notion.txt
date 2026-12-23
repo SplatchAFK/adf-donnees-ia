@@ -1,0 +1,11 @@
+titre: Le chiffre qui vérifie
+genre: liens
+
+ressource: CP-Algorithms, Chinese Remainder Theorem | https://cp-algorithms.com/algebra/chinese-remainder-theorem.html | anglais | cours | CC BY-SA
+ressource: Exercism, Luhn | https://exercism.org/fr/tracks/python/exercises/luhn | français | exercice | MIT
+ressource: Exercism, Vérificateur d'ISBN | https://exercism.org/fr/tracks/python/exercises/isbn-verifier | français | exercice | MIT
+ressource: Rosetta Code, Luhn test of credit card numbers | https://rosettacode.org/wiki/Luhn_test_of_credit_card_numbers | anglais | exemples | GNU FDL
+ressource: Wikipédia, Formule de Luhn | https://fr.wikipedia.org/wiki/Formule_de_Luhn | français | article | CC BY-SA
+ressource: Wikipédia, International Standard Book Number | https://fr.wikipedia.org/wiki/International_Standard_Book_Number | français | article | CC BY-SA
+ressource: Wikipedia, Luhn algorithm | https://en.wikipedia.org/wiki/Luhn_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Check digit | https://en.wikipedia.org/wiki/Check_digit | anglais | article | CC BY-SA

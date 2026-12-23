@@ -1,0 +1,9 @@
+titre: De proche en proche
+genre: liens
+
+ressource: Wikiversité, Parcours | https://fr.wikiversity.org/wiki/Th%C3%A9orie_des_graphes/Parcours | français | cours | CC BY-SA
+ressource: CP-Algorithms, Breadth-first search | https://cp-algorithms.com/graph/breadth-first-search.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Breadth first search | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/breadth-first-search | anglais | exemples | MIT
+ressource: Rosetta Code, Maze solving | https://rosettacode.org/wiki/Maze_solving | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme de parcours en largeur | https://fr.wikipedia.org/wiki/Algorithme_de_parcours_en_largeur | français | article | CC BY-SA
+ressource: Wikipedia, Breadth-first search | https://en.wikipedia.org/wiki/Breadth-first_search | anglais | article | CC BY-SA

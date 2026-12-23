@@ -1,0 +1,11 @@
+titre: Découper une phrase
+genre: liens
+
+ressource: Cours de spaCy, Chapitre 1 : Recherche de mots, phrases, noms et concepts | https://course.spacy.io/fr/chapter1 | français | cours | MIT
+ressource: Cours de Hugging Face, Les tokenizers | https://huggingface.co/learn/llm-course/fr/chapter2/4 | français | cours | Apache 2.0
+ressource: Programming Historian, Normaliser des données textuelles avec Python | https://programminghistorian.org/fr/lecons/normaliser-donnees-textuelles-python | français | cours | CC BY
+ressource: Microsoft, ML for Beginners, Introduction to NLP | https://github.com/microsoft/ML-For-Beginners/blob/main/6-NLP/1-Introduction-to-NLP/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Tokenize a string | https://rosettacode.org/wiki/Tokenize_a_string | anglais | exemples | GNU FDL
+ressource: Wikipédia, Traitement automatique des langues | https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues | français | article | CC BY-SA
+ressource: Wikipedia, Natural language processing | https://en.wikipedia.org/wiki/Natural_language_processing | anglais | article | CC BY-SA
+ressource: Wikipedia, Lexical analysis | https://en.wikipedia.org/wiki/Lexical_analysis | anglais | article | CC BY-SA

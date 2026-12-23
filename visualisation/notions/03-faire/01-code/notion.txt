@@ -1,0 +1,11 @@
+titre: Avec du code
+genre: liens
+
+ressource: Programming Historian, Créer des visualisations interactives avec Plotly | https://programminghistorian.org/fr/lecons/visualisations-interactives-plotly | français | cours | CC BY
+ressource: Data Carpentry, Making Plots With plotnine | https://datacarpentry.github.io/python-ecology-lesson/07-visualization-ggplot-python.html | anglais | cours | CC BY
+ressource: Software Carpentry, Creating Publication-Quality Graphics with ggplot2 | https://swcarpentry.github.io/r-novice-gapminder/08-plot-ggplot2.html | anglais | cours | CC BY
+ressource: Programming Historian, Creating a Dashboard for Interactive Data Visualization with Dash in Python | https://programminghistorian.org/en/lessons/interactive-data-visualization-dashboard | anglais | cours | CC BY
+ressource: Wikipédia, Matplotlib | https://fr.wikipedia.org/wiki/Matplotlib | français | article | CC BY-SA
+ressource: Wikipédia, D3.js | https://fr.wikipedia.org/wiki/D3.js | français | article | CC BY-SA
+ressource: Wikipedia, Ggplot2 | https://en.wikipedia.org/wiki/Ggplot2 | anglais | article | CC BY-SA
+ressource: Wikipedia, D3.js | https://en.wikipedia.org/wiki/D3.js | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Résoudre un système
+genre: liens
+
+ressource: Interactive Linear Algebra, Row Reduction | https://textbooks.math.gatech.edu/ila/row-reduction.html | anglais | cours | GNU FDL
+ressource: CP-Algorithms, Gauss method for solving system of linear equations | https://cp-algorithms.com/linear_algebra/linear-system-gauss.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Gaussian elimination | https://rosettacode.org/wiki/Gaussian_elimination | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Reduced row echelon form | https://rosettacode.org/wiki/Reduced_row_echelon_form | anglais | exemples | GNU FDL
+ressource: Wikipédia, Élimination de Gauss-Jordan | https://fr.wikipedia.org/wiki/%C3%89limination_de_Gauss-Jordan | français | article | CC BY-SA
+ressource: Wikipedia, Gaussian elimination | https://en.wikipedia.org/wiki/Gaussian_elimination | anglais | article | CC BY-SA
+ressource: Wikipedia, System of linear equations | https://en.wikipedia.org/wiki/System_of_linear_equations | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Publier les siennes
+genre: liens
+
+ressource: Programming Historian, Préserver ses données de recherche | https://programminghistorian.org/fr/lecons/preserver-ses-donnees-de-recherche | français | cours | CC BY
+ressource: Wikipédia, Zenodo | https://fr.wikipedia.org/wiki/Zenodo | français | article | CC BY-SA
+ressource: Wikipédia, Digital Object Identifier | https://fr.wikipedia.org/wiki/Digital_Object_Identifier | français | article | CC BY-SA
+ressource: Wikipédia, Science ouverte | https://fr.wikipedia.org/wiki/Science_ouverte | français | article | CC BY-SA
+ressource: Wikipedia, Data publishing | https://en.wikipedia.org/wiki/Data_publishing | anglais | article | CC BY-SA
+ressource: Wikipedia, Zenodo | https://en.wikipedia.org/wiki/Zenodo | anglais | article | CC BY-SA
+ressource: Wikipedia, Data sharing | https://en.wikipedia.org/wiki/Data_sharing | anglais | article | CC BY-SA
+ressource: Wikipedia, Open science | https://en.wikipedia.org/wiki/Open_science | anglais | article | CC BY-SA

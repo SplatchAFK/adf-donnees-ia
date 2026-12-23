@@ -1,0 +1,11 @@
+titre: Simuler des milliers de fois
+genre: liens
+
+ressource: Documentation de Python, random : Génère des nombres pseudo-aléatoires | https://docs.python.org/fr/3.11/library/random.html | français | cours | PSF
+ressource: Rosetta Code, Monte Carlo methods | https://rosettacode.org/wiki/Monte_Carlo_methods | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Percolation/Mean run density | https://rosettacode.org/wiki/Percolation/Mean_run_density | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Knuth shuffle | https://rosettacode.org/wiki/Knuth_shuffle | anglais | exemples | GNU FDL
+ressource: Wikipédia, Méthode de Monte-Carlo | https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo | français | article | CC BY-SA
+ressource: Wikipédia, Mélange de Fisher-Yates | https://fr.wikipedia.org/wiki/M%C3%A9lange_de_Fisher-Yates | français | article | CC BY-SA
+ressource: Wikipedia, Monte Carlo method | https://en.wikipedia.org/wiki/Monte_Carlo_method | anglais | article | CC BY-SA
+ressource: Wikipedia, Pseudorandom number generator | https://en.wikipedia.org/wiki/Pseudorandom_number_generator | anglais | article | CC BY-SA

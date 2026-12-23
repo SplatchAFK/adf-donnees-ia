@@ -1,0 +1,12 @@
+titre: Les formats courants
+genre: liens
+
+ressource: Programming Historian, Travailler avec des fichiers texte en Python | https://programminghistorian.org/fr/lecons/travailler-avec-des-fichiers-texte | français | cours | CC BY
+ressource: Programming Historian, Introduction aux principes des données ouvertes liées | https://programminghistorian.org/fr/lecons/intro-donnees-ouvertes-liees | français | cours | CC BY
+ressource: Programming Historian, Reshaping JSON with jq | https://programminghistorian.org/en/lessons/json-and-jq | anglais | cours | CC BY
+ressource: Learn X in Y minutes, JSON | https://learnxinyminutes.com/fr/json/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Comma-separated values | https://fr.wikipedia.org/wiki/Comma-separated_values | français | article | CC BY-SA
+ressource: Wikipédia, JavaScript Object Notation | https://fr.wikipedia.org/wiki/JavaScript_Object_Notation | français | article | CC BY-SA
+ressource: Wikipédia, Extensible Markup Language | https://fr.wikipedia.org/wiki/Extensible_Markup_Language | français | article | CC BY-SA
+ressource: Wikipedia, GeoJSON | https://en.wikipedia.org/wiki/GeoJSON | anglais | article | CC BY-SA
+ressource: Wikipedia, XML | https://en.wikipedia.org/wiki/XML | anglais | article | CC BY-SA

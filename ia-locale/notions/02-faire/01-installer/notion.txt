@@ -1,0 +1,12 @@
+titre: L'installer
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Open source models | https://github.com/microsoft/generative-ai-for-beginners/blob/main/16-open-source-models/README.md | anglais | cours | MIT
+ressource: tldr, ollama | https://github.com/tldr-pages/tldr/blob/main/pages/common/ollama.md | anglais | exemples | CC BY
+ressource: Wikipedia, Ollama | https://en.wikipedia.org/wiki/Ollama | anglais | article | CC BY-SA
+ressource: Wikipedia, Llama.cpp | https://en.wikipedia.org/wiki/Llama.cpp | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Main | https://github.com/ollama/ollama/blob/main/README.md | anglais | référence | MIT
+ressource: Documentation d'Ollama, Linux.mdx | https://github.com/ollama/ollama/blob/main/docs/linux.mdx | anglais | référence | MIT
+ressource: Documentation d'Ollama, Windows.mdx | https://github.com/ollama/ollama/blob/main/docs/windows.mdx | anglais | référence | MIT
+ressource: ArchWiki, Ollama | https://wiki.archlinux.org/title/Ollama | anglais | référence | GNU FDL
+ressource: llama.cpp, Install | https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md | anglais | référence | MIT

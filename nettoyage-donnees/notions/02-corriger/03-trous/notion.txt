@@ -1,0 +1,11 @@
+titre: Des cases vides
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Data preparation | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/2-Working-With-Data/08-data-preparation/README.md | anglais | cours | MIT
+ressource: Data Carpentry, Data Types and Formats | https://datacarpentry.github.io/python-ecology-lesson/04-data-types-and-format.html | anglais | cours | CC BY
+ressource: Documentation de pandas, Working with missing data | https://pandas.pydata.org/docs/user_guide/missing_data.html | anglais | cours | BSD
+ressource: Software Carpentry, Missing Data | https://swcarpentry.github.io/sql-novice-survey/05-null.html | anglais | cours | CC BY
+ressource: Wikipédia, Données manquantes | https://fr.wikipedia.org/wiki/Donn%C3%A9es_manquantes | français | article | CC BY-SA
+ressource: Wikipedia, Missing data | https://en.wikipedia.org/wiki/Missing_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Imputation (statistics) | https://en.wikipedia.org/wiki/Imputation_(statistics) | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Imputation of missing values | https://scikit-learn.org/stable/modules/impute.html | anglais | référence | BSD

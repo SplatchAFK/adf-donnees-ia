@@ -1,0 +1,10 @@
+titre: Vrai et faux
+genre: liens
+
+ressource: Wikiversité, Introduction | https://fr.wikiversity.org/wiki/Logique_de_base/Introduction | français | cours | CC BY-SA
+ressource: forall x, Calgary, Chapter 1 Arguments | https://forallx.openlogicproject.org/html/Ch1.html | anglais | cours | CC BY
+ressource: Wikipédia, Logique | https://fr.wikipedia.org/wiki/Logique | français | article | CC BY-SA
+ressource: Wikipédia, Calcul des propositions | https://fr.wikipedia.org/wiki/Calcul_des_propositions | français | article | CC BY-SA
+ressource: Wikipédia, Principe du tiers exclu | https://fr.wikipedia.org/wiki/Principe_du_tiers_exclu | français | article | CC BY-SA
+ressource: Wikipedia, Propositional logic | https://en.wikipedia.org/wiki/Propositional_logic | anglais | article | CC BY-SA
+ressource: Wikipedia, Truth value | https://en.wikipedia.org/wiki/Truth_value | anglais | article | CC BY-SA

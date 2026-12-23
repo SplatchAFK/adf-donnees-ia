@@ -1,0 +1,11 @@
+titre: Ensemble ne veut pas dire à cause de
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Stats and probability | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/04-stats-and-probability/README.md | anglais | cours | MIT
+ressource: Wikipédia, Corrélation n'implique pas causalité | https://fr.wikipedia.org/wiki/Corr%C3%A9lation_n'implique_pas_causalit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Facteur de confusion | https://fr.wikipedia.org/wiki/Facteur_de_confusion | français | article | CC BY-SA
+ressource: Wikipédia, Essai randomisé contrôlé | https://fr.wikipedia.org/wiki/Essai_randomis%C3%A9_contr%C3%B4l%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Correlation does not imply causation | https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation | anglais | article | CC BY-SA
+ressource: Wikipedia, Confounding | https://en.wikipedia.org/wiki/Confounding | anglais | article | CC BY-SA
+ressource: Wikipedia, Randomized controlled trial | https://en.wikipedia.org/wiki/Randomized_controlled_trial | anglais | article | CC BY-SA
+ressource: Wikipedia, Spurious relationship | https://en.wikipedia.org/wiki/Spurious_relationship | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Regarder avant de toucher
+genre: liens
+
+ressource: Data Carpentry, Working with OpenRefine | https://datacarpentry.github.io/openrefine-socialsci/02-working-with-openrefine.html | anglais | cours | CC BY
+ressource: Microsoft, Data Science for Beginners, Data preparation | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/2-Working-With-Data/08-data-preparation/README.md | anglais | cours | MIT
+ressource: Data Carpentry, Starting With Data | https://datacarpentry.github.io/python-ecology-lesson/02-starting-with-data.html | anglais | cours | CC BY
+ressource: Wikipédia, Nettoyage de données | https://fr.wikipedia.org/wiki/Nettoyage_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Exploratory data analysis | https://en.wikipedia.org/wiki/Exploratory_data_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Data profiling | https://en.wikipedia.org/wiki/Data_profiling | anglais | article | CC BY-SA
+ressource: Wikipedia, Data cleansing | https://en.wikipedia.org/wiki/Data_cleansing | anglais | article | CC BY-SA
+ressource: Documentation d'OpenRefine, Exploring data | https://openrefine.org/docs/manual/exploring | anglais | référence | CC BY

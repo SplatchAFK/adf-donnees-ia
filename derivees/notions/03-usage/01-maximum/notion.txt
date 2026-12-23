@@ -1,0 +1,11 @@
+titre: Trouver un maximum
+genre: liens
+
+ressource: Wikibooks, Extrema and Points of Inflection | https://en.wikibooks.org/wiki/Calculus/Extrema_and_Points_of_Inflection | anglais | cours | CC BY-SA
+ressource: Wikibooks, Optimization | https://en.wikibooks.org/wiki/Calculus/Optimization | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Gradient descent | https://rosettacode.org/wiki/Gradient_descent | anglais | exemples | GNU FDL
+ressource: Wikipédia, Extremum | https://fr.wikipedia.org/wiki/Extremum | français | article | CC BY-SA
+ressource: Wikipédia, Optimisation (mathématiques) | https://fr.wikipedia.org/wiki/Optimisation_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipedia, Maximum and minimum | https://en.wikipedia.org/wiki/Maximum_and_minimum | anglais | article | CC BY-SA
+ressource: Wikipedia, Critical point (mathematics) | https://en.wikipedia.org/wiki/Critical_point_(mathematics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Convex function | https://en.wikipedia.org/wiki/Convex_function | anglais | article | CC BY-SA

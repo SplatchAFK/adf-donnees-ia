@@ -1,0 +1,11 @@
+titre: À quel point ça varie
+genre: liens
+
+ressource: Wikibooks, Summary/Variance | https://en.wikibooks.org/wiki/Statistics/Summary/Variance | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Cumulative standard deviation | https://rosettacode.org/wiki/Cumulative_standard_deviation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Écart type | https://fr.wikipedia.org/wiki/%C3%89cart_type | français | article | CC BY-SA
+ressource: Wikipédia, Variance (mathématiques) | https://fr.wikipedia.org/wiki/Variance_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Quartile | https://fr.wikipedia.org/wiki/Quartile | français | article | CC BY-SA
+ressource: Wikipedia, Standard deviation | https://en.wikipedia.org/wiki/Standard_deviation | anglais | article | CC BY-SA
+ressource: Wikipedia, Interquartile range | https://en.wikipedia.org/wiki/Interquartile_range | anglais | article | CC BY-SA
+ressource: Wikipedia, Outlier | https://en.wikipedia.org/wiki/Outlier | anglais | article | CC BY-SA

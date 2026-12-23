@@ -1,0 +1,10 @@
+titre: Pour les suites
+genre: liens
+
+ressource: Dive into Deep Learning, Sequence Models | https://d2l.ai/chapter_recurrent-neural-networks/index.html | anglais | cours | CC BY-SA
+ressource: Microsoft, AI for Beginners, RNN | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/16-RNN/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Attention | https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Réseau de neurones récurrents | https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_r%C3%A9currents | français | article | CC BY-SA
+ressource: Wikipedia, Recurrent neural network | https://en.wikipedia.org/wiki/Recurrent_neural_network | anglais | article | CC BY-SA
+ressource: Wikipedia, Long short-term memory | https://en.wikipedia.org/wiki/Long_short-term_memory | anglais | article | CC BY-SA
+ressource: Wikipedia, Transformer (deep learning) | https://en.wikipedia.org/wiki/Transformer_(deep_learning) | anglais | article | CC BY-SA

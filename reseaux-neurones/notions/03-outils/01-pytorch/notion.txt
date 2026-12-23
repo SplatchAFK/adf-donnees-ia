@@ -1,0 +1,10 @@
+titre: Avec PyTorch
+genre: liens
+
+ressource: Microsoft, AI for Beginners, Frameworks | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/3-NeuralNetworks/05-Frameworks/README.md | anglais | cours | MIT
+ressource: Tutoriels de PyTorch, Learn the Basics | https://docs.pytorch.org/tutorials/beginner/basics/intro.html | anglais | exemples | BSD
+ressource: Tutoriels de PyTorch, Quickstart | https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html | anglais | exemples | BSD
+ressource: Tutoriels de PyTorch, Build the Neural Network | https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html | anglais | exemples | BSD
+ressource: Tutoriels de PyTorch, Optimizing Model Parameters | https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html | anglais | exemples | BSD
+ressource: Wikipédia, PyTorch | https://fr.wikipedia.org/wiki/PyTorch | français | article | CC BY-SA
+ressource: Wikipedia, PyTorch | https://en.wikipedia.org/wiki/PyTorch | anglais | article | CC BY-SA

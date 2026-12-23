@@ -1,0 +1,10 @@
+id: graphes
+genre: cursus
+nom: Les graphes
+description: Des points, des liens, et le chemin le plus court.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: parcourir | Le parcourir
+groupe: chemins | Les chemins
+groupe: reel | Dans la vraie vie

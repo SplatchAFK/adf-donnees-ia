@@ -1,0 +1,11 @@
+titre: Un fichier trop gros
+genre: liens
+
+ressource: Programming Historian, Compter et exploiter ses donnees de recherche avec Unix | https://programminghistorian.org/fr/lecons/compter-exploiter-donnees-unix | français | cours | CC BY
+ressource: Documentation de pandas, Scaling to large datasets | https://pandas.pydata.org/docs/user_guide/scale.html | anglais | cours | BSD
+ressource: Data Carpentry, Accessing SQLite Databases Using Python and Pandas | https://datacarpentry.github.io/python-ecology-lesson/09-working-with-sql.html | anglais | cours | CC BY
+ressource: Documentation de pandas, Enhancing performance | https://pandas.pydata.org/docs/user_guide/enhancingperf.html | anglais | cours | BSD
+ressource: Wikipédia, Big data | https://fr.wikipedia.org/wiki/Big_data | français | article | CC BY-SA
+ressource: Wikipedia, Big data | https://en.wikipedia.org/wiki/Big_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Apache Parquet | https://en.wikipedia.org/wiki/Apache_Parquet | anglais | article | CC BY-SA
+ressource: Wikipedia, Data orientation | https://en.wikipedia.org/wiki/Data_orientation | anglais | article | CC BY-SA

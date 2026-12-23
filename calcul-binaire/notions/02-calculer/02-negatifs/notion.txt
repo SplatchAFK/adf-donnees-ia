@@ -1,0 +1,11 @@
+titre: Les nombres négatifs
+genre: liens
+
+ressource: Wikilivres, Le codage des nombres | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/Le_codage_des_nombres | français | cours | CC BY-SA
+ressource: Rosetta Code, Integer overflow | https://rosettacode.org/wiki/Integer_overflow | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Two's complement | https://rosettacode.org/wiki/Two's_complement | anglais | exemples | GNU FDL
+ressource: Wikipédia, Complément à deux | https://fr.wikipedia.org/wiki/Compl%C3%A9ment_%C3%A0_deux | français | article | CC BY-SA
+ressource: Wikipédia, Dépassement d'entier | https://fr.wikipedia.org/wiki/D%C3%A9passement_d'entier | français | article | CC BY-SA
+ressource: Wikipedia, Two's complement | https://en.wikipedia.org/wiki/Two's_complement | anglais | article | CC BY-SA
+ressource: Wikipedia, Signed number representations | https://en.wikipedia.org/wiki/Signed_number_representations | anglais | article | CC BY-SA
+ressource: Wikipedia, Sign bit | https://en.wikipedia.org/wiki/Sign_bit | anglais | article | CC BY-SA

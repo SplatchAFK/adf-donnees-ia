@@ -1,0 +1,10 @@
+titre: Être prévenu quand ça casse
+genre: liens
+
+ressource: School of SRE, Prerequisites | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/introduction/ | anglais | cours | CC BY
+ressource: School of SRE, Proactive monitoring using alerts | https://linkedin.github.io/school-of-sre/level101/metrics_and_monitoring/alerts/ | anglais | cours | CC BY
+ressource: Documentation d'Apache Airflow, Logging & Monitoring | https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/logging-monitoring/index.html | anglais | cours | Apache 2.0
+ressource: Wikipédia, Représentation d'état | https://fr.wikipedia.org/wiki/Repr%C3%A9sentation_d'%C3%A9tat | français | article | CC BY-SA
+ressource: Wikipedia, Data quality | https://en.wikipedia.org/wiki/Data_quality | anglais | article | CC BY-SA
+ressource: Wikipedia, Anomaly detection | https://en.wikipedia.org/wiki/Anomaly_detection | anglais | article | CC BY-SA
+ressource: Wikipedia, Observability (software) | https://en.wikipedia.org/wiki/Observability_(software) | anglais | article | CC BY-SA

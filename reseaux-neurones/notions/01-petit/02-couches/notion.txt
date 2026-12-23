@@ -1,0 +1,10 @@
+titre: Des couches de neurones
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Réseaux de neurones: nœuds et couches cachées | https://developers.google.com/machine-learning/crash-course/neural-networks/nodes-hidden-layers?hl=fr | français | cours | CC BY
+ressource: Microsoft, AI for Beginners, NeuralNetworks | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/3-NeuralNetworks/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Multilayer Perceptrons | https://d2l.ai/chapter_multilayer-perceptrons/mlp.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Réseau de neurones artificiels | https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels | français | article | CC BY-SA
+ressource: Wikipédia, Perceptron multicouche | https://fr.wikipedia.org/wiki/Perceptron_multicouche | français | article | CC BY-SA
+ressource: Wikipedia, Neural network (machine learning) | https://en.wikipedia.org/wiki/Neural_network_(machine_learning) | anglais | article | CC BY-SA
+ressource: Wikipedia, Activation function | https://en.wikipedia.org/wiki/Activation_function | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Trouver des groupes tout seul
+genre: liens
+
+ressource: Microsoft, ML for Beginners, Visualize | https://github.com/microsoft/ML-For-Beginners/blob/main/5-Clustering/1-Visualize/README.md | anglais | cours | MIT
+ressource: Microsoft, ML for Beginners, K Means | https://github.com/microsoft/ML-For-Beginners/blob/main/5-Clustering/2-K-Means/README.md | anglais | cours | MIT
+ressource: Programming Historian, Clustering with Scikit-Learn in Python | https://programminghistorian.org/en/lessons/clustering-with-scikit-learn-in-python | anglais | cours | CC BY
+ressource: Rosetta Code, K-means++ clustering | https://rosettacode.org/wiki/K-means%2B%2B_clustering | anglais | exemples | GNU FDL
+ressource: Wikipédia, K-moyennes | https://fr.wikipedia.org/wiki/K-moyennes | français | article | CC BY-SA
+ressource: Wikipedia, K-means clustering | https://en.wikipedia.org/wiki/K-means_clustering | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Clustering | https://scikit-learn.org/stable/modules/clustering.html | anglais | référence | BSD

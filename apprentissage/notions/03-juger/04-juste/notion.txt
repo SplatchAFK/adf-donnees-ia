@@ -1,0 +1,10 @@
+titre: Est-il juste avec chacun
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Équité | https://developers.google.com/machine-learning/crash-course/fairness?hl=fr | français | cours | CC BY
+ressource: Microsoft, ML for Beginners, Fairness | https://github.com/microsoft/ML-For-Beginners/blob/main/1-Introduction/3-fairness/README.md | anglais | cours | MIT
+ressource: Microsoft, ML for Beginners, Debugging ML Models | https://github.com/microsoft/ML-For-Beginners/blob/main/9-Real-World/2-Debugging-ML-Models/README.md | anglais | cours | MIT
+ressource: Wikipédia, Biais algorithmique | https://fr.wikipedia.org/wiki/Biais_algorithmique | français | article | CC BY-SA
+ressource: Wikipedia, Fairness (machine learning) | https://en.wikipedia.org/wiki/Fairness_(machine_learning) | anglais | article | CC BY-SA
+ressource: Wikipedia, Algorithmic bias | https://en.wikipedia.org/wiki/Algorithmic_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Explainable artificial intelligence | https://en.wikipedia.org/wiki/Explainable_artificial_intelligence | anglais | article | CC BY-SA

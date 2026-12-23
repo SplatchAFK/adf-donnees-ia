@@ -1,0 +1,11 @@
+titre: L'attaquer pour l'améliorer
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Securing ai applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/13-securing-ai-applications/README.md | anglais | cours | MIT
+ressource: Wikipédia, Test d'intrusion | https://fr.wikipedia.org/wiki/Test_d'intrusion | français | article | CC BY-SA
+ressource: Wikipédia, Prime aux bogues | https://fr.wikipedia.org/wiki/Prime_aux_bogues | français | article | CC BY-SA
+ressource: Wikipedia, Red team | https://en.wikipedia.org/wiki/Red_team | anglais | article | CC BY-SA
+ressource: Wikipedia, Penetration test | https://en.wikipedia.org/wiki/Penetration_test | anglais | article | CC BY-SA
+ressource: Wikipedia, Bug bounty program | https://en.wikipedia.org/wiki/Bug_bounty_program | anglais | article | CC BY-SA
+ressource: Wikipedia, Threat model | https://en.wikipedia.org/wiki/Threat_model | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Vulnerability Disclosure Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html | anglais | référence | CC BY-SA

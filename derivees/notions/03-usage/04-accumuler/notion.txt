@@ -1,0 +1,11 @@
+titre: Et dans l'autre sens
+genre: liens
+
+ressource: Active Calculus, Section 4.1 Determining distance traveled from velocity | https://activecalculus.org/single/sec-4-1-velocity-distance.html | anglais | cours | CC BY-SA
+ressource: Active Calculus, Section 4.4 The Fundamental Theorem of Calculus | https://activecalculus.org/single/sec-4-4-FTC.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Integration by Simpson's formula | https://cp-algorithms.com/num_methods/simpson-integration.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Numerical integration | https://rosettacode.org/wiki/Numerical_integration | anglais | exemples | GNU FDL
+ressource: Wikipédia, Intégration (mathématiques) | https://fr.wikipedia.org/wiki/Int%C3%A9gration_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Théorème fondamental de l'analyse | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_fondamental_de_l'analyse | français | article | CC BY-SA
+ressource: Wikipedia, Integral | https://en.wikipedia.org/wiki/Integral | anglais | article | CC BY-SA
+ressource: Wikipedia, Fundamental theorem of calculus | https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Beaucoup de données
+genre: liens
+
+ressource: School of SRE, Evolution of Hadoop | https://linkedin.github.io/school-of-sre/level101/big_data/evolution/ | anglais | cours | CC BY
+ressource: School of SRE, Tasks and conclusion | https://linkedin.github.io/school-of-sre/level101/big_data/tasks/ | anglais | cours | CC BY
+ressource: Wikipédia, MapReduce | https://fr.wikipedia.org/wiki/MapReduce | français | article | CC BY-SA
+ressource: Wikipédia, Apache Spark | https://fr.wikipedia.org/wiki/Apache_Spark | français | article | CC BY-SA
+ressource: Wikipédia, Hadoop | https://fr.wikipedia.org/wiki/Hadoop | français | article | CC BY-SA
+ressource: Wikipedia, MapReduce | https://en.wikipedia.org/wiki/MapReduce | anglais | article | CC BY-SA
+ressource: Wikipedia, Apache Spark | https://en.wikipedia.org/wiki/Apache_Spark | anglais | article | CC BY-SA
+ressource: Wikipedia, Data lake | https://en.wikipedia.org/wiki/Data_lake | anglais | article | CC BY-SA
+ressource: Wikipedia, Apache Parquet | https://en.wikipedia.org/wiki/Apache_Parquet | anglais | article | CC BY-SA

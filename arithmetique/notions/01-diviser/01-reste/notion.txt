@@ -1,0 +1,9 @@
+titre: Le reste d'une division
+genre: liens
+
+ressource: Wikiversité, Divisibilité et congruences dans Z | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Divisibilit%C3%A9_et_congruences_dans_Z | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Division euclidienne | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Exercices/Division_euclidienne | français | exercice | CC BY-SA
+ressource: Wikipédia, Division euclidienne | https://fr.wikipedia.org/wiki/Division_euclidienne | français | article | CC BY-SA
+ressource: Wikipédia, Modulo (opération) | https://fr.wikipedia.org/wiki/Modulo_(op%C3%A9ration) | français | article | CC BY-SA
+ressource: Wikipedia, Euclidean division | https://en.wikipedia.org/wiki/Euclidean_division | anglais | article | CC BY-SA
+ressource: Wikipedia, Modulo | https://en.wikipedia.org/wiki/Modulo | anglais | article | CC BY-SA

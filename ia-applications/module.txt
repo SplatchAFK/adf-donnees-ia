@@ -1,0 +1,9 @@
+id: ia-applications
+genre: cursus
+nom: Créer avec l'IA
+description: Relier un modèle à un vrai besoin.
+version: 0.1.0
+base: 0.1.0
+groupe: utile | Utile d'abord
+groupe: brancher | Le brancher
+groupe: tenir | Quand il se trompe

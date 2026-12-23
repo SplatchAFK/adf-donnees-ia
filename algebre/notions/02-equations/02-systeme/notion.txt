@@ -1,0 +1,10 @@
+titre: Deux inconnues
+genre: liens
+
+ressource: Interactive Linear Algebra, Systems of Linear Equations | https://textbooks.math.gatech.edu/ila/systems-of-eqns.html | anglais | cours | GNU FDL
+ressource: Wikibooks, Chapter 7/Systems of Equations | https://en.wikibooks.org/wiki/Algebra/Chapter_7/Systems_of_Equations | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Cramer's rule | https://rosettacode.org/wiki/Cramer's_rule | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Gaussian elimination | https://rosettacode.org/wiki/Gaussian_elimination | anglais | exemples | GNU FDL
+ressource: Wikipédia, Système d'équations linéaires | https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'%C3%A9quations_lin%C3%A9aires | français | article | CC BY-SA
+ressource: Wikipédia, Élimination de Gauss-Jordan | https://fr.wikipedia.org/wiki/%C3%89limination_de_Gauss-Jordan | français | article | CC BY-SA
+ressource: Wikipedia, System of linear equations | https://en.wikipedia.org/wiki/System_of_linear_equations | anglais | article | CC BY-SA

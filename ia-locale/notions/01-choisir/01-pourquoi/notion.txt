@@ -1,0 +1,11 @@
+titre: Pourquoi chez soi
+genre: liens
+
+ressource: Privacy Guides, Chat IA | https://www.privacyguides.org/fr/ai-chat/ | français | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | français | cours | CC BY
+ressource: Microsoft, Generative AI for Beginners, Slm | https://github.com/microsoft/generative-ai-for-beginners/blob/main/19-slm/README.md | anglais | cours | MIT
+ressource: Wikipédia, Edge computing | https://fr.wikipedia.org/wiki/Edge_computing | français | article | CC BY-SA
+ressource: Wikipédia, Vie privée et informatique | https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e_et_informatique | français | article | CC BY-SA
+ressource: Wikipedia, Edge computing | https://en.wikipedia.org/wiki/Edge_computing | anglais | article | CC BY-SA
+ressource: Wikipedia, Local-first software | https://en.wikipedia.org/wiki/Local-first_software | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Main | https://github.com/ollama/ollama/blob/main/README.md | anglais | référence | MIT

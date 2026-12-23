@@ -1,0 +1,10 @@
+titre: Deviner le mot suivant
+genre: liens
+
+ressource: Microsoft, AI for Beginners, LanguageModeling | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/15-LanguageModeling/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Language Models | https://d2l.ai/chapter_recurrent-neural-networks/language-model.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Markov chain text generator | https://rosettacode.org/wiki/Markov_chain_text_generator | anglais | exemples | GNU FDL
+ressource: Wikipédia, Modèle de langage | https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage | français | article | CC BY-SA
+ressource: Wikipédia, Chaîne de Markov | https://fr.wikipedia.org/wiki/Cha%C3%AEne_de_Markov | français | article | CC BY-SA
+ressource: Wikipedia, Language model | https://en.wikipedia.org/wiki/Language_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Word n-gram language model | https://en.wikipedia.org/wiki/Word_n-gram_language_model | anglais | article | CC BY-SA

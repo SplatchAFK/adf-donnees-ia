@@ -1,0 +1,10 @@
+titre: Des vecteurs partout
+genre: liens
+
+ressource: Wikilivres, Faire ses premiers pas | https://fr.wikibooks.org/wiki/Programmer_en_R/Faire_ses_premiers_pas | français | cours | CC BY-SA
+ressource: Wikilivres, Les types de base | https://fr.wikibooks.org/wiki/Programmer_en_R/Les_types_de_base | français | cours | CC BY-SA
+ressource: Programming Historian, Analyser des données tabulaires avec R | https://programminghistorian.org/fr/lecons/analyse-donnees-tabulaires-R | français | cours | CC BY
+ressource: Software Carpentry, Vectorization | https://swcarpentry.github.io/r-novice-gapminder/09-vectorization.html | anglais | cours | CC BY
+ressource: Wikibooks, Data types | https://en.wikibooks.org/wiki/R_Programming/Data_types | anglais | cours | CC BY-SA
+ressource: Exercism, Grains | https://exercism.org/fr/tracks/r/exercises/grains | français | exercice | MIT
+ressource: Rosetta Code, Arrays, R | https://rosettacode.org/wiki/Arrays#R | anglais | exemples | GNU FDL

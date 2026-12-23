@@ -1,0 +1,9 @@
+titre: Les règles
+genre: liens
+
+ressource: Active Calculus, Section 2.1 Elementary derivative rules | https://activecalculus.org/single/sec-2-1-elem-rules.html | anglais | cours | CC BY-SA
+ressource: Active Calculus, Section 2.3 The product and quotient rules | https://activecalculus.org/single/sec-2-3-prod-quot.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Opérations sur les dérivées | https://fr.wikipedia.org/wiki/Op%C3%A9rations_sur_les_d%C3%A9riv%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Règle du produit | https://fr.wikipedia.org/wiki/R%C3%A8gle_du_produit | français | article | CC BY-SA
+ressource: Wikipedia, Differentiation rules | https://en.wikipedia.org/wiki/Differentiation_rules | anglais | article | CC BY-SA
+ressource: Wikipedia, Product rule | https://en.wikipedia.org/wiki/Product_rule | anglais | article | CC BY-SA

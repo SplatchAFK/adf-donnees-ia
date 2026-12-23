@@ -1,0 +1,10 @@
+titre: Avec plusieurs variables
+genre: liens
+
+ressource: Dive into Deep Learning, Calculus | https://d2l.ai/chapter_preliminaries/calculus.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Landscapes and Gradient Descent | https://d2l.ai/chapter_optimization/gd.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Dérivée partielle | https://fr.wikipedia.org/wiki/D%C3%A9riv%C3%A9e_partielle | français | article | CC BY-SA
+ressource: Wikipédia, Gradient | https://fr.wikipedia.org/wiki/Gradient | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme du gradient | https://fr.wikipedia.org/wiki/Algorithme_du_gradient | français | article | CC BY-SA
+ressource: Wikipedia, Partial derivative | https://en.wikipedia.org/wiki/Partial_derivative | anglais | article | CC BY-SA
+ressource: Wikipedia, Gradient | https://en.wikipedia.org/wiki/Gradient | anglais | article | CC BY-SA

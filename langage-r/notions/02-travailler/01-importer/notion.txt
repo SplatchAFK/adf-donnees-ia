@@ -1,0 +1,10 @@
+titre: Importer un fichier
+genre: liens
+
+ressource: Wikilivres, Importer un fichier CSV | https://fr.wikibooks.org/wiki/Programmer_en_R/Importer_un_fichier_CSV | français | cours | CC BY-SA
+ressource: Wikilivres, Importer des données depuis un tableur | https://fr.wikibooks.org/wiki/Programmer_en_R/Importer_des_donn%C3%A9es_depuis_un_tableur | français | cours | CC BY-SA
+ressource: Programming Historian, Analyser des données tabulaires avec R | https://programminghistorian.org/fr/lecons/analyse-donnees-tabulaires-R | français | cours | CC BY
+ressource: Wikilivres, Import un fichier JSON | https://fr.wikibooks.org/wiki/Programmer_en_R/Import_un_fichier_JSON | français | cours | CC BY-SA
+ressource: Wikibooks, Importing and exporting data | https://en.wikibooks.org/wiki/R_Programming/Importing_and_exporting_data | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Writing Data | https://swcarpentry.github.io/r-novice-gapminder/11-writing-data.html | anglais | cours | CC BY
+ressource: Programming Historian, Introduction to MySQL with R | https://programminghistorian.org/en/lessons/getting-started-with-mysql-using-r | anglais | cours | CC BY

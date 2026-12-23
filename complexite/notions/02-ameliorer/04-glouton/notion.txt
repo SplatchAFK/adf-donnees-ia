@@ -1,0 +1,11 @@
+titre: Prendre le meilleur tout de suite
+genre: liens
+
+ressource: Wikibooks, Greedy Algorithms | https://en.wikibooks.org/wiki/Algorithms/Greedy_Algorithms | anglais | cours | CC BY-SA
+ressource: Exercism, Rendu de monnaie | https://exercism.org/fr/tracks/python/exercises/change | français | exercice | MIT
+ressource: Rosetta Code, Knapsack problem/Continuous | https://rosettacode.org/wiki/Knapsack_problem/Continuous | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Huffman coding | https://rosettacode.org/wiki/Huffman_coding | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme glouton | https://fr.wikipedia.org/wiki/Algorithme_glouton | français | article | CC BY-SA
+ressource: Wikipédia, Problème du sac à dos | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_sac_%C3%A0_dos | français | article | CC BY-SA
+ressource: Wikipedia, Greedy algorithm | https://en.wikipedia.org/wiki/Greedy_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Knapsack problem | https://en.wikipedia.org/wiki/Knapsack_problem | anglais | article | CC BY-SA

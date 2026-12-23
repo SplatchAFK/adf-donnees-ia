@@ -1,0 +1,11 @@
+titre: Compter et regrouper
+genre: liens
+
+ressource: Wikilivres, Fonctions | https://fr.wikibooks.org/wiki/MySQL/Fonctions | français | cours | CC BY-SA
+ressource: Software Carpentry, Aggregation | https://swcarpentry.github.io/sql-novice-survey/06-agg.html | anglais | cours | CC BY
+ressource: Data Carpentry, Aggregating and Grouping Data | https://datacarpentry.github.io/sql-ecology-lesson/02-sql-aggregation.html | anglais | cours | CC BY
+ressource: Wikibooks, SELECT: Grouping | https://en.wikibooks.org/wiki/Structured_Query_Language/SELECT:_Grouping | anglais | cours | CC BY-SA
+ressource: SQL Murder Mystery, une enquête à résoudre en SQL | https://github.com/NUKnightLab/sql-mysteries | anglais | exercice | MIT
+ressource: Wikipedia, Aggregate function | https://en.wikipedia.org/wiki/Aggregate_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Group by (SQL) | https://en.wikipedia.org/wiki/Group_by_(SQL) | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, Built-in Aggregate Functions | https://sqlite.org/lang_aggfunc.html | anglais | référence | domaine public

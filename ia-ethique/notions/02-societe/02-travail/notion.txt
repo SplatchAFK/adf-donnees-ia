@@ -1,0 +1,10 @@
+titre: Le travail et les auteurs
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipédia, Chômage technologique | https://fr.wikipedia.org/wiki/Ch%C3%B4mage_technologique | français | article | CC BY-SA
+ressource: Wikipédia, Travail numérique | https://fr.wikipedia.org/wiki/Travail_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipedia, Artificial intelligence and copyright | https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright | anglais | article | CC BY-SA
+ressource: Wikipedia, Technological unemployment | https://en.wikipedia.org/wiki/Technological_unemployment | anglais | article | CC BY-SA
+ressource: Wikipedia, Ghost work | https://en.wikipedia.org/wiki/Ghost_work | anglais | article | CC BY-SA
+ressource: Wikipedia, Workplace impact of artificial intelligence | https://en.wikipedia.org/wiki/Workplace_impact_of_artificial_intelligence | anglais | article | CC BY-SA

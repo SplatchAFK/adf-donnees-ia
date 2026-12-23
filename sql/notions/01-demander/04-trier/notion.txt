@@ -1,0 +1,9 @@
+titre: Trier et enlever les doublons
+genre: liens
+
+ressource: Wikilivres, Exemples | https://fr.wikibooks.org/wiki/Programmation_SQL/Exemples | français | cours | CC BY-SA
+ressource: Wikilivres, Requêtes | https://fr.wikibooks.org/wiki/MySQL/Requ%C3%AAtes | français | cours | CC BY-SA
+ressource: Software Carpentry, Sorting and Removing Duplicates | https://swcarpentry.github.io/sql-novice-survey/02-sort-dup.html | anglais | cours | CC BY
+ressource: Wikibooks, Eliminate Duplicates | https://en.wikibooks.org/wiki/Structured_Query_Language/Eliminate_Duplicates | anglais | cours | CC BY-SA
+ressource: Wikipedia, Order by | https://en.wikipedia.org/wiki/Order_by | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, SELECT | https://sqlite.org/lang_select.html | anglais | référence | domaine public

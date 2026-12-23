@@ -1,0 +1,11 @@
+titre: L'attention
+genre: liens
+
+ressource: Cours de Hugging Face, Comment fonctionnent les transformers ? | https://huggingface.co/learn/llm-course/fr/chapter1/4 | français | cours | Apache 2.0
+ressource: Microsoft, AI for Beginners, Transformers | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/18-Transformers/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Attention | https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, The Transformer Block | https://d2l.ai/chapter_attention-mechanisms-and-transformers/transformer.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Transformeur | https://fr.wikipedia.org/wiki/Transformeur | français | article | CC BY-SA
+ressource: Wikipedia, Transformer (deep learning) | https://en.wikipedia.org/wiki/Transformer_(deep_learning) | anglais | article | CC BY-SA
+ressource: Wikipedia, Attention (machine learning) | https://en.wikipedia.org/wiki/Attention_(machine_learning) | anglais | article | CC BY-SA
+ressource: Wikipedia, Attention Is All You Need | https://en.wikipedia.org/wiki/Attention_Is_All_You_Need | anglais | article | CC BY-SA

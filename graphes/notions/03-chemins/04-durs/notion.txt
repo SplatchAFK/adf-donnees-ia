@@ -1,0 +1,10 @@
+titre: Des problèmes très durs
+genre: liens
+
+ressource: CP-Algorithms, Maximum flow - Ford-Fulkerson and Edmonds-Karp | https://cp-algorithms.com/graph/edmonds_karp.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Travelling salesman | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/travelling-salesman | anglais | exemples | MIT
+ressource: Wikipédia, Problème du voyageur de commerce | https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_voyageur_de_commerce | français | article | CC BY-SA
+ressource: Wikipédia, Coloration de graphe | https://fr.wikipedia.org/wiki/Coloration_de_graphe | français | article | CC BY-SA
+ressource: Wikipédia, Théorème des quatre couleurs | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_quatre_couleurs | français | article | CC BY-SA
+ressource: Wikipedia, Travelling salesman problem | https://en.wikipedia.org/wiki/Travelling_salesman_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Graph coloring | https://en.wikipedia.org/wiki/Graph_coloring | anglais | article | CC BY-SA

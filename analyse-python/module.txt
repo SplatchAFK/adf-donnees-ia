@@ -1,0 +1,9 @@
+id: analyse-python
+genre: cursus
+nom: Analyser avec Python
+description: Des fichiers bruts à une réponse claire.
+version: 0.1.0
+base: 0.1.0
+groupe: debut | Se lancer
+groupe: manier | Manier
+groupe: rendre | Rendre

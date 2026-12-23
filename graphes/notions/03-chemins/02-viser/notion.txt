@@ -1,0 +1,11 @@
+titre: Aller plus vite en visant
+genre: liens
+
+ressource: CP-Algorithms, 0-1 BFS | https://cp-algorithms.com/graph/01_bfs.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, A* search algorithm | https://rosettacode.org/wiki/A*_search_algorithm | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme A* | https://fr.wikipedia.org/wiki/Algorithme_A* | français | article | CC BY-SA
+ressource: Wikipédia, Heuristique | https://fr.wikipedia.org/wiki/Heuristique | français | article | CC BY-SA
+ressource: Wikipédia, Recherche de chemin | https://fr.wikipedia.org/wiki/Recherche_de_chemin | français | article | CC BY-SA
+ressource: Wikipedia, A* search algorithm | https://en.wikipedia.org/wiki/A*_search_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Heuristic (computer science) | https://en.wikipedia.org/wiki/Heuristic_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Pathfinding | https://en.wikipedia.org/wiki/Pathfinding | anglais | article | CC BY-SA

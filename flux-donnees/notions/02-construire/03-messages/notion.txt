@@ -1,0 +1,11 @@
+titre: Au fil de l'eau
+genre: liens
+
+ressource: School of SRE, Messaging services | https://linkedin.github.io/school-of-sre/level101/messagequeue/intro/ | anglais | cours | CC BY
+ressource: School of SRE, Key Concepts | https://linkedin.github.io/school-of-sre/level101/messagequeue/key_concepts/ | anglais | cours | CC BY
+ressource: System Design Primer, Asynchronism | https://github.com/donnemartin/system-design-primer#asynchronism | anglais | cours | CC BY
+ressource: Wikipédia, File d'attente de message | https://fr.wikipedia.org/wiki/File_d'attente_de_message | français | article | CC BY-SA
+ressource: Wikipédia, Apache Kafka | https://fr.wikipedia.org/wiki/Apache_Kafka | français | article | CC BY-SA
+ressource: Wikipedia, Message queue | https://en.wikipedia.org/wiki/Message_queue | anglais | article | CC BY-SA
+ressource: Wikipedia, Apache Kafka | https://en.wikipedia.org/wiki/Apache_Kafka | anglais | article | CC BY-SA
+ressource: Wikipedia, Stream processing | https://en.wikipedia.org/wiki/Stream_processing | anglais | article | CC BY-SA

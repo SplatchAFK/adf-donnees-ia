@@ -1,0 +1,11 @@
+titre: Conditions, boucles et fonctions
+genre: liens
+
+ressource: Software Carpentry, Control Flow | https://swcarpentry.github.io/r-novice-gapminder/07-control-flow.html | anglais | cours | CC BY
+ressource: Software Carpentry, Functions Explained | https://swcarpentry.github.io/r-novice-gapminder/10-functions.html | anglais | cours | CC BY
+ressource: Wikibooks, Control Structures | https://en.wikibooks.org/wiki/R_Programming/Control_Structures | anglais | cours | CC BY-SA
+ressource: Wikibooks, Advanced programming | https://en.wikibooks.org/wiki/R_Programming/Advanced_programming | anglais | cours | CC BY-SA
+ressource: Exercism, Gouttes de pluie | https://exercism.org/fr/tracks/r/exercises/raindrops | français | exercice | MIT
+ressource: Exercism, Année bissextile | https://exercism.org/fr/tracks/r/exercises/leap | français | exercice | MIT
+ressource: Rosetta Code, FizzBuzz, R | https://rosettacode.org/wiki/FizzBuzz#R | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Call a function, R | https://rosettacode.org/wiki/Call_a_function#R | anglais | exemples | GNU FDL

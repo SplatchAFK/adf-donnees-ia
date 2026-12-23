@@ -1,0 +1,12 @@
+titre: Compter sans tout écrire
+genre: liens
+
+ressource: CP-Algorithms, Binomial Coefficients | https://cp-algorithms.com/combinatorics/binomial-coefficients.html | anglais | cours | CC BY-SA
+ressource: Exercism, Triangle de Pascal | https://exercism.org/fr/tracks/python/exercises/pascals-triangle | français | exercice | MIT
+ressource: Rosetta Code, Combinations | https://rosettacode.org/wiki/Combinations | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Permutations | https://rosettacode.org/wiki/Permutations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Combinatoire | https://fr.wikipedia.org/wiki/Combinatoire | français | article | CC BY-SA
+ressource: Wikipédia, Combinaison (mathématiques) | https://fr.wikipedia.org/wiki/Combinaison_(math%C3%A9matiques) | français | article | CC BY-SA
+ressource: Wikipédia, Triangle de Pascal | https://fr.wikipedia.org/wiki/Triangle_de_Pascal | français | article | CC BY-SA
+ressource: Wikipedia, Combination | https://en.wikipedia.org/wiki/Combination | anglais | article | CC BY-SA
+ressource: Wikipedia, Permutation | https://en.wikipedia.org/wiki/Permutation | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Mesurer l'erreur
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Régression linéaire: perte | https://developers.google.com/machine-learning/crash-course/linear-regression/loss?hl=fr | français | cours | CC BY
+ressource: Dive into Deep Learning, Softmax Regression | https://d2l.ai/chapter_linear-classification/softmax-regression.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Fonction objectif | https://fr.wikipedia.org/wiki/Fonction_objectif | français | article | CC BY-SA
+ressource: Wikipédia, Erreur quadratique moyenne | https://fr.wikipedia.org/wiki/Erreur_quadratique_moyenne | français | article | CC BY-SA
+ressource: Wikipédia, Entropie croisée | https://fr.wikipedia.org/wiki/Entropie_crois%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Loss function | https://en.wikipedia.org/wiki/Loss_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross-entropy | https://en.wikipedia.org/wiki/Cross-entropy | anglais | article | CC BY-SA

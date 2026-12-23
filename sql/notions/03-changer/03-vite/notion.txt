@@ -1,0 +1,11 @@
+titre: Aller plus vite
+genre: liens
+
+ressource: Wikilivres, Optimisation | https://fr.wikibooks.org/wiki/MySQL/Optimisation | français | cours | CC BY-SA
+ressource: School of SRE, Query Performance | https://linkedin.github.io/school-of-sre/level101/databases_sql/query_performance/ | anglais | cours | CC BY
+ressource: Wikibooks, Managing Indexes | https://en.wikibooks.org/wiki/Structured_Query_Language/Managing_Indexes | anglais | cours | CC BY-SA
+ressource: Wikipédia, Index (base de données) | https://fr.wikipedia.org/wiki/Index_(base_de_donn%C3%A9es) | français | article | CC BY-SA
+ressource: Wikipedia, Database index | https://en.wikipedia.org/wiki/Database_index | anglais | article | CC BY-SA
+ressource: Wikipedia, Query optimization | https://en.wikipedia.org/wiki/Query_optimization | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, Query Planning | https://sqlite.org/queryplanner.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, EXPLAIN QUERY PLAN | https://sqlite.org/eqp.html | anglais | référence | domaine public

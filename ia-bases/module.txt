@@ -1,0 +1,8 @@
+id: ia-bases
+genre: cursus
+nom: Comprendre l'IA
+description: Ce que c'est, ce que ce n'est pas, sans formule.
+version: 0.1.0
+base: 0.1.0
+groupe: quoi | C'est quoi
+groupe: aujourdhui | Aujourd'hui

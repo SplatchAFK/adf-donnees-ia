@@ -1,0 +1,10 @@
+titre: Des directions qui ne bougent pas
+genre: liens
+
+ressource: Interactive Linear Algebra, Eigenvalues and Eigenvectors | https://textbooks.math.gatech.edu/ila/eigenvectors.html | anglais | cours | GNU FDL
+ressource: Wikipédia, Valeur propre, vecteur propre et espace propre | https://fr.wikipedia.org/wiki/Valeur_propre,_vecteur_propre_et_espace_propre | français | article | CC BY-SA
+ressource: Wikipédia, PageRank | https://fr.wikipedia.org/wiki/PageRank | français | article | CC BY-SA
+ressource: Wikipédia, Analyse en composantes principales | https://fr.wikipedia.org/wiki/Analyse_en_composantes_principales | français | article | CC BY-SA
+ressource: Wikipedia, Eigenvalues and eigenvectors | https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors | anglais | article | CC BY-SA
+ressource: Wikipedia, PageRank | https://en.wikipedia.org/wiki/PageRank | anglais | article | CC BY-SA
+ressource: Wikipedia, Principal component analysis | https://en.wikipedia.org/wiki/Principal_component_analysis | anglais | article | CC BY-SA

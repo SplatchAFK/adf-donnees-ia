@@ -1,0 +1,11 @@
+titre: Ce que tu as le droit d'en faire
+genre: liens
+
+ressource: Choose a License, Licenses | https://choosealicense.com/licenses/ | anglais | cours | CC BY
+ressource: Microsoft, Generative AI for Beginners, Open source models | https://github.com/microsoft/generative-ai-for-beginners/blob/main/16-open-source-models/README.md | anglais | cours | MIT
+ressource: Wikipédia, Licence libre | https://fr.wikipedia.org/wiki/Licence_libre | français | article | CC BY-SA
+ressource: Wikipedia, Open-source artificial intelligence | https://en.wikipedia.org/wiki/Open-source_artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Open Source Initiative | https://en.wikipedia.org/wiki/Open_Source_Initiative | anglais | article | CC BY-SA
+ressource: Wikipedia, Openwashing | https://en.wikipedia.org/wiki/Openwashing | anglais | article | CC BY-SA
+ressource: Wikipedia, Artificial intelligence and copyright | https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright | anglais | article | CC BY-SA
+ressource: Wikipedia, Free-software license | https://en.wikipedia.org/wiki/Free-software_license | anglais | article | CC BY-SA

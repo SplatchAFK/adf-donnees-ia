@@ -1,0 +1,11 @@
+titre: Régler son comportement
+genre: liens
+
+ressource: Guide des requêtes, Paramètres LLM | https://www.promptingguide.ai/fr/introduction/settings | français | cours | MIT
+ressource: Guide des requêtes, Principes de base en Prompting | https://www.promptingguide.ai/fr/introduction/basics | français | cours | MIT
+ressource: Cours de Hugging Face, Quiz de fin de chapitre | https://huggingface.co/learn/llm-course/fr/chapter5/8 | français | cours | Apache 2.0
+ressource: Microsoft, Generative AI for Beginners, Text generation apps | https://github.com/microsoft/generative-ai-for-beginners/blob/main/06-text-generation-apps/README.md | anglais | cours | MIT
+ressource: Wikipedia, Softmax function | https://en.wikipedia.org/wiki/Softmax_function | anglais | article | CC BY-SA
+ressource: Wikipedia, Prompt engineering | https://en.wikipedia.org/wiki/Prompt_engineering | anglais | article | CC BY-SA
+ressource: Wikipedia, Top-p sampling | https://en.wikipedia.org/wiki/Top-p_sampling | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Modelfile.mdx | https://github.com/ollama/ollama/blob/main/docs/modelfile.mdx | anglais | référence | MIT

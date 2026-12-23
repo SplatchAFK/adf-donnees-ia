@@ -1,0 +1,10 @@
+titre: Des points et des liens
+genre: liens
+
+ressource: Wikiversité, Fondements | https://fr.wikiversity.org/wiki/Th%C3%A9orie_des_graphes/Fondements | français | cours | CC BY-SA
+ressource: Wikibooks, Introduction | https://en.wikibooks.org/wiki/Graph_Theory/Introduction | anglais | cours | CC BY-SA
+ressource: Wikipédia, Théorie des graphes | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes | français | article | CC BY-SA
+ressource: Wikipédia, Problème des sept ponts de Königsberg | https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_sept_ponts_de_K%C3%B6nigsberg | français | article | CC BY-SA
+ressource: Wikipedia, Graph theory | https://en.wikipedia.org/wiki/Graph_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Seven Bridges of Königsberg | https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg | anglais | article | CC BY-SA
+ressource: Wikipedia, Graph (discrete mathematics) | https://en.wikipedia.org/wiki/Graph_(discrete_mathematics) | anglais | article | CC BY-SA

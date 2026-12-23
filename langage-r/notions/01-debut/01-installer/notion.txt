@@ -1,0 +1,11 @@
+titre: Installer R et s'y retrouver
+genre: liens
+
+ressource: Wikilivres, Installer R | https://fr.wikibooks.org/wiki/Programmer_en_R/Installer_R | français | cours | CC BY-SA
+ressource: Wikilivres, Choisir son environnement de travail | https://fr.wikibooks.org/wiki/Programmer_en_R/Choisir_son_environnement_de_travail | français | cours | CC BY-SA
+ressource: Software Carpentry, Introduction to R and RStudio | https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html | anglais | cours | CC BY
+ressource: Software Carpentry, Project Management With RStudio | https://swcarpentry.github.io/r-novice-gapminder/02-project-intro.html | anglais | cours | CC BY
+ressource: Exercism, Hello World | https://exercism.org/fr/tracks/r/exercises/hello-world | français | exercice | MIT
+ressource: Learn X in Y minutes, R | https://learnxinyminutes.com/fr/r/ | français | exemples | CC BY-SA
+ressource: Wikipédia, R (langage) | https://fr.wikipedia.org/wiki/R_(langage) | français | article | CC BY-SA
+ressource: Wikipedia, RStudio | https://en.wikipedia.org/wiki/RStudio | anglais | article | CC BY-SA

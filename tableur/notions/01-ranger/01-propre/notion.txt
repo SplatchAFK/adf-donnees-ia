@@ -1,0 +1,11 @@
+titre: Une ligne par chose, une colonne par information
+genre: liens
+
+ressource: Data Carpentry, Formatting data tables in Spreadsheets | https://datacarpentry.github.io/spreadsheet-ecology-lesson/01-format-data.html | anglais | cours | CC BY
+ressource: Data Carpentry, Introduction | https://datacarpentry.github.io/spreadsheet-ecology-lesson/00-intro.html | anglais | cours | CC BY
+ressource: Wikipédia, Tableur | https://fr.wikipedia.org/wiki/Tableur | français | article | CC BY-SA
+ressource: Wikipédia, LibreOffice Calc | https://fr.wikipedia.org/wiki/LibreOffice_Calc | français | article | CC BY-SA
+ressource: Wikipédia, VisiCalc | https://fr.wikipedia.org/wiki/VisiCalc | français | article | CC BY-SA
+ressource: Wikipedia, Spreadsheet | https://en.wikipedia.org/wiki/Spreadsheet | anglais | article | CC BY-SA
+ressource: Wikipedia, Wide and narrow data | https://en.wikipedia.org/wiki/Wide_and_narrow_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Table (format) | https://en.wikipedia.org/wiki/Table_(format) | anglais | article | CC BY-SA

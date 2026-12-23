@@ -1,0 +1,11 @@
+titre: L'énergie et la planète
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipédia, Impact environnemental du numérique | https://fr.wikipedia.org/wiki/Impact_environnemental_du_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Centre de données | https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Effet rebond (économie) | https://fr.wikipedia.org/wiki/Effet_rebond_(%C3%A9conomie) | français | article | CC BY-SA
+ressource: Wikipedia, Environmental impact of AI | https://en.wikipedia.org/wiki/Environmental_impact_of_AI | anglais | article | CC BY-SA
+ressource: Wikipedia, Data center | https://en.wikipedia.org/wiki/Data_center | anglais | article | CC BY-SA
+ressource: Wikipedia, Jevons paradox | https://en.wikipedia.org/wiki/Jevons_paradox | anglais | article | CC BY-SA
+ressource: Wikipedia, Green computing | https://en.wikipedia.org/wiki/Green_computing | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Des réseaux de personnes
+genre: liens
+
+ressource: Programming Historian, Analyse de réseau avec Python | https://programminghistorian.org/fr/lecons/analyse-reseau-python | français | cours | CC BY
+ressource: Programming Historian, Exploring and Analyzing Network Data with Python | https://programminghistorian.org/en/lessons/exploring-and-analyzing-network-data-with-python | anglais | cours | CC BY
+ressource: Wikipédia, Analyse des réseaux sociaux | https://fr.wikipedia.org/wiki/Analyse_des_r%C3%A9seaux_sociaux | français | article | CC BY-SA
+ressource: Wikipédia, Étude du petit monde | https://fr.wikipedia.org/wiki/%C3%89tude_du_petit_monde | français | article | CC BY-SA
+ressource: Wikipedia, Social network analysis | https://en.wikipedia.org/wiki/Social_network_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Small-world experiment | https://en.wikipedia.org/wiki/Small-world_experiment | anglais | article | CC BY-SA
+ressource: Wikipedia, Centrality | https://en.wikipedia.org/wiki/Centrality | anglais | article | CC BY-SA

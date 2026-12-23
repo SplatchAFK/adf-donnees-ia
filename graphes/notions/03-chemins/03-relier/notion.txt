@@ -1,0 +1,9 @@
+titre: Tout relier au plus court
+genre: liens
+
+ressource: CP-Algorithms, Minimum spanning tree - Kruskal's algorithm | https://cp-algorithms.com/graph/mst_kruskal.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Minimum spanning tree - Prim's algorithm | https://cp-algorithms.com/graph/mst_prim.html | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Kruskal | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/kruskal | anglais | exemples | MIT
+ressource: Wikipédia, Arbre couvrant de poids minimal | https://fr.wikipedia.org/wiki/Arbre_couvrant_de_poids_minimal | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme de Kruskal | https://fr.wikipedia.org/wiki/Algorithme_de_Kruskal | français | article | CC BY-SA
+ressource: Wikipedia, Minimum spanning tree | https://en.wikipedia.org/wiki/Minimum_spanning_tree | anglais | article | CC BY-SA

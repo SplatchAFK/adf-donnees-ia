@@ -1,0 +1,9 @@
+titre: Regrouper et résumer
+genre: liens
+
+ressource: Documentation de pandas, How to calculate summary statistics | https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html | anglais | cours | BSD
+ressource: Documentation de pandas, Group by: split-apply-combine | https://pandas.pydata.org/docs/user_guide/groupby.html | anglais | cours | BSD
+ressource: Documentation de pandas, How to reshape the layout of tables | https://pandas.pydata.org/docs/getting_started/intro_tutorials/07_reshape_table_layout.html | anglais | cours | BSD
+ressource: Documentation de pandas, Reshaping and pivot tables | https://pandas.pydata.org/docs/user_guide/reshaping.html | anglais | cours | BSD
+ressource: Rosetta Code, Merge and aggregate datasets | https://rosettacode.org/wiki/Merge_and_aggregate_datasets | anglais | exemples | GNU FDL
+ressource: Wikipedia, Pivot table | https://en.wikipedia.org/wiki/Pivot_table | anglais | article | CC BY-SA

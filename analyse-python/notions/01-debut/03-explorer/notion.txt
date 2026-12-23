@@ -1,0 +1,10 @@
+titre: Faire connaissance
+genre: liens
+
+ressource: Data Carpentry, Starting With Data | https://datacarpentry.github.io/python-ecology-lesson/02-starting-with-data.html | anglais | cours | CC BY
+ressource: Documentation de pandas, How to calculate summary statistics | https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html | anglais | cours | BSD
+ressource: Documentation de pandas, Minutes to pandas | https://pandas.pydata.org/docs/user_guide/10min.html | anglais | cours | BSD
+ressource: Microsoft, Data Science for Beginners, Analyzing | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/4-Data-Science-Lifecycle/15-analyzing/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Statistics/Basic | https://rosettacode.org/wiki/Statistics/Basic | anglais | exemples | GNU FDL
+ressource: Wikipedia, Exploratory data analysis | https://en.wikipedia.org/wiki/Exploratory_data_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Summary statistics | https://en.wikipedia.org/wiki/Summary_statistics | anglais | article | CC BY-SA

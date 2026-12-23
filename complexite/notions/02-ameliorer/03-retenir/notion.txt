@@ -1,0 +1,11 @@
+titre: Retenir pour ne pas refaire
+genre: liens
+
+ressource: Wikibooks, Dynamic Programming | https://en.wikibooks.org/wiki/Algorithms/Dynamic_Programming | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Introduction to Dynamic Programming | https://cp-algorithms.com/dynamic_programming/intro-to-dp.html | anglais | cours | CC BY-SA
+ressource: Exercism, Sac à dos | https://exercism.org/fr/tracks/python/exercises/knapsack | français | exercice | MIT
+ressource: Rosetta Code, Fibonacci sequence | https://rosettacode.org/wiki/Fibonacci_sequence | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Longest common subsequence | https://rosettacode.org/wiki/Longest_common_subsequence | anglais | exemples | GNU FDL
+ressource: Wikipédia, Programmation dynamique | https://fr.wikipedia.org/wiki/Programmation_dynamique | français | article | CC BY-SA
+ressource: Wikipédia, Mémoïsation | https://fr.wikipedia.org/wiki/M%C3%A9mo%C3%AFsation | français | article | CC BY-SA
+ressource: Wikipedia, Dynamic programming | https://en.wikipedia.org/wiki/Dynamic_programming | anglais | article | CC BY-SA

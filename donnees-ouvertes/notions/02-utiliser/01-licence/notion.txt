@@ -1,0 +1,10 @@
+titre: Lire la licence
+genre: liens
+
+ressource: Choose a License, Non-Software Licenses | https://choosealicense.com/non-software/ | anglais | cours | CC BY
+ressource: Wikipédia, Licences Creative Commons | https://fr.wikipedia.org/wiki/Licences_Creative_Commons | français | article | CC BY-SA
+ressource: Wikipédia, Open Database License | https://fr.wikipedia.org/wiki/Open_Database_License | français | article | CC BY-SA
+ressource: Wikipédia, Domaine public (propriété intellectuelle) | https://fr.wikipedia.org/wiki/Domaine_public_(propri%C3%A9t%C3%A9_intellectuelle) | français | article | CC BY-SA
+ressource: Wikipedia, Open data | https://en.wikipedia.org/wiki/Open_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Open Database License | https://en.wikipedia.org/wiki/Open_Database_License | anglais | article | CC BY-SA
+ressource: Wikipedia, Creative Commons license | https://en.wikipedia.org/wiki/Creative_Commons_license | anglais | article | CC BY-SA

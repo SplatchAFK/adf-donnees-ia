@@ -1,0 +1,11 @@
+titre: Images et voix
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Building image applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/09-building-image-applications/README.md | anglais | cours | MIT
+ressource: Microsoft, IoT for Beginners, Speech recognition | https://github.com/microsoft/IoT-For-Beginners/blob/main/6-consumer/lessons/1-speech-recognition/README.md | anglais | cours | MIT
+ressource: Wikipédia, Reconnaissance automatique de la parole | https://fr.wikipedia.org/wiki/Reconnaissance_automatique_de_la_parole | français | article | CC BY-SA
+ressource: Wikipédia, Synthèse vocale | https://fr.wikipedia.org/wiki/Synth%C3%A8se_vocale | français | article | CC BY-SA
+ressource: Wikipedia, Speech recognition | https://en.wikipedia.org/wiki/Speech_recognition | anglais | article | CC BY-SA
+ressource: Wikipedia, Text-to-image model | https://en.wikipedia.org/wiki/Text-to-image_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Speech synthesis | https://en.wikipedia.org/wiki/Speech_synthesis | anglais | article | CC BY-SA
+ressource: Wikipedia, Whisper (speech recognition system) | https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system) | anglais | article | CC BY-SA

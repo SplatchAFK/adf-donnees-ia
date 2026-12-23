@@ -1,0 +1,10 @@
+titre: Les tableaux de données
+genre: liens
+
+ressource: Wikilivres, Comprendre la structure des données | https://fr.wikibooks.org/wiki/Programmer_en_R/Comprendre_la_structure_des_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Wikilivres, Manipuler les matrices | https://fr.wikibooks.org/wiki/Programmer_en_R/Manipuler_les_matrices | français | cours | CC BY-SA
+ressource: Software Carpentry, Data Structures | https://swcarpentry.github.io/r-novice-gapminder/04-data-structures-part1.html | anglais | cours | CC BY
+ressource: Software Carpentry, Exploring Data Frames | https://swcarpentry.github.io/r-novice-gapminder/05-data-structures-part2.html | anglais | cours | CC BY
+ressource: Software Carpentry, Subsetting Data | https://swcarpentry.github.io/r-novice-gapminder/06-data-subsetting.html | anglais | cours | CC BY
+ressource: Wikibooks, Working with data frames | https://en.wikibooks.org/wiki/R_Programming/Working_with_data_frames | anglais | cours | CC BY-SA
+ressource: Wikipedia, R (programming language) | https://en.wikipedia.org/wiki/R_(programming_language) | anglais | article | CC BY-SA

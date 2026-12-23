@@ -1,0 +1,11 @@
+titre: Qui décide
+genre: liens
+
+ressource: Microsoft, AI for Beginners, Ethics | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/7-Ethics/README.md | anglais | cours | MIT
+ressource: Microsoft, ML for Beginners, Fairness | https://github.com/microsoft/ML-For-Beginners/blob/main/1-Introduction/3-fairness/README.md | anglais | cours | MIT
+ressource: Wikipedia, Explainable artificial intelligence | https://en.wikipedia.org/wiki/Explainable_artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, Right to explanation | https://en.wikipedia.org/wiki/Right_to_explanation | anglais | article | CC BY-SA
+ressource: Wikipedia, Automated decision-making | https://en.wikipedia.org/wiki/Automated_decision-making | anglais | article | CC BY-SA
+ressource: Wikipedia, Algorithmic accountability | https://en.wikipedia.org/wiki/Algorithmic_accountability | anglais | article | CC BY-SA
+ressource: Wikipedia, Algorithmic transparency | https://en.wikipedia.org/wiki/Algorithmic_transparency | anglais | article | CC BY-SA
+ressource: Wikipedia, Loomis v. Wisconsin | https://en.wikipedia.org/wiki/Loomis_v._Wisconsin | anglais | article | CC BY-SA

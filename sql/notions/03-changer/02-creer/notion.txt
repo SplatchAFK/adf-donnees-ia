@@ -1,0 +1,11 @@
+titre: Créer une table
+genre: liens
+
+ressource: Wikilivres, Langage de définition de données | https://fr.wikibooks.org/wiki/Programmation_SQL/Langage_de_d%C3%A9finition_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Wikilivres, Manipulation de table | https://fr.wikibooks.org/wiki/MySQL/Manipulation_de_table | français | cours | CC BY-SA
+ressource: Wikilivres, Types de données | https://fr.wikibooks.org/wiki/MySQL/Types_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Software Carpentry, Creating and Modifying Data | https://swcarpentry.github.io/sql-novice-survey/09-create.html | anglais | cours | CC BY
+ressource: Wikibooks, Create a simple Table | https://en.wikibooks.org/wiki/Structured_Query_Language/Create_a_simple_Table | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Table creation | https://rosettacode.org/wiki/Table_creation | anglais | exemples | GNU FDL
+ressource: Documentation de SQLite, CREATE TABLE | https://sqlite.org/lang_createtable.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, Datatypes In SQLite | https://sqlite.org/datatype3.html | anglais | référence | domaine public

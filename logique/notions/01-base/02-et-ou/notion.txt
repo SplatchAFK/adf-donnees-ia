@@ -1,0 +1,11 @@
+titre: Et, ou, non
+genre: liens
+
+ressource: Wikiversité, Algèbre de Boole | https://fr.wikiversity.org/wiki/Logique_de_base/Alg%C3%A8bre_de_Boole | français | cours | CC BY-SA
+ressource: forall x, Calgary, Chapter 5 Connectives | https://forallx.openlogicproject.org/html/Ch5.html | anglais | cours | CC BY
+ressource: Rosetta Code, Logical operations | https://rosettacode.org/wiki/Logical_operations | anglais | exemples | GNU FDL
+ressource: Wikipédia, Conjonction logique | https://fr.wikipedia.org/wiki/Conjonction_logique | français | article | CC BY-SA
+ressource: Wikipédia, Disjonction logique | https://fr.wikipedia.org/wiki/Disjonction_logique | français | article | CC BY-SA
+ressource: Wikipédia, Fonction logique OU exclusif | https://fr.wikipedia.org/wiki/Fonction_logique_OU_exclusif | français | article | CC BY-SA
+ressource: Wikipedia, Logical connective | https://en.wikipedia.org/wiki/Logical_connective | anglais | article | CC BY-SA
+ressource: Wikipedia, Boolean algebra | https://en.wikipedia.org/wiki/Boolean_algebra | anglais | article | CC BY-SA

@@ -1,0 +1,9 @@
+titre: Le grand O
+genre: liens
+
+ressource: Wikibooks, Asymptotic Notation | https://en.wikibooks.org/wiki/Data_Structures/Asymptotic_Notation | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Calculus | https://d2l.ai/chapter_preliminaries/calculus.html | anglais | cours | CC BY-SA
+ressource: Learn X in Y minutes, Notations Asymptotiques | https://learnxinyminutes.com/fr/asymptotic-notation/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Comparaison asymptotique | https://fr.wikipedia.org/wiki/Comparaison_asymptotique | français | article | CC BY-SA
+ressource: Wikipedia, Big O notation | https://en.wikipedia.org/wiki/Big_O_notation | anglais | article | CC BY-SA
+ressource: Wikipedia, Time complexity | https://en.wikipedia.org/wiki/Time_complexity | anglais | article | CC BY-SA

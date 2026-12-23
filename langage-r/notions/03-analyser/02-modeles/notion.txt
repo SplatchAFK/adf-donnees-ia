@@ -1,0 +1,11 @@
+titre: Un premier modèle
+genre: liens
+
+ressource: Wikilivres, Estimer un modèle de régression linéaire | https://fr.wikibooks.org/wiki/Programmer_en_R/Estimer_un_mod%C3%A8le_de_r%C3%A9gression_lin%C3%A9aire | français | cours | CC BY-SA
+ressource: Programming Historian, Calibrer des âges radiocarbone avec R | https://programminghistorian.org/fr/lecons/calibration-radiocarbone-avec-r | français | cours | CC BY
+ressource: Wikibooks, Linear Models | https://en.wikibooks.org/wiki/R_Programming/Linear_Models | anglais | cours | CC BY-SA
+ressource: Programming Historian, Correspondence Analysis for Historical Research with R | https://programminghistorian.org/en/lessons/correspondence-analysis-in-R | anglais | cours | CC BY
+ressource: Introduction to Modern Statistics, Introduction to Modern Statistics (2e) | https://openintro-ims.netlify.app/ | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Multiple regression, R | https://rosettacode.org/wiki/Multiple_regression#R | anglais | exemples | GNU FDL
+ressource: Wikipédia, Régression linéaire | https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire | français | article | CC BY-SA
+ressource: Wikipedia, Linear regression | https://en.wikipedia.org/wiki/Linear_regression | anglais | article | CC BY-SA

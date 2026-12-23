@@ -1,0 +1,11 @@
+titre: Montrer un lien
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Visualization relationships | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/12-visualization-relationships/README.md | anglais | cours | MIT
+ressource: Wikibooks, Displaying Data/Scatter Graphs | https://en.wikibooks.org/wiki/Statistics/Displaying_Data/Scatter_Graphs | anglais | cours | CC BY-SA
+ressource: Wikipédia, Nuage de points (statistique) | https://fr.wikipedia.org/wiki/Nuage_de_points_(statistique) | français | article | CC BY-SA
+ressource: Wikipédia, Corrélation (statistiques) | https://fr.wikipedia.org/wiki/Corr%C3%A9lation_(statistiques) | français | article | CC BY-SA
+ressource: Wikipedia, Scatter plot | https://en.wikipedia.org/wiki/Scatter_plot | anglais | article | CC BY-SA
+ressource: Wikipedia, Bubble chart | https://en.wikipedia.org/wiki/Bubble_chart | anglais | article | CC BY-SA
+ressource: Wikipedia, Heat map | https://en.wikipedia.org/wiki/Heat_map | anglais | article | CC BY-SA
+ressource: Wikipedia, Anscombe's quartet | https://en.wikipedia.org/wiki/Anscombe's_quartet | anglais | article | CC BY-SA

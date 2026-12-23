@@ -1,0 +1,10 @@
+titre: Filtrer
+genre: liens
+
+ressource: Wikilivres, Opérateurs | https://fr.wikibooks.org/wiki/MySQL/Op%C3%A9rateurs | français | cours | CC BY-SA
+ressource: Wikilivres, Regex | https://fr.wikibooks.org/wiki/MySQL/Regex | français | cours | CC BY-SA
+ressource: Software Carpentry, Filtering | https://swcarpentry.github.io/sql-novice-survey/03-filter.html | anglais | cours | CC BY
+ressource: Data Carpentry, Accessing Data With Queries | https://datacarpentry.github.io/sql-ecology-lesson/01-sql-basic-queries.html | anglais | cours | CC BY
+ressource: Wikibooks, Like Predicate | https://en.wikibooks.org/wiki/Structured_Query_Language/Like_Predicate | anglais | cours | CC BY-SA
+ressource: Exercism, Yacht | https://exercism.org/fr/tracks/sqlite/exercises/yacht | français | exercice | MIT
+ressource: Documentation de SQLite, SQL Language Expressions | https://sqlite.org/lang_expr.html | anglais | référence | domaine public

@@ -1,0 +1,11 @@
+titre: Les machines qui écrivent
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Présentation des grands modèles de langage | https://developers.google.com/machine-learning/crash-course/llm?hl=fr | français | cours | CC BY
+ressource: Cours de Hugging Face, Que peuvent faire les transformers ? | https://huggingface.co/learn/llm-course/fr/chapter1/3 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Introduction | https://huggingface.co/learn/llm-course/fr/chapter1/1 | français | cours | Apache 2.0
+ressource: Microsoft, Generative AI for Beginners, Introduction to genai | https://github.com/microsoft/generative-ai-for-beginners/blob/main/01-introduction-to-genai/README.md | anglais | cours | MIT
+ressource: Wikipédia, Grand modèle de langage | https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage | français | article | CC BY-SA
+ressource: Wikipédia, Intelligence artificielle générative | https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rative | français | article | CC BY-SA
+ressource: Wikipedia, Large language model | https://en.wikipedia.org/wiki/Large_language_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Generative AI | https://en.wikipedia.org/wiki/Generative_AI | anglais | article | CC BY-SA

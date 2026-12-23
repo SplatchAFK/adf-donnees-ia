@@ -1,0 +1,10 @@
+titre: Bézout et Gauss
+genre: liens
+
+ressource: Wikiversité, Théorèmes de Bézout et Gauss | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Th%C3%A9or%C3%A8mes_de_B%C3%A9zout_et_Gauss | français | cours | CC BY-SA
+ressource: CP-Algorithms, Extended Euclidean Algorithm | https://cp-algorithms.com/algebra/extended-euclid-algorithm.html | anglais | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Théorème de Bézout | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Exercices/Th%C3%A9or%C3%A8me_de_B%C3%A9zout | français | exercice | CC BY-SA
+ressource: Wikipédia, Théorème de Bachet-Bézout | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Bachet-B%C3%A9zout | français | article | CC BY-SA
+ressource: Wikipédia, Lemme d'Euclide | https://fr.wikipedia.org/wiki/Lemme_d'Euclide | français | article | CC BY-SA
+ressource: Wikipedia, Bézout's identity | https://en.wikipedia.org/wiki/B%C3%A9zout's_identity | anglais | article | CC BY-SA
+ressource: Wikipedia, Extended Euclidean algorithm | https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm | anglais | article | CC BY-SA

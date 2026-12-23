@@ -1,0 +1,12 @@
+titre: Quelle taille pour ta machine
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Slm | https://github.com/microsoft/generative-ai-for-beginners/blob/main/19-slm/README.md | anglais | cours | MIT
+ressource: Wikipédia, Mémoire vive | https://fr.wikipedia.org/wiki/M%C3%A9moire_vive | français | article | CC BY-SA
+ressource: Wikipedia, Large language model | https://en.wikipedia.org/wiki/Large_language_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Model compression | https://en.wikipedia.org/wiki/Model_compression | anglais | article | CC BY-SA
+ressource: Wikipedia, Quantization (signal processing) | https://en.wikipedia.org/wiki/Quantization_(signal_processing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Random-access memory | https://en.wikipedia.org/wiki/Random-access_memory | anglais | article | CC BY-SA
+ressource: Wikipedia, Video random-access memory | https://en.wikipedia.org/wiki/Video_random-access_memory | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Faq.mdx | https://github.com/ollama/ollama/blob/main/docs/faq.mdx | anglais | référence | MIT
+ressource: llama.cpp, Quantize | https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md | anglais | référence | MIT

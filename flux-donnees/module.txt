@@ -1,0 +1,9 @@
+id: flux-donnees
+genre: cursus
+nom: Flux de données
+description: Faire circuler les données sans intervention.
+version: 0.1.0
+base: 0.1.0
+groupe: idee | L'idée
+groupe: construire | Construire
+groupe: tenir | Tenir

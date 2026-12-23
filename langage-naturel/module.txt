@@ -1,0 +1,9 @@
+id: langage-naturel
+genre: cursus
+nom: Machines et langage
+description: Comment un programme traite une phrase.
+version: 0.1.0
+base: 0.1.0
+groupe: texte | Du texte aux nombres
+groupe: taches | Des tâches utiles
+groupe: modeles | Les modèles de langue

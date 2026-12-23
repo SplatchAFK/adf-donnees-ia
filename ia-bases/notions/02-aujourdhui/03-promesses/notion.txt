@@ -1,0 +1,12 @@
+titre: Reconnaître une promesse exagérée
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipédia, Cycle de la hype | https://fr.wikipedia.org/wiki/Cycle_de_la_hype | français | article | CC BY-SA
+ressource: Wikipédia, Hans le Malin | https://fr.wikipedia.org/wiki/Hans_le_Malin | français | article | CC BY-SA
+ressource: Wikipédia, Turc mécanique | https://fr.wikipedia.org/wiki/Turc_m%C3%A9canique | français | article | CC BY-SA
+ressource: Wikipedia, Gartner hype cycle | https://en.wikipedia.org/wiki/Gartner_hype_cycle | anglais | article | CC BY-SA
+ressource: Wikipedia, AI washing | https://en.wikipedia.org/wiki/AI_washing | anglais | article | CC BY-SA
+ressource: Wikipedia, Clever Hans | https://en.wikipedia.org/wiki/Clever_Hans | anglais | article | CC BY-SA
+ressource: Wikipedia, Mechanical Turk | https://en.wikipedia.org/wiki/Mechanical_Turk | anglais | article | CC BY-SA
+ressource: Wikipedia, Moravec's paradox | https://en.wikipedia.org/wiki/Moravec's_paradox | anglais | article | CC BY-SA

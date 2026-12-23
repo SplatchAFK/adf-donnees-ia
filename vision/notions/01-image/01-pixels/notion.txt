@@ -1,0 +1,11 @@
+titre: Des pixels et des couleurs
+genre: liens
+
+ressource: Microsoft, AI for Beginners, IntroCV | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/06-IntroCV/README.md | anglais | cours | MIT
+ressource: Documentation d'OpenCV, Goal | https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html | anglais | exemples | Apache 2.0
+ressource: Rosetta Code, Grayscale image | https://rosettacode.org/wiki/Grayscale_image | anglais | exemples | GNU FDL
+ressource: Wikipédia, Image numérique | https://fr.wikipedia.org/wiki/Image_num%C3%A9rique | français | article | CC BY-SA
+ressource: Wikipédia, Pixel | https://fr.wikipedia.org/wiki/Pixel | français | article | CC BY-SA
+ressource: Wikipédia, Rouge-vert-bleu | https://fr.wikipedia.org/wiki/Rouge-vert-bleu | français | article | CC BY-SA
+ressource: Wikipedia, Digital image | https://en.wikipedia.org/wiki/Digital_image | anglais | article | CC BY-SA
+ressource: Wikipedia, Color space | https://en.wikipedia.org/wiki/Color_space | anglais | article | CC BY-SA

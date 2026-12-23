@@ -1,0 +1,11 @@
+titre: Les nombres premiers
+genre: liens
+
+ressource: Wikiversité, Nombres premiers | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Nombres_premiers | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Nombres premiers | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Exercices/Nombres_premiers | français | exercice | CC BY-SA
+ressource: Exercism, N-ième nombre premier | https://exercism.org/fr/tracks/python/exercises/nth-prime | français | exercice | MIT
+ressource: Exercism, Facteurs premiers | https://exercism.org/fr/tracks/python/exercises/prime-factors | français | exercice | MIT
+ressource: Rosetta Code, Primality by trial division | https://rosettacode.org/wiki/Primality_by_trial_division | anglais | exemples | GNU FDL
+ressource: Wikipédia, Nombre premier | https://fr.wikipedia.org/wiki/Nombre_premier | français | article | CC BY-SA
+ressource: Wikipédia, Décomposition en produit de facteurs premiers | https://fr.wikipedia.org/wiki/D%C3%A9composition_en_produit_de_facteurs_premiers | français | article | CC BY-SA
+ressource: Wikipedia, Prime number | https://en.wikipedia.org/wiki/Prime_number | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Depuis un programme
+genre: liens
+
+ressource: Wikilivres, PDO | https://fr.wikibooks.org/wiki/Programmation_PHP/PDO | français | cours | CC BY-SA
+ressource: Software Carpentry, Programming with Databases - Python | https://swcarpentry.github.io/sql-novice-survey/10-prog.html | anglais | cours | CC BY
+ressource: Data Carpentry, Accessing SQLite Databases Using Python and Pandas | https://datacarpentry.github.io/python-ecology-lesson/09-working-with-sql.html | anglais | cours | CC BY
+ressource: Rosetta Code, Parameterized SQL statement | https://rosettacode.org/wiki/Parameterized_SQL_statement | anglais | exemples | GNU FDL
+ressource: Wikipédia, Injection SQL | https://fr.wikipedia.org/wiki/Injection_SQL | français | article | CC BY-SA
+ressource: Wikipédia, SQLite | https://fr.wikipedia.org/wiki/SQLite | français | article | CC BY-SA
+ressource: Documentation de Python, sqlite3 : Interface DB-API 2.0 pour bases de données SQLite | https://docs.python.org/fr/3.11/library/sqlite3.html | français | référence | PSF
+ressource: OWASP Cheat Sheets, SQL Injection Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA

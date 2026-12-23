@@ -1,0 +1,12 @@
+titre: Des règles écrites à la main
+genre: liens
+
+ressource: Microsoft, AI for Beginners, Symbolic | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/2-Symbolic/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Tic-tac-toe | https://rosettacode.org/wiki/Tic-tac-toe | anglais | exemples | GNU FDL
+ressource: Wikipédia, Système expert | https://fr.wikipedia.org/wiki/Syst%C3%A8me_expert | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme minimax | https://fr.wikipedia.org/wiki/Algorithme_minimax | français | article | CC BY-SA
+ressource: Wikipédia, Algorithme A* | https://fr.wikipedia.org/wiki/Algorithme_A* | français | article | CC BY-SA
+ressource: Wikipédia, ELIZA | https://fr.wikipedia.org/wiki/ELIZA | français | article | CC BY-SA
+ressource: Wikipedia, Expert system | https://en.wikipedia.org/wiki/Expert_system | anglais | article | CC BY-SA
+ressource: Wikipedia, Symbolic artificial intelligence | https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence | anglais | article | CC BY-SA
+ressource: Wikipedia, ELIZA | https://en.wikipedia.org/wiki/ELIZA | anglais | article | CC BY-SA

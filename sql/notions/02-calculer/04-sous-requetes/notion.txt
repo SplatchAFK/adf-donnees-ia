@@ -1,0 +1,10 @@
+titre: Une question dans une question
+genre: liens
+
+ressource: Wikibooks, SELECT: Subquery | https://en.wikibooks.org/wiki/Structured_Query_Language/SELECT:_Subquery | anglais | cours | CC BY-SA
+ressource: Wikibooks, Window functions | https://en.wikibooks.org/wiki/Structured_Query_Language/Window_functions | anglais | cours | CC BY-SA
+ressource: Software Carpentry, Calculating New Values | https://swcarpentry.github.io/sql-novice-survey/04-calc.html | anglais | cours | CC BY
+ressource: Wikipedia, Correlated subquery | https://en.wikipedia.org/wiki/Correlated_subquery | anglais | article | CC BY-SA
+ressource: Wikipedia, Hierarchical and recursive queries in SQL | https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, The WITH Clause | https://sqlite.org/lang_with.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, Window Functions | https://sqlite.org/windowfunctions.html | anglais | référence | domaine public

@@ -1,0 +1,10 @@
+titre: Empoisonner ce qu'il apprend
+genre: liens
+
+ressource: OWASP, IA générative, OWASP LLM04: 2025 Data and Model Poisoning | https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/ | anglais | cours | CC BY-SA
+ressource: Wikipedia, Adversarial machine learning, Data poisoning | https://en.wikipedia.org/wiki/Adversarial_machine_learning#Data_poisoning | anglais | article | CC BY-SA
+ressource: Wikipedia, Backdoor (computing) | https://en.wikipedia.org/wiki/Backdoor_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Data integrity | https://en.wikipedia.org/wiki/Data_integrity | anglais | article | CC BY-SA
+ressource: Wikipedia, Supply chain attack | https://en.wikipedia.org/wiki/Supply_chain_attack | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Secure AI/ML Model Ops Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, Software Supply Chain Security | https://cheatsheetseries.owasp.org/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Le chemin le plus court
+genre: liens
+
+ressource: CP-Algorithms, Dijkstra Algorithm | https://cp-algorithms.com/graph/dijkstra.html | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Bellman-Ford Algorithm | https://cp-algorithms.com/graph/bellman_ford.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Dijkstra's algorithm | https://rosettacode.org/wiki/Dijkstra's_algorithm | anglais | exemples | GNU FDL
+ressource: JavaScript Algorithms, Dijkstra | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/dijkstra | anglais | exemples | MIT
+ressource: Wikipédia, Algorithme de Dijkstra | https://fr.wikipedia.org/wiki/Algorithme_de_Dijkstra | français | article | CC BY-SA
+ressource: Wikipédia, Problème de plus court chemin | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_plus_court_chemin | français | article | CC BY-SA
+ressource: Wikipedia, Dijkstra's algorithm | https://en.wikipedia.org/wiki/Dijkstra's_algorithm | anglais | article | CC BY-SA

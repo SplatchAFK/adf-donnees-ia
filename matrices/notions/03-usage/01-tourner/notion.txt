@@ -1,0 +1,11 @@
+titre: Faire tourner un objet
+genre: liens
+
+ressource: Interactive Linear Algebra, Linear Transformations | https://textbooks.math.gatech.edu/ila/linear-transformations.html | anglais | cours | GNU FDL
+ressource: Rosetta Code, Draw a rotating cube | https://rosettacode.org/wiki/Draw_a_rotating_cube | anglais | exemples | GNU FDL
+ressource: Wikipédia, Matrice de rotation | https://fr.wikipedia.org/wiki/Matrice_de_rotation | français | article | CC BY-SA
+ressource: Wikipédia, Coordonnées homogènes | https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_homog%C3%A8nes | français | article | CC BY-SA
+ressource: Wikipédia, Quaternion | https://fr.wikipedia.org/wiki/Quaternion | français | article | CC BY-SA
+ressource: Wikipedia, Rotation matrix | https://en.wikipedia.org/wiki/Rotation_matrix | anglais | article | CC BY-SA
+ressource: Wikipedia, Transformation matrix | https://en.wikipedia.org/wiki/Transformation_matrix | anglais | article | CC BY-SA
+ressource: Wikipedia, Quaternions and spatial rotation | https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation | anglais | article | CC BY-SA

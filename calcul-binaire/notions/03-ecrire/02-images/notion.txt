@@ -1,0 +1,11 @@
+titre: Des images et des sons
+genre: liens
+
+ressource: Wikilivres, L'encodage des données | https://fr.wikibooks.org/wiki/Fonctionnement_d'un_ordinateur/L'encodage_des_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Microsoft, AI for Beginners, IntroCV | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/06-IntroCV/README.md | anglais | cours | MIT
+ressource: Rosetta Code, Bitmap | https://rosettacode.org/wiki/Bitmap | anglais | exemples | GNU FDL
+ressource: Wikipédia, Image matricielle | https://fr.wikipedia.org/wiki/Image_matricielle | français | article | CC BY-SA
+ressource: Wikipédia, Codage informatique des couleurs | https://fr.wikipedia.org/wiki/Codage_informatique_des_couleurs | français | article | CC BY-SA
+ressource: Wikipédia, Échantillonnage (signal) | https://fr.wikipedia.org/wiki/%C3%89chantillonnage_(signal) | français | article | CC BY-SA
+ressource: Wikipedia, Bitmap | https://en.wikipedia.org/wiki/Bitmap | anglais | article | CC BY-SA
+ressource: Wikipedia, Pulse-code modulation | https://en.wikipedia.org/wiki/Pulse-code_modulation | anglais | article | CC BY-SA

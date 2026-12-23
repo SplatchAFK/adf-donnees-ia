@@ -1,0 +1,10 @@
+titre: Dans quel ordre faire les choses
+genre: liens
+
+ressource: CP-Algorithms, Topological Sorting | https://cp-algorithms.com/graph/topological-sort.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Topological sort | https://rosettacode.org/wiki/Topological_sort | anglais | exemples | GNU FDL
+ressource: JavaScript Algorithms, Topological sorting | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/graph/topological-sorting | anglais | exemples | MIT
+ressource: Wikipédia, Tri topologique | https://fr.wikipedia.org/wiki/Tri_topologique | français | article | CC BY-SA
+ressource: Wikipédia, Graphe orienté acyclique | https://fr.wikipedia.org/wiki/Graphe_orient%C3%A9_acyclique | français | article | CC BY-SA
+ressource: Wikipedia, Topological sorting | https://en.wikipedia.org/wiki/Topological_sorting | anglais | article | CC BY-SA
+ressource: Wikipedia, Dependency graph | https://en.wikipedia.org/wiki/Dependency_graph | anglais | article | CC BY-SA

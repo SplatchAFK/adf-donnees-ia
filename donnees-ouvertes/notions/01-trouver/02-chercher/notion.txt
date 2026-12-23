@@ -1,0 +1,12 @@
+titre: Où chercher
+genre: liens
+
+ressource: Exposing the Invisible, the kit, Data Acquisition for Beginners | https://kit.exposingtheinvisible.org/en/data-acquisition.html | anglais | cours | CC BY-SA
+ressource: Programming Historian, Using Linked Open Data to Describe Academic Journals and People with Wikidata | https://programminghistorian.org/en/lessons/linked-open-data-wikidata | anglais | cours | CC BY
+ressource: Programming Historian, Wikidata for Historical Research | https://programminghistorian.org/en/lessons/wikidata-for-historical-research | anglais | cours | CC BY
+ressource: Wikipédia, Wikidata | https://fr.wikipedia.org/wiki/Wikidata | français | article | CC BY-SA
+ressource: Wikipédia, Institut national de la statistique et des études économiques | https://fr.wikipedia.org/wiki/Institut_national_de_la_statistique_et_des_%C3%A9tudes_%C3%A9conomiques | français | article | CC BY-SA
+ressource: Wikipédia, Eurostat | https://fr.wikipedia.org/wiki/Eurostat | français | article | CC BY-SA
+ressource: Wikipedia, Wikidata | https://en.wikipedia.org/wiki/Wikidata | anglais | article | CC BY-SA
+ressource: Wikipedia, Data.gov | https://en.wikipedia.org/wiki/Data.gov | anglais | article | CC BY-SA
+ressource: Wikipedia, List of datasets for machine-learning research | https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research | anglais | article | CC BY-SA

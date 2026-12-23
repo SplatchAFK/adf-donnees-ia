@@ -1,0 +1,11 @@
+titre: Faire dire n'importe quoi
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Ethics | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/02-ethics/README.md | anglais | cours | MIT
+ressource: Wikipédia, Biais de publication | https://fr.wikipedia.org/wiki/Biais_de_publication | français | article | CC BY-SA
+ressource: Wikipédia, Crise de la reproductibilité | https://fr.wikipedia.org/wiki/Crise_de_la_reproductibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Misuse of statistics | https://en.wikipedia.org/wiki/Misuse_of_statistics | anglais | article | CC BY-SA
+ressource: Wikipedia, Data dredging | https://en.wikipedia.org/wiki/Data_dredging | anglais | article | CC BY-SA
+ressource: Wikipedia, Publication bias | https://en.wikipedia.org/wiki/Publication_bias | anglais | article | CC BY-SA
+ressource: Wikipedia, Replication crisis | https://en.wikipedia.org/wiki/Replication_crisis | anglais | article | CC BY-SA
+ressource: Wikipedia, Base rate fallacy | https://en.wikipedia.org/wiki/Base_rate_fallacy | anglais | article | CC BY-SA

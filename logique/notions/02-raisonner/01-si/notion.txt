@@ -1,0 +1,11 @@
+titre: Si, alors
+genre: liens
+
+ressource: forall x, Calgary, Chapter 5 Connectives | https://forallx.openlogicproject.org/html/Ch5.html | anglais | cours | CC BY
+ressource: Wikipédia, Implication (logique) | https://fr.wikipedia.org/wiki/Implication_(logique) | français | article | CC BY-SA
+ressource: Wikipédia, Modus ponens | https://fr.wikipedia.org/wiki/Modus_ponens | français | article | CC BY-SA
+ressource: Wikipédia, Proposition contraposée | https://fr.wikipedia.org/wiki/Proposition_contrapos%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Material conditional | https://en.wikipedia.org/wiki/Material_conditional | anglais | article | CC BY-SA
+ressource: Wikipedia, Modus tollens | https://en.wikipedia.org/wiki/Modus_tollens | anglais | article | CC BY-SA
+ressource: Wikipedia, Contraposition | https://en.wikipedia.org/wiki/Contraposition | anglais | article | CC BY-SA
+ressource: Wikipedia, Wason selection task | https://en.wikipedia.org/wiki/Wason_selection_task | anglais | article | CC BY-SA

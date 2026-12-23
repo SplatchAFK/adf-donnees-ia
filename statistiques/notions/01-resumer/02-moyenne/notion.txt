@@ -1,0 +1,11 @@
+titre: Moyenne, médiane et compagnie
+genre: liens
+
+ressource: Wikiversité, Moyenne | https://fr.wikiversity.org/wiki/Initiation_%C3%A0_la_statistique/Moyenne | français | cours | CC BY-SA
+ressource: Wikiversité, Médiane | https://fr.wikiversity.org/wiki/Initiation_%C3%A0_la_statistique/M%C3%A9diane | français | cours | CC BY-SA
+ressource: Wikibooks, Summary/Averages/mean | https://en.wikibooks.org/wiki/Statistics/Summary/Averages/mean | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Averages/Median | https://rosettacode.org/wiki/Averages/Median | anglais | exemples | GNU FDL
+ressource: Wikipédia, Moyenne | https://fr.wikipedia.org/wiki/Moyenne | français | article | CC BY-SA
+ressource: Wikipédia, Médiane (statistiques) | https://fr.wikipedia.org/wiki/M%C3%A9diane_(statistiques) | français | article | CC BY-SA
+ressource: Wikipedia, Average | https://en.wikipedia.org/wiki/Average | anglais | article | CC BY-SA
+ressource: Documentation de Python, statistics : Fonctions mathématiques pour les statistiques | https://docs.python.org/fr/3.11/library/statistics.html | français | référence | PSF

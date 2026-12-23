@@ -1,0 +1,10 @@
+titre: Des mots proches par le sens
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Embeddings | https://developers.google.com/machine-learning/crash-course/embeddings?hl=fr | français | cours | CC BY
+ressource: Microsoft, AI for Beginners, Embeddings | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/14-Embeddings/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Word Embedding (word2vec) | https://d2l.ai/chapter_natural-language-processing-pretraining/word2vec.html | anglais | cours | CC BY-SA
+ressource: Programming Historian, Understanding and Creating Word Embeddings | https://programminghistorian.org/en/lessons/understanding-creating-word-embeddings | anglais | cours | CC BY
+ressource: Wikipédia, Word embedding | https://fr.wikipedia.org/wiki/Word_embedding | français | article | CC BY-SA
+ressource: Wikipedia, Word embedding | https://en.wikipedia.org/wiki/Word_embedding | anglais | article | CC BY-SA
+ressource: Wikipedia, Word2Vec | https://en.wikipedia.org/wiki/Word2Vec | anglais | article | CC BY-SA

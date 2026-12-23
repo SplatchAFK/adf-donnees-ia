@@ -1,0 +1,10 @@
+titre: Est-il vraiment bon
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Classification: justesse, rappel, précision et métriques associées | https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=fr | français | cours | CC BY
+ressource: Wikipédia, Précision et rappel | https://fr.wikipedia.org/wiki/Pr%C3%A9cision_et_rappel | français | article | CC BY-SA
+ressource: Wikipédia, Matrice de confusion | https://fr.wikipedia.org/wiki/Matrice_de_confusion | français | article | CC BY-SA
+ressource: Wikipedia, Precision and recall | https://en.wikipedia.org/wiki/Precision_and_recall | anglais | article | CC BY-SA
+ressource: Wikipedia, Confusion matrix | https://en.wikipedia.org/wiki/Confusion_matrix | anglais | article | CC BY-SA
+ressource: Wikipedia, Receiver operating characteristic | https://en.wikipedia.org/wiki/Receiver_operating_characteristic | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Metrics and scoring: quantifying the quality of predictions | https://scikit-learn.org/stable/modules/model_evaluation.html | anglais | référence | BSD

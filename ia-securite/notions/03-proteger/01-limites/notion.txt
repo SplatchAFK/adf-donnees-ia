@@ -1,0 +1,10 @@
+titre: Limiter ce qu'il peut faire
+genre: liens
+
+ressource: OWASP, IA générative, LLM06:2025 Excessive Agency | https://genai.owasp.org/llmrisk/llm062025-excessive-agency/ | anglais | cours | CC BY-SA
+ressource: Wikipédia, Principe de moindre privilège | https://fr.wikipedia.org/wiki/Principe_de_moindre_privil%C3%A8ge | français | article | CC BY-SA
+ressource: Wikipedia, Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege | anglais | article | CC BY-SA
+ressource: Wikipedia, Sandbox (computer security) | https://en.wikipedia.org/wiki/Sandbox_(computer_security) | anglais | article | CC BY-SA
+ressource: Wikipedia, Human-in-the-loop | https://en.wikipedia.org/wiki/Human-in-the-loop | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, AI Agent Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: OWASP Cheat Sheets, MCP (Model Context Protocol) Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

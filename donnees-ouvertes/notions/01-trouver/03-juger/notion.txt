@@ -1,0 +1,11 @@
+titre: Sont-elles fiables
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Évaluation des Éléments Preuves et des Sources d'Information | https://kit.exposingtheinvisible.org/fr/evaluate-evidence.html | français | cours | CC BY-SA
+ressource: Data Carpentry, Quality control | https://datacarpentry.github.io/spreadsheet-ecology-lesson/04-quality-control.html | anglais | cours | CC BY
+ressource: Wikipédia, Qualité des données | https://fr.wikipedia.org/wiki/Qualit%C3%A9_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Métadonnée | https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e | français | article | CC BY-SA
+ressource: Wikipédia, Fair data | https://fr.wikipedia.org/wiki/Fair_data | français | article | CC BY-SA
+ressource: Wikipedia, Data quality | https://en.wikipedia.org/wiki/Data_quality | anglais | article | CC BY-SA
+ressource: Wikipedia, Metadata | https://en.wikipedia.org/wiki/Metadata | anglais | article | CC BY-SA
+ressource: Wikipedia, FAIR data | https://en.wikipedia.org/wiki/FAIR_data | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Que chacun puisse refaire
+genre: liens
+
+ressource: Programming Historian, Réutilisation de code et modularité | https://programminghistorian.org/fr/lecons/reutilisation-de-code-et-modularite | français | cours | CC BY
+ressource: Programming Historian, Préserver et rendre identifiables les logiciels de recherche avec Software Heritage | https://programminghistorian.org/fr/lecons/preserver-logiciels-recherche | français | cours | CC BY
+ressource: Documentation de Python, Environnements virtuels et paquets | https://docs.python.org/fr/3.11/tutorial/venv.html | français | cours | PSF
+ressource: Programming Historian, Installation de bibliothèques Python avec pip | https://programminghistorian.org/fr/lecons/installation-modules-python-pip | français | cours | CC BY
+ressource: Data Carpentry, Data Workflows and Automation | https://datacarpentry.github.io/python-ecology-lesson/06-loops-and-functions.html | anglais | cours | CC BY
+ressource: Wikipédia, Reproductibilité | https://fr.wikipedia.org/wiki/Reproductibilit%C3%A9 | français | article | CC BY-SA
+ressource: Wikipedia, Reproducibility | https://en.wikipedia.org/wiki/Reproducibility | anglais | article | CC BY-SA
+ressource: Wikipedia, Open science | https://en.wikipedia.org/wiki/Open_science | anglais | article | CC BY-SA

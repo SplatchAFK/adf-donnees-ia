@@ -1,0 +1,10 @@
+titre: Et, ou, sachant que
+genre: liens
+
+ressource: Dive into Deep Learning, Probability and Statistics | https://d2l.ai/chapter_preliminaries/probability.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Monty Hall problem | https://rosettacode.org/wiki/Monty_Hall_problem | anglais | exemples | GNU FDL
+ressource: Wikipédia, Probabilité conditionnelle | https://fr.wikipedia.org/wiki/Probabilit%C3%A9_conditionnelle | français | article | CC BY-SA
+ressource: Wikipédia, Indépendance (probabilités) | https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_(probabilit%C3%A9s) | français | article | CC BY-SA
+ressource: Wikipedia, Conditional probability | https://en.wikipedia.org/wiki/Conditional_probability | anglais | article | CC BY-SA
+ressource: Wikipedia, Independence (probability theory) | https://en.wikipedia.org/wiki/Independence_(probability_theory) | anglais | article | CC BY-SA
+ressource: Wikipedia, Law of total probability | https://en.wikipedia.org/wiki/Law_of_total_probability | anglais | article | CC BY-SA

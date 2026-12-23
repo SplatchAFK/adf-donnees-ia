@@ -1,0 +1,10 @@
+titre: Descendre la pente
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Régression linéaire: descente de gradient | https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent?hl=fr | français | cours | CC BY
+ressource: Dive into Deep Learning, Landscapes and Gradient Descent | https://d2l.ai/chapter_optimization/gd.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Stochastic and Minibatch Gradient Descent | https://d2l.ai/chapter_optimization/sgd.html | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Gradient descent | https://rosettacode.org/wiki/Gradient_descent | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme du gradient | https://fr.wikipedia.org/wiki/Algorithme_du_gradient | français | article | CC BY-SA
+ressource: Wikipedia, Gradient descent | https://en.wikipedia.org/wiki/Gradient_descent | anglais | article | CC BY-SA
+ressource: Wikipedia, Stochastic gradient descent | https://en.wikipedia.org/wiki/Stochastic_gradient_descent | anglais | article | CC BY-SA

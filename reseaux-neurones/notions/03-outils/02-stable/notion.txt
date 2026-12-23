@@ -1,0 +1,10 @@
+titre: Quand ça n'apprend pas
+genre: liens
+
+ressource: Dive into Deep Learning, Numerical Stability and Initialization | https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Dropout | https://d2l.ai/chapter_multilayer-perceptrons/dropout.html | anglais | cours | CC BY-SA
+ressource: Wikipedia, Vanishing gradient problem | https://en.wikipedia.org/wiki/Vanishing_gradient_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Learning rate | https://en.wikipedia.org/wiki/Learning_rate | anglais | article | CC BY-SA
+ressource: Wikipedia, Dropout (neural networks) | https://en.wikipedia.org/wiki/Dropout_(neural_networks) | anglais | article | CC BY-SA
+ressource: Wikipedia, Batch normalization | https://en.wikipedia.org/wiki/Batch_normalization | anglais | article | CC BY-SA
+ressource: Wikipedia, Early stopping | https://en.wikipedia.org/wiki/Early_stopping | anglais | article | CC BY-SA

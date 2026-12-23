@@ -1,0 +1,10 @@
+titre: Multiplier
+genre: liens
+
+ressource: Wikiversité, Produit matriciel | https://fr.wikiversity.org/wiki/Matrice/Produit_matriciel | français | cours | CC BY-SA
+ressource: Interactive Linear Algebra, Matrix Multiplication | https://textbooks.math.gatech.edu/ila/matrix-multiplication.html | anglais | cours | GNU FDL
+ressource: Wikiversité, Exercices/Produit matriciel | https://fr.wikiversity.org/wiki/Matrice/Exercices/Produit_matriciel | français | exercice | CC BY-SA
+ressource: Rosetta Code, Matrix multiplication | https://rosettacode.org/wiki/Matrix_multiplication | anglais | exemples | GNU FDL
+ressource: Wikipédia, Produit matriciel | https://fr.wikipedia.org/wiki/Produit_matriciel | français | article | CC BY-SA
+ressource: Wikipedia, Matrix multiplication | https://en.wikipedia.org/wiki/Matrix_multiplication | anglais | article | CC BY-SA
+ressource: Wikipedia, Strassen algorithm | https://en.wikipedia.org/wiki/Strassen_algorithm | anglais | article | CC BY-SA

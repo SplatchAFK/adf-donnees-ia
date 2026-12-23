@@ -1,0 +1,9 @@
+id: vision
+genre: cursus
+nom: Faire voir une machine
+description: Reconnaître une forme dans une image.
+version: 0.1.0
+base: 0.1.0
+groupe: image | Une image, des nombres
+groupe: apprendre | Apprendre à voir
+groupe: limites | Les limites

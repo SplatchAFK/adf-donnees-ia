@@ -1,0 +1,10 @@
+titre: Pour les images
+genre: liens
+
+ressource: Dive into Deep Learning, Convolutional Neural Networks | https://d2l.ai/chapter_convolutional-neural-networks/index.html | anglais | cours | CC BY-SA
+ressource: Microsoft, AI for Beginners, ConvNets | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/07-ConvNets/README.md | anglais | cours | MIT
+ressource: Wikipédia, Réseau neuronal convolutif | https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif | français | article | CC BY-SA
+ressource: Wikipedia, Convolutional neural network | https://en.wikipedia.org/wiki/Convolutional_neural_network | anglais | article | CC BY-SA
+ressource: Wikipedia, Convolution | https://en.wikipedia.org/wiki/Convolution | anglais | article | CC BY-SA
+ressource: Wikipedia, AlexNet | https://en.wikipedia.org/wiki/AlexNet | anglais | article | CC BY-SA
+ressource: Wikipedia, LeNet | https://en.wikipedia.org/wiki/LeNet | anglais | article | CC BY-SA

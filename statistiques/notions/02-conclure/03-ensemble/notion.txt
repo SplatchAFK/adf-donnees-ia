@@ -1,0 +1,11 @@
+titre: Deux choses qui bougent ensemble
+genre: liens
+
+ressource: Microsoft, ML for Beginners, Linear | https://github.com/microsoft/ML-For-Beginners/blob/main/2-Regression/3-Linear/README.md | anglais | cours | MIT
+ressource: Programming Historian, Regression Analysis with Scikit-Learn (part 1 - Linear) | https://programminghistorian.org/en/lessons/linear-regression | anglais | cours | CC BY
+ressource: Rosetta Code, Multiple regression | https://rosettacode.org/wiki/Multiple_regression | anglais | exemples | GNU FDL
+ressource: Wikipédia, Corrélation (statistiques) | https://fr.wikipedia.org/wiki/Corr%C3%A9lation_(statistiques) | français | article | CC BY-SA
+ressource: Wikipédia, Régression linéaire | https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire | français | article | CC BY-SA
+ressource: Wikipedia, Pearson correlation coefficient | https://en.wikipedia.org/wiki/Pearson_correlation_coefficient | anglais | article | CC BY-SA
+ressource: Wikipedia, Regression analysis | https://en.wikipedia.org/wiki/Regression_analysis | anglais | article | CC BY-SA
+ressource: Wikipedia, Simple linear regression | https://en.wikipedia.org/wiki/Simple_linear_regression | anglais | article | CC BY-SA

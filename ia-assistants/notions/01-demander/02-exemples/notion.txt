@@ -1,0 +1,10 @@
+titre: Montrer des exemples
+genre: liens
+
+ressource: Guide des requêtes, Zero-Shot Prompting | https://www.promptingguide.ai/fr/techniques/zeroshot | français | cours | MIT
+ressource: Guide des requêtes, Few-Shot Prompting | https://www.promptingguide.ai/fr/techniques/fewshot | français | cours | MIT
+ressource: Guide des requêtes, LLMs for Classification | https://www.promptingguide.ai/prompts/classification | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Advanced prompts | https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md | anglais | cours | MIT
+ressource: Wikipedia, Prompt engineering | https://en.wikipedia.org/wiki/Prompt_engineering | anglais | article | CC BY-SA
+ressource: Wikipedia, Few-shot learning | https://en.wikipedia.org/wiki/Few-shot_learning | anglais | article | CC BY-SA
+ressource: Wikipedia, Zero-shot learning | https://en.wikipedia.org/wiki/Zero-shot_learning | anglais | article | CC BY-SA

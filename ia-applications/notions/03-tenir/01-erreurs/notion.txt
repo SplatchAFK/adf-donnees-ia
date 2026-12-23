@@ -1,0 +1,10 @@
+titre: Prévoir l'erreur
+genre: liens
+
+ressource: Guide des requêtes, Factualité | https://www.promptingguide.ai/fr/risks/factuality | français | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Designing ux for ai applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/12-designing-ux-for-ai-applications/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipedia, Human-in-the-loop | https://en.wikipedia.org/wiki/Human-in-the-loop | anglais | article | CC BY-SA
+ressource: Wikipedia, Hallucination (artificial intelligence) | https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence) | anglais | article | CC BY-SA
+ressource: Wikipedia, Fault tolerance | https://en.wikipedia.org/wiki/Fault_tolerance | anglais | article | CC BY-SA
+ressource: Wikipedia, Automation bias | https://en.wikipedia.org/wiki/Automation_bias | anglais | article | CC BY-SA

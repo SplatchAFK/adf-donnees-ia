@@ -1,0 +1,11 @@
+titre: Comparer des quantités
+genre: liens
+
+ressource: Microsoft, Data Science for Beginners, Visualization quantities | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/09-visualization-quantities/README.md | anglais | cours | MIT
+ressource: Microsoft, Data Science for Beginners, Visualization proportions | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/3-Data-Visualization/11-visualization-proportions/README.md | anglais | cours | MIT
+ressource: Wikipédia, Variable statistique discrète | https://fr.wikipedia.org/wiki/Variable_statistique_discr%C3%A8te | français | article | CC BY-SA
+ressource: Wikipédia, Diagramme circulaire | https://fr.wikipedia.org/wiki/Diagramme_circulaire | français | article | CC BY-SA
+ressource: Wikipedia, Bar chart | https://en.wikipedia.org/wiki/Bar_chart | anglais | article | CC BY-SA
+ressource: Wikipedia, Dot plot (statistics) | https://en.wikipedia.org/wiki/Dot_plot_(statistics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Pie chart | https://en.wikipedia.org/wiki/Pie_chart | anglais | article | CC BY-SA
+ressource: Wikipedia, Treemapping | https://en.wikipedia.org/wiki/Treemapping | anglais | article | CC BY-SA

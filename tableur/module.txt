@@ -1,0 +1,9 @@
+id: tableur
+genre: cursus
+nom: Le tableur, sérieusement
+description: Bien plus qu'un tableau de chiffres.
+version: 0.1.0
+base: 0.1.0
+groupe: ranger | Ranger
+groupe: calculer | Calculer
+groupe: sortir | En sortir

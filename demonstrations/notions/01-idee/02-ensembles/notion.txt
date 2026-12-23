@@ -1,0 +1,10 @@
+titre: Le langage des ensembles
+genre: liens
+
+ressource: Wikibooks, Introduction to Set Theory | https://en.wikibooks.org/wiki/Mathematical_Proof/Introduction_to_Set_Theory | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Set | https://rosettacode.org/wiki/Set | anglais | exemples | GNU FDL
+ressource: Wikipédia, Ensemble | https://fr.wikipedia.org/wiki/Ensemble | français | article | CC BY-SA
+ressource: Wikipédia, Théorie des ensembles | https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_ensembles | français | article | CC BY-SA
+ressource: Wikipédia, Diagramme de Venn | https://fr.wikipedia.org/wiki/Diagramme_de_Venn | français | article | CC BY-SA
+ressource: Wikipedia, Set (mathematics) | https://en.wikipedia.org/wiki/Set_(mathematics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Venn diagram | https://en.wikipedia.org/wiki/Venn_diagram | anglais | article | CC BY-SA

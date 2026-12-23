@@ -1,0 +1,10 @@
+titre: Quand il écrit du code
+genre: liens
+
+ressource: Guide des requêtes, Generating Code | https://www.promptingguide.ai/fr/applications/coding | français | cours | MIT
+ressource: Guide des requêtes, LLMs for Code Generation | https://www.promptingguide.ai/prompts/coding | anglais | cours | MIT
+ressource: Google, pratiques d'ingénierie, What to look for in a code review | https://google.github.io/eng-practices/review/reviewer/looking-for.html | anglais | cours | CC BY
+ressource: Wikipédia, Revue de code | https://fr.wikipedia.org/wiki/Revue_de_code | français | article | CC BY-SA
+ressource: Wikipedia, AI-assisted software development | https://en.wikipedia.org/wiki/AI-assisted_software_development | anglais | article | CC BY-SA
+ressource: Wikipedia, Vibe coding | https://en.wikipedia.org/wiki/Vibe_coding | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Secure Coding with AI Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html | anglais | référence | CC BY-SA

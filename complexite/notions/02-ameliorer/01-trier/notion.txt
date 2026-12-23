@@ -1,0 +1,11 @@
+titre: Trier, un bon exemple
+genre: liens
+
+ressource: Wikibooks, Divide and Conquer | https://en.wikibooks.org/wiki/Algorithms/Divide_and_Conquer | anglais | cours | CC BY-SA
+ressource: JavaScript Algorithms, Sorting | https://github.com/trekhleb/javascript-algorithms/tree/master/src/algorithms/sorting | anglais | exemples | MIT
+ressource: Rosetta Code, Sorting algorithms/Merge sort | https://rosettacode.org/wiki/Sorting_algorithms/Merge_sort | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Sorting algorithms/Quicksort | https://rosettacode.org/wiki/Sorting_algorithms/Quicksort | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme de tri | https://fr.wikipedia.org/wiki/Algorithme_de_tri | français | article | CC BY-SA
+ressource: Wikipédia, Tri fusion | https://fr.wikipedia.org/wiki/Tri_fusion | français | article | CC BY-SA
+ressource: Wikipédia, Tri rapide | https://fr.wikipedia.org/wiki/Tri_rapide | français | article | CC BY-SA
+ressource: Wikipedia, Sorting algorithm | https://en.wikipedia.org/wiki/Sorting_algorithm | anglais | article | CC BY-SA

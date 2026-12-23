@@ -1,0 +1,9 @@
+id: sql
+genre: cursus
+nom: Le langage SQL
+description: Poser une question à des millions de lignes.
+version: 0.1.0
+base: 0.1.0
+groupe: demander | Demander
+groupe: calculer | Calculer
+groupe: changer | Changer

@@ -1,0 +1,10 @@
+titre: Peu d'images, beaucoup d'exemples
+genre: liens
+
+ressource: Dive into Deep Learning, Image Augmentation | https://d2l.ai/chapter_computer-vision/image-augmentation.html | anglais | cours | CC BY-SA
+ressource: Microsoft, AI for Beginners, TransferLearning | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/08-TransferLearning/README.md | anglais | cours | MIT
+ressource: Programming Historian, Computer Vision for the Humanities: An Introduction to Deep Learning for Image Classification (Part 2) | https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt2 | anglais | cours | CC BY
+ressource: Wikipedia, Data augmentation | https://en.wikipedia.org/wiki/Data_augmentation | anglais | article | CC BY-SA
+ressource: Wikipedia, Synthetic data | https://en.wikipedia.org/wiki/Synthetic_data | anglais | article | CC BY-SA
+ressource: Wikipedia, Training, validation, and test data sets | https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets | anglais | article | CC BY-SA
+ressource: Wikipedia, Overfitting | https://en.wikipedia.org/wiki/Overfitting | anglais | article | CC BY-SA

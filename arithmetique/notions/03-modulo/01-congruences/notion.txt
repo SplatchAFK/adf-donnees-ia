@@ -1,0 +1,11 @@
+titre: L'horloge
+genre: liens
+
+ressource: Wikiversité, Divisibilité et congruences dans Z | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Divisibilit%C3%A9_et_congruences_dans_Z | français | cours | CC BY-SA
+ressource: CP-Algorithms, Modular Multiplicative Inverse | https://cp-algorithms.com/algebra/module-inverse.html | anglais | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Congruences | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Exercices/Congruences | français | exercice | CC BY-SA
+ressource: Exercism, Horloge | https://exercism.org/fr/tracks/python/exercises/clock | français | exercice | MIT
+ressource: Rosetta Code, Modular arithmetic | https://rosettacode.org/wiki/Modular_arithmetic | anglais | exemples | GNU FDL
+ressource: Wikipédia, Arithmétique modulaire | https://fr.wikipedia.org/wiki/Arithm%C3%A9tique_modulaire | français | article | CC BY-SA
+ressource: Wikipédia, Congruence sur les entiers | https://fr.wikipedia.org/wiki/Congruence_sur_les_entiers | français | article | CC BY-SA
+ressource: Wikipedia, Modular arithmetic | https://en.wikipedia.org/wiki/Modular_arithmetic | anglais | article | CC BY-SA

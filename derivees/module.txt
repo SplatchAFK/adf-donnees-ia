@@ -1,0 +1,9 @@
+id: derivees
+genre: cursus
+nom: Dérivées et variations
+description: Mesurer comment une chose change.
+version: 0.1.0
+base: 0.1.0
+groupe: pente | Une pente
+groupe: calculer | La calculer
+groupe: usage | S'en servir

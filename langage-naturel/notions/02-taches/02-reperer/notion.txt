@@ -1,0 +1,10 @@
+titre: Repérer des noms et des dates
+genre: liens
+
+ressource: Cours de spaCy, Chapitre 2 : analyse de données à grande échelle avec spaCy | https://course.spacy.io/fr/chapter2 | français | cours | MIT
+ressource: Cours de spaCy, Chapitre 4 : Entraînement d'un modèle de réseau de neurones | https://course.spacy.io/fr/chapter4 | français | cours | MIT
+ressource: Programming Historian, Analyser des textes multilingues en français et russe en utilisant NLTK, spaCy et Stanza | https://programminghistorian.org/fr/lecons/analyser-textes-multilingues-nltk-spacy-stanza | français | cours | CC BY
+ressource: Microsoft, AI for Beginners, NER | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/5-NLP/19-NER/README.md | anglais | cours | MIT
+ressource: Programming Historian, Corpus Analysis with spaCy | https://programminghistorian.org/en/lessons/corpus-analysis-with-spacy | anglais | cours | CC BY
+ressource: Wikipédia, Reconnaissance d'entités nommées | https://fr.wikipedia.org/wiki/Reconnaissance_d'entit%C3%A9s_nomm%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Named-entity recognition | https://en.wikipedia.org/wiki/Named-entity_recognition | anglais | article | CC BY-SA

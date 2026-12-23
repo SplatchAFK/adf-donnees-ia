@@ -1,0 +1,10 @@
+titre: Simplifier une condition
+genre: liens
+
+ressource: Wikiversité, Tableau de Karnaugh | https://fr.wikiversity.org/wiki/Logique_de_base/Tableau_de_Karnaugh | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Tableau de Karnaugh 1 | https://fr.wikiversity.org/wiki/Logique_de_base/Exercices/Tableau_de_Karnaugh_1 | français | exercice | CC BY-SA
+ressource: Wikipédia, Lois de De Morgan | https://fr.wikipedia.org/wiki/Lois_de_De_Morgan | français | article | CC BY-SA
+ressource: Wikipédia, Table de Karnaugh | https://fr.wikipedia.org/wiki/Table_de_Karnaugh | français | article | CC BY-SA
+ressource: Wikipédia, Algèbre de Boole (logique) | https://fr.wikipedia.org/wiki/Alg%C3%A8bre_de_Boole_(logique) | français | article | CC BY-SA
+ressource: Wikipedia, De Morgan's laws | https://en.wikipedia.org/wiki/De_Morgan's_laws | anglais | article | CC BY-SA
+ressource: Wikipedia, Karnaugh map | https://en.wikipedia.org/wiki/Karnaugh_map | anglais | article | CC BY-SA

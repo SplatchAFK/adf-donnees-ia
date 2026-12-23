@@ -1,0 +1,9 @@
+titre: Tromper avec une image
+genre: liens
+
+ressource: Microsoft, ML for Beginners, Debugging ML Models | https://github.com/microsoft/ML-For-Beginners/blob/main/9-Real-World/2-Debugging-ML-Models/README.md | anglais | cours | MIT
+ressource: Microsoft, AI for Beginners, ConvNets | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/07-ConvNets/README.md | anglais | cours | MIT
+ressource: Tutoriels de PyTorch, Adversarial Example Generation | https://docs.pytorch.org/tutorials/beginner/fgsm_tutorial.html | anglais | exemples | BSD
+ressource: Wikipedia, Adversarial machine learning | https://en.wikipedia.org/wiki/Adversarial_machine_learning | anglais | article | CC BY-SA
+ressource: Wikipedia, Robustness (computer science) | https://en.wikipedia.org/wiki/Robustness_(computer_science) | anglais | article | CC BY-SA
+ressource: Wikipedia, Optical illusion | https://en.wikipedia.org/wiki/Optical_illusion | anglais | article | CC BY-SA

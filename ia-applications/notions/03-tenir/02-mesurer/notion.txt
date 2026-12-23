@@ -1,0 +1,10 @@
+titre: Mesurer s'il aide
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Systèmes de ML de production | https://developers.google.com/machine-learning/crash-course/production-ml-systems?hl=fr | français | cours | CC BY
+ressource: Microsoft, Generative AI for Beginners, The generative ai application lifecycle | https://github.com/microsoft/generative-ai-for-beginners/blob/main/14-the-generative-ai-application-lifecycle/README.md | anglais | cours | MIT
+ressource: Wikipédia, Test A/B | https://fr.wikipedia.org/wiki/Test_A/B | français | article | CC BY-SA
+ressource: Wikipedia, A/B testing | https://en.wikipedia.org/wiki/A/B_testing | anglais | article | CC BY-SA
+ressource: Wikipedia, Evaluation measures (information retrieval) | https://en.wikipedia.org/wiki/Evaluation_measures_(information_retrieval) | anglais | article | CC BY-SA
+ressource: Wikipedia, Benchmark (computing) | https://en.wikipedia.org/wiki/Benchmark_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Language model benchmark | https://en.wikipedia.org/wiki/Language_model_benchmark | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: D'un petit groupe à tout le monde
+genre: liens
+
+ressource: Learning statistics with R, Learning Statistics with R | https://learningstatisticswithr.com/ | anglais | cours | CC BY-SA
+ressource: Microsoft, Data Science for Beginners, Stats and probability | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/04-stats-and-probability/README.md | anglais | cours | MIT
+ressource: Wikipédia, Intervalle de confiance | https://fr.wikipedia.org/wiki/Intervalle_de_confiance | français | article | CC BY-SA
+ressource: Wikipédia, Marge d'erreur | https://fr.wikipedia.org/wiki/Marge_d'erreur | français | article | CC BY-SA
+ressource: Wikipédia, Sondage d'opinion | https://fr.wikipedia.org/wiki/Sondage_d'opinion | français | article | CC BY-SA
+ressource: Wikipedia, Confidence interval | https://en.wikipedia.org/wiki/Confidence_interval | anglais | article | CC BY-SA
+ressource: Wikipedia, Margin of error | https://en.wikipedia.org/wiki/Margin_of_error | anglais | article | CC BY-SA
+ressource: Wikipedia, Opinion poll | https://en.wikipedia.org/wiki/Opinion_poll | anglais | article | CC BY-SA
+ressource: Wikipedia, Bootstrapping (statistics) | https://en.wikipedia.org/wiki/Bootstrapping_(statistics) | anglais | article | CC BY-SA

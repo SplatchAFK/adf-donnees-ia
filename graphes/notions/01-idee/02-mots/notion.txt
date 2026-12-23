@@ -1,0 +1,10 @@
+titre: Le bon vocabulaire
+genre: liens
+
+ressource: Wikiversité, Propriétés | https://fr.wikiversity.org/wiki/Th%C3%A9orie_des_graphes/Propri%C3%A9t%C3%A9s | français | cours | CC BY-SA
+ressource: Wikibooks, Definitions | https://en.wikibooks.org/wiki/Graph_Theory/Definitions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Glossaire de la théorie des graphes | https://fr.wikipedia.org/wiki/Glossaire_de_la_th%C3%A9orie_des_graphes | français | article | CC BY-SA
+ressource: Wikipédia, Degré (théorie des graphes) | https://fr.wikipedia.org/wiki/Degr%C3%A9_(th%C3%A9orie_des_graphes) | français | article | CC BY-SA
+ressource: Wikipédia, Graphe biparti | https://fr.wikipedia.org/wiki/Graphe_biparti | français | article | CC BY-SA
+ressource: Wikipedia, Glossary of graph theory | https://en.wikipedia.org/wiki/Glossary_of_graph_theory | anglais | article | CC BY-SA
+ressource: Wikipedia, Bipartite graph | https://en.wikipedia.org/wiki/Bipartite_graph | anglais | article | CC BY-SA

@@ -1,0 +1,10 @@
+titre: Diviser le problème
+genre: liens
+
+ressource: Wikibooks, Divide and Conquer | https://en.wikibooks.org/wiki/Algorithms/Divide_and_Conquer | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Binary search | https://cp-algorithms.com/num_methods/binary_search.html | anglais | cours | CC BY-SA
+ressource: Exercism, Recherche binaire | https://exercism.org/fr/tracks/python/exercises/binary-search | français | exercice | MIT
+ressource: Rosetta Code, Closest-pair problem | https://rosettacode.org/wiki/Closest-pair_problem | anglais | exemples | GNU FDL
+ressource: Wikipédia, Diviser pour régner (informatique) | https://fr.wikipedia.org/wiki/Diviser_pour_r%C3%A9gner_(informatique) | français | article | CC BY-SA
+ressource: Wikipedia, Divide-and-conquer algorithm | https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Master theorem (analysis of algorithms) | https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms) | anglais | article | CC BY-SA

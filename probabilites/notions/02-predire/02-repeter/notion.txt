@@ -1,0 +1,11 @@
+titre: Répéter une épreuve
+genre: liens
+
+ressource: Wikiversité, Loi binomiale | https://fr.wikiversity.org/wiki/Variables_al%C3%A9atoires_discr%C3%A8tes/Loi_binomiale | français | cours | CC BY-SA
+ressource: Wikiversité, Exercices/Autour de la loi binomiale | https://fr.wikiversity.org/wiki/Variables_al%C3%A9atoires_discr%C3%A8tes/Exercices/Autour_de_la_loi_binomiale | français | exercice | CC BY-SA
+ressource: Rosetta Code, Galton box animation | https://rosettacode.org/wiki/Galton_box_animation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Loi binomiale | https://fr.wikipedia.org/wiki/Loi_binomiale | français | article | CC BY-SA
+ressource: Wikipédia, Loi des grands nombres | https://fr.wikipedia.org/wiki/Loi_des_grands_nombres | français | article | CC BY-SA
+ressource: Wikipedia, Binomial distribution | https://en.wikipedia.org/wiki/Binomial_distribution | anglais | article | CC BY-SA
+ressource: Wikipedia, Law of large numbers | https://en.wikipedia.org/wiki/Law_of_large_numbers | anglais | article | CC BY-SA
+ressource: Wikipedia, Galton board | https://en.wikipedia.org/wiki/Galton_board | anglais | article | CC BY-SA

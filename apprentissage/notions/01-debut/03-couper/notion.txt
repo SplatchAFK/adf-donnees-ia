@@ -1,0 +1,10 @@
+titre: Garder une part pour l'examen final
+genre: liens
+
+ressource: Google, cours d'apprentissage automatique, Ensembles de données, généralisation et surapprentissage | https://developers.google.com/machine-learning/crash-course/overfitting?hl=fr | français | cours | CC BY
+ressource: MOOC scikit-learn, Inria, Model evaluation using cross-validation | https://inria.github.io/scikit-learn-mooc/python_scripts/02_numerical_pipeline_cross_validation.html | anglais | cours | CC BY
+ressource: Wikipédia, Validation croisée | https://fr.wikipedia.org/wiki/Validation_crois%C3%A9e | français | article | CC BY-SA
+ressource: Wikipedia, Training, validation, and test data sets | https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets | anglais | article | CC BY-SA
+ressource: Wikipedia, Cross-validation (statistics) | https://en.wikipedia.org/wiki/Cross-validation_(statistics) | anglais | article | CC BY-SA
+ressource: Wikipedia, Leakage (machine learning) | https://en.wikipedia.org/wiki/Leakage_(machine_learning) | anglais | article | CC BY-SA
+ressource: Documentation de scikit-learn, Cross-validation: evaluating estimator performance | https://scikit-learn.org/stable/modules/cross_validation.html | anglais | référence | BSD

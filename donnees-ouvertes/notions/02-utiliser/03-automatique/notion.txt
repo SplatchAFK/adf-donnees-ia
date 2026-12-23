@@ -1,0 +1,11 @@
+titre: Les récupérer sans cliquer
+genre: liens
+
+ressource: Programming Historian, Télécharger des pages web avec Python | https://programminghistorian.org/fr/lecons/telecharger-des-pages-web-avec-python | français | cours | CC BY
+ressource: Programming Historian, Introduction to Populating a Website with API Data | https://programminghistorian.org/en/lessons/introduction-to-populating-a-website-with-api-data | anglais | cours | CC BY
+ressource: Programming Historian, Automated Downloading with Wget | https://programminghistorian.org/en/lessons/automated-downloading-with-wget | anglais | cours | CC BY
+ressource: Programming Historian, Downloading Multiple Records Using Query Strings | https://programminghistorian.org/en/lessons/downloading-multiple-records-using-query-strings | anglais | cours | CC BY
+ressource: tldr, curl | https://github.com/tldr-pages/tldr/blob/main/pages.fr/common/curl.md | français | exemples | CC BY
+ressource: Wikipédia, Interface de programmation | https://fr.wikipedia.org/wiki/Interface_de_programmation | français | article | CC BY-SA
+ressource: Wikipédia, SPARQL | https://fr.wikipedia.org/wiki/SPARQL | français | article | CC BY-SA
+ressource: Wikipedia, SPARQL | https://en.wikipedia.org/wiki/SPARQL | anglais | article | CC BY-SA

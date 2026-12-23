@@ -1,0 +1,11 @@
+titre: Des étapes qui dépendent les unes des autres
+genre: liens
+
+ressource: Documentation d'Apache Airflow, Dags | https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html | anglais | cours | Apache 2.0
+ressource: Documentation d'Apache Airflow, Architecture Overview | https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/overview.html | anglais | cours | Apache 2.0
+ressource: Documentation d'Apache Airflow, Tasks | https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/tasks.html | anglais | cours | Apache 2.0
+ressource: Rosetta Code, Topological sort | https://rosettacode.org/wiki/Topological_sort | anglais | exemples | GNU FDL
+ressource: Wikipédia, Graphe orienté acyclique | https://fr.wikipedia.org/wiki/Graphe_orient%C3%A9_acyclique | français | article | CC BY-SA
+ressource: Wikipedia, Directed acyclic graph | https://en.wikipedia.org/wiki/Directed_acyclic_graph | anglais | article | CC BY-SA
+ressource: Wikipedia, Topological sorting | https://en.wikipedia.org/wiki/Topological_sorting | anglais | article | CC BY-SA
+ressource: Wikipedia, Apache Airflow | https://en.wikipedia.org/wiki/Apache_Airflow | anglais | article | CC BY-SA

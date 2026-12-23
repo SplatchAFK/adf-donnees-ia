@@ -1,0 +1,9 @@
+id: calcul-binaire
+genre: cursus
+nom: Compter en binaire
+description: Deux chiffres suffisent pour tout écrire.
+version: 0.1.0
+base: 0.1.0
+groupe: compter | Compter
+groupe: calculer | Calculer
+groupe: ecrire | Tout écrire en nombres

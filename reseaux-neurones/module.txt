@@ -1,0 +1,10 @@
+id: reseaux-neurones
+genre: cursus
+nom: Les réseaux de neurones
+description: Des calculs simples, répétés des millions de fois.
+version: 0.1.0
+base: 0.1.0
+groupe: petit | Un tout petit réseau
+groupe: apprendre | Comment il apprend
+groupe: outils | Avec un outil
+groupe: familles | Les grandes familles

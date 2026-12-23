@@ -1,0 +1,13 @@
+titre: L'adapter à son besoin
+genre: liens
+
+ressource: Cours de Hugging Face, Introduction | https://huggingface.co/learn/llm-course/fr/chapter3/1 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Préparer les données | https://huggingface.co/learn/llm-course/fr/chapter3/2 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Finetuner un modèle avec l’API Trainer | https://huggingface.co/learn/llm-course/fr/chapter3/3 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Un entraînement complet | https://huggingface.co/learn/llm-course/fr/chapter3/4 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Classification de tokens | https://huggingface.co/learn/llm-course/fr/chapter7/2 | français | cours | Apache 2.0
+ressource: Cours de Hugging Face, Finetuner un modèle de langage masqué | https://huggingface.co/learn/llm-course/fr/chapter7/3 | français | cours | Apache 2.0
+ressource: Microsoft, Generative AI for Beginners, Fine tuning | https://github.com/microsoft/generative-ai-for-beginners/blob/main/18-fine-tuning/README.md | anglais | cours | MIT
+ressource: Guide des requêtes, Fine-Tuning with GPT-4o Models | https://www.promptingguide.ai/applications/finetuning-gpt4o | anglais | cours | MIT
+ressource: Wikipedia, Fine-tuning (deep learning) | https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning) | anglais | article | CC BY-SA
+ressource: Wikipedia, Knowledge distillation | https://en.wikipedia.org/wiki/Knowledge_distillation | anglais | article | CC BY-SA

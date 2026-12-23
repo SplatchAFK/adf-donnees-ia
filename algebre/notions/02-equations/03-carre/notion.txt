@@ -1,0 +1,11 @@
+titre: Avec un carré
+genre: liens
+
+ressource: Wikiversité, Équations et fonctions du second degré | https://fr.wikiversity.org/wiki/%C3%89quations_et_fonctions_du_second_degr%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Chapter 9/Quadratic Equation | https://en.wikibooks.org/wiki/Algebra/Chapter_9/Quadratic_Equation | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 9/Completing the Square | https://en.wikibooks.org/wiki/Algebra/Chapter_9/Completing_the_Square | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Roots of a quadratic function | https://rosettacode.org/wiki/Roots_of_a_quadratic_function | anglais | exemples | GNU FDL
+ressource: Wikipédia, Équation du second degré | https://fr.wikipedia.org/wiki/%C3%89quation_du_second_degr%C3%A9 | français | article | CC BY-SA
+ressource: Wikipédia, Identité remarquable | https://fr.wikipedia.org/wiki/Identit%C3%A9_remarquable | français | article | CC BY-SA
+ressource: Wikipedia, Quadratic equation | https://en.wikipedia.org/wiki/Quadratic_equation | anglais | article | CC BY-SA
+ressource: Wikipedia, Completing the square | https://en.wikipedia.org/wiki/Completing_the_square | anglais | article | CC BY-SA

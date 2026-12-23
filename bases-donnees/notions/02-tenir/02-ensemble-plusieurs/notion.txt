@@ -1,0 +1,11 @@
+titre: Plusieurs personnes en même temps
+genre: liens
+
+ressource: Wikibooks, Transactions | https://en.wikibooks.org/wiki/Structured_Query_Language/Transactions | anglais | cours | CC BY-SA
+ressource: Wikipédia, Multiversion Concurrency Control | https://fr.wikipedia.org/wiki/Multiversion_Concurrency_Control | français | article | CC BY-SA
+ressource: Wikipédia, Interblocage | https://fr.wikipedia.org/wiki/Interblocage | français | article | CC BY-SA
+ressource: Wikipedia, Isolation (database systems) | https://en.wikipedia.org/wiki/Isolation_(database_systems) | anglais | article | CC BY-SA
+ressource: Wikipedia, Multiversion concurrency control | https://en.wikipedia.org/wiki/Multiversion_concurrency_control | anglais | article | CC BY-SA
+ressource: Wikipedia, Lock (computer science) | https://en.wikipedia.org/wiki/Lock_(computer_science) | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, Write-Ahead Logging | https://sqlite.org/wal.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, Isolation In SQLite | https://sqlite.org/isolation.html | anglais | référence | domaine public

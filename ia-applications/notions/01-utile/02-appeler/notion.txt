@@ -1,0 +1,10 @@
+titre: Appeler un modèle
+genre: liens
+
+ressource: Guide des requêtes, Generating Data | https://www.promptingguide.ai/fr/applications/generating | français | cours | MIT
+ressource: Cours de Hugging Face, Introduction | https://huggingface.co/learn/llm-course/fr/chapter2/1 | français | cours | Apache 2.0
+ressource: Microsoft, Generative AI for Beginners, Text generation apps | https://github.com/microsoft/generative-ai-for-beginners/blob/main/06-text-generation-apps/README.md | anglais | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Building chat applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/07-building-chat-applications/README.md | anglais | cours | MIT
+ressource: Wikipedia, API | https://en.wikipedia.org/wiki/API | anglais | article | CC BY-SA
+ressource: Wikipedia, Large language model | https://en.wikipedia.org/wiki/Large_language_model | anglais | article | CC BY-SA
+ressource: Documentation d'Ollama, Api | https://github.com/ollama/ollama/blob/main/docs/api.md | anglais | référence | MIT

@@ -1,0 +1,10 @@
+titre: Lui faire lire tes documents
+genre: liens
+
+ressource: Guide des requêtes, Génération Augmentée par Récupération (RAG) | https://www.promptingguide.ai/fr/techniques/rag | français | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Rag and vector databases | https://github.com/microsoft/generative-ai-for-beginners/blob/main/15-rag-and-vector-databases/README.md | anglais | cours | MIT
+ressource: Wikipédia, Génération à enrichissement contextuel | https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_%C3%A0_enrichissement_contextuel | français | article | CC BY-SA
+ressource: Wikipedia, Retrieval-augmented generation | https://en.wikipedia.org/wiki/Retrieval-augmented_generation | anglais | article | CC BY-SA
+ressource: Wikipedia, Vector database | https://en.wikipedia.org/wiki/Vector_database | anglais | article | CC BY-SA
+ressource: Wikipedia, Semantic search | https://en.wikipedia.org/wiki/Semantic_search | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Retrieval-Augmented Generation (RAG) Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA

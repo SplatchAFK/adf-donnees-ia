@@ -1,0 +1,11 @@
+titre: Ce qu'on ne sait pas faire vite
+genre: liens
+
+ressource: Wikibooks, Backtracking | https://en.wikibooks.org/wiki/Algorithms/Backtracking | anglais | cours | CC BY-SA
+ressource: CP-Algorithms, Floyd's Linked List Cycle Finding Algorithm | https://cp-algorithms.com/others/tortoise_and_hare.html | anglais | cours | CC BY-SA
+ressource: Exercism, Attaque de la dame | https://exercism.org/fr/tracks/python/exercises/queen-attack | français | exercice | MIT
+ressource: Rosetta Code, N-queens problem | https://rosettacode.org/wiki/N-queens_problem | anglais | exemples | GNU FDL
+ressource: Wikipédia, Problème P ≟ NP | https://fr.wikipedia.org/wiki/Probl%C3%A8me_P_%E2%89%9F_NP | français | article | CC BY-SA
+ressource: Wikipédia, Problème NP-complet | https://fr.wikipedia.org/wiki/Probl%C3%A8me_NP-complet | français | article | CC BY-SA
+ressource: Wikipedia, P versus NP problem | https://en.wikipedia.org/wiki/P_versus_NP_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, NP-completeness | https://en.wikipedia.org/wiki/NP-completeness | anglais | article | CC BY-SA

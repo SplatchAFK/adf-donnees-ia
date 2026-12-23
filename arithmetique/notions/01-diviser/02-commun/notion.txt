@@ -1,0 +1,10 @@
+titre: Le plus grand diviseur commun
+genre: liens
+
+ressource: Wikiversité, PGCD | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/PGCD | français | cours | CC BY-SA
+ressource: Wikiversité, PPCM | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/PPCM | français | cours | CC BY-SA
+ressource: CP-Algorithms, Euclidean algorithm for computing the greatest common divisor | https://cp-algorithms.com/algebra/euclid-algorithm.html | anglais | cours | CC BY-SA
+ressource: Wikiversité, Exercices/PPCM et PGCD | https://fr.wikiversity.org/wiki/Arithm%C3%A9tique/Exercices/PPCM_et_PGCD | français | exercice | CC BY-SA
+ressource: Rosetta Code, Greatest common divisor | https://rosettacode.org/wiki/Greatest_common_divisor | anglais | exemples | GNU FDL
+ressource: Wikipédia, Algorithme d'Euclide | https://fr.wikipedia.org/wiki/Algorithme_d'Euclide | français | article | CC BY-SA
+ressource: Wikipedia, Euclidean algorithm | https://en.wikipedia.org/wiki/Euclidean_algorithm | anglais | article | CC BY-SA

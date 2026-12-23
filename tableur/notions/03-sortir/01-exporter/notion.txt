@@ -1,0 +1,11 @@
+titre: Sortir ses données
+genre: liens
+
+ressource: Data Carpentry, Exporting data | https://datacarpentry.github.io/spreadsheet-ecology-lesson/05-exporting-data.html | anglais | cours | CC BY
+ressource: Rosetta Code, CSV to HTML translation | https://rosettacode.org/wiki/CSV_to_HTML_translation | anglais | exemples | GNU FDL
+ressource: Wikipédia, Comma-separated values | https://fr.wikipedia.org/wiki/Comma-separated_values | français | article | CC BY-SA
+ressource: Wikipédia, OpenDocument | https://fr.wikipedia.org/wiki/OpenDocument | français | article | CC BY-SA
+ressource: Wikipedia, Comma-separated values | https://en.wikipedia.org/wiki/Comma-separated_values | anglais | article | CC BY-SA
+ressource: Wikipedia, Office Open XML | https://en.wikipedia.org/wiki/Office_Open_XML | anglais | article | CC BY-SA
+ressource: Wikipedia, OpenDocument | https://en.wikipedia.org/wiki/OpenDocument | anglais | article | CC BY-SA
+ressource: Documentation de Python, csv : Lecture et écriture de fichiers CSV | https://docs.python.org/fr/3.11/library/csv.html | français | référence | PSF

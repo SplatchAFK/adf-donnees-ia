@@ -1,0 +1,9 @@
+titre: Une fonction dans une autre
+genre: liens
+
+ressource: Active Calculus, Section 2.5 The chain rule | https://activecalculus.org/single/sec-2-5-chain.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Calculus | https://d2l.ai/chapter_preliminaries/calculus.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Backpropagation | https://d2l.ai/chapter_multilayer-perceptrons/backprop.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Théorème de dérivation des fonctions composées | https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_d%C3%A9rivation_des_fonctions_compos%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Chain rule | https://en.wikipedia.org/wiki/Chain_rule | anglais | article | CC BY-SA
+ressource: Wikipedia, Automatic differentiation | https://en.wikipedia.org/wiki/Automatic_differentiation | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Résumer un grand tableau
+genre: liens
+
+ressource: Data Carpentry, Aggregating and Grouping Data | https://datacarpentry.github.io/sql-ecology-lesson/02-sql-aggregation.html | anglais | cours | CC BY
+ressource: Data Carpentry, Starting With Data | https://datacarpentry.github.io/python-ecology-lesson/02-starting-with-data.html | anglais | cours | CC BY
+ressource: Rosetta Code, Statistics/Basic | https://rosettacode.org/wiki/Statistics/Basic | anglais | exemples | GNU FDL
+ressource: Wikipédia, Tableau croisé dynamique | https://fr.wikipedia.org/wiki/Tableau_crois%C3%A9_dynamique | français | article | CC BY-SA
+ressource: Wikipédia, Tableau de contingence | https://fr.wikipedia.org/wiki/Tableau_de_contingence | français | article | CC BY-SA
+ressource: Wikipedia, Pivot table | https://en.wikipedia.org/wiki/Pivot_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Contingency table | https://en.wikipedia.org/wiki/Contingency_table | anglais | article | CC BY-SA
+ressource: Wikipedia, Descriptive statistics | https://en.wikipedia.org/wiki/Descriptive_statistics | anglais | article | CC BY-SA

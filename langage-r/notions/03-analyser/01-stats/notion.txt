@@ -1,0 +1,10 @@
+titre: Décrire et tester
+genre: liens
+
+ressource: Wikilivres, Les fonctions statistiques de base | https://fr.wikibooks.org/wiki/Programmer_en_R/Les_fonctions_statistiques_de_base | français | cours | CC BY-SA
+ressource: Wikilivres, Les loi de probabilités, ajustement et test | https://fr.wikibooks.org/wiki/Programmer_en_R/Les_loi_de_probabilit%C3%A9s,_ajustement_et_test | français | cours | CC BY-SA
+ressource: Wikibooks, Descriptive Statistics | https://en.wikibooks.org/wiki/R_Programming/Descriptive_Statistics | anglais | cours | CC BY-SA
+ressource: Learning statistics with R, Learning Statistics with R | https://learningstatisticswithr.com/ | anglais | cours | CC BY-SA
+ressource: Introduction to Modern Statistics, Introduction to Modern Statistics (2e) | https://openintro-ims.netlify.app/ | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Statistics/Basic, R | https://rosettacode.org/wiki/Statistics/Basic#R | anglais | exemples | GNU FDL
+ressource: Wikipedia, Statistical hypothesis test | https://en.wikipedia.org/wiki/Statistical_hypothesis_test | anglais | article | CC BY-SA

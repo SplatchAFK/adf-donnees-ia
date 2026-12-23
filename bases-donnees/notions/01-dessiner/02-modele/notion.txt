@@ -1,0 +1,11 @@
+titre: Des boîtes et des liens
+genre: liens
+
+ressource: Programming Historian, Des sources aux données, concevoir une base de données en sciences humaines et sociales avec nodegoat | https://programminghistorian.org/fr/lecons/concevoir-base-donnees-nodegoat | français | cours | CC BY
+ressource: Programming Historian, From Sources to Data: Designing a Database for the Humanities and Social Sciences with nodegoat | https://programminghistorian.org/en/lessons/designing-database-nodegoat | anglais | cours | CC BY
+ressource: Wikipédia, Modèle entité-association | https://fr.wikipedia.org/wiki/Mod%C3%A8le_entit%C3%A9-association | français | article | CC BY-SA
+ressource: Wikipédia, Merise (informatique) | https://fr.wikipedia.org/wiki/Merise_(informatique) | français | article | CC BY-SA
+ressource: Wikipédia, Cardinalité (programmation) | https://fr.wikipedia.org/wiki/Cardinalit%C3%A9_(programmation) | français | article | CC BY-SA
+ressource: Wikipedia, Entity–relationship model | https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Data modeling | https://en.wikipedia.org/wiki/Data_modeling | anglais | article | CC BY-SA
+ressource: Wikipedia, Cardinality (data modeling) | https://en.wikipedia.org/wiki/Cardinality_(data_modeling) | anglais | article | CC BY-SA

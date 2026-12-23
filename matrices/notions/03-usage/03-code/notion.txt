@@ -1,0 +1,11 @@
+titre: Les calculer par programme
+genre: liens
+
+ressource: Dive into Deep Learning, Linear Algebra | https://d2l.ai/chapter_preliminaries/linear-algebra.html | anglais | cours | CC BY-SA
+ressource: Exercism, Points de selle | https://exercism.org/fr/tracks/python/exercises/saddle-points | français | exercice | MIT
+ressource: Rosetta Code, Matrix transposition | https://rosettacode.org/wiki/Matrix_transposition | anglais | exemples | GNU FDL
+ressource: The Algorithms, Matrix_operation.py | https://github.com/TheAlgorithms/Python/blob/master/matrix/matrix_operation.py | anglais | exemples | MIT
+ressource: Wikipédia, NumPy | https://fr.wikipedia.org/wiki/NumPy | français | article | CC BY-SA
+ressource: Wikipedia, NumPy | https://en.wikipedia.org/wiki/NumPy | anglais | article | CC BY-SA
+ressource: Wikipedia, Sparse matrix | https://en.wikipedia.org/wiki/Sparse_matrix | anglais | article | CC BY-SA
+ressource: Wikipedia, Basic Linear Algebra Subprograms | https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms | anglais | article | CC BY-SA

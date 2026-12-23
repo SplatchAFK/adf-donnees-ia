@@ -1,0 +1,11 @@
+titre: Les erreurs courantes
+genre: liens
+
+ressource: Data Carpentry, Formatting problems | https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html | anglais | cours | CC BY
+ressource: Data Carpentry, Quality control | https://datacarpentry.github.io/spreadsheet-ecology-lesson/04-quality-control.html | anglais | cours | CC BY
+ressource: Wikipédia, Qualité des données | https://fr.wikipedia.org/wiki/Qualit%C3%A9_des_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipedia, Data quality | https://en.wikipedia.org/wiki/Data_quality | anglais | article | CC BY-SA
+ressource: Wikipedia, Spreadsheet, Spreadsheet risk | https://en.wikipedia.org/wiki/Spreadsheet#Spreadsheet_risk | anglais | article | CC BY-SA
+ressource: Wikipedia, List of spreadsheet software | https://en.wikipedia.org/wiki/List_of_spreadsheet_software | anglais | article | CC BY-SA
+ressource: Wikipedia, Data validation | https://en.wikipedia.org/wiki/Data_validation | anglais | article | CC BY-SA
+ressource: Wikipedia, Growth in a Time of Debt | https://en.wikipedia.org/wiki/Growth_in_a_Time_of_Debt | anglais | article | CC BY-SA

@@ -1,0 +1,12 @@
+titre: Vérifier le résultat
+genre: liens
+
+ressource: Data Carpentry, Quality control | https://datacarpentry.github.io/spreadsheet-ecology-lesson/04-quality-control.html | anglais | cours | CC BY
+ressource: Data Carpentry, Filtering and Sorting with OpenRefine | https://datacarpentry.github.io/openrefine-socialsci/03-filter-sort.html | anglais | cours | CC BY
+ressource: Rosetta Code, Benford's law | https://rosettacode.org/wiki/Benford's_law | anglais | exemples | GNU FDL
+ressource: Wikipédia, Intégrité (cryptographie) | https://fr.wikipedia.org/wiki/Int%C3%A9grit%C3%A9_(cryptographie) | français | article | CC BY-SA
+ressource: Wikipédia, Loi de Benford | https://fr.wikipedia.org/wiki/Loi_de_Benford | français | article | CC BY-SA
+ressource: Wikipedia, Data validation | https://en.wikipedia.org/wiki/Data_validation | anglais | article | CC BY-SA
+ressource: Wikipedia, Data integrity | https://en.wikipedia.org/wiki/Data_integrity | anglais | article | CC BY-SA
+ressource: Wikipedia, Sanity check | https://en.wikipedia.org/wiki/Sanity_check | anglais | article | CC BY-SA
+ressource: Wikipedia, Benford's law | https://en.wikipedia.org/wiki/Benford's_law | anglais | article | CC BY-SA

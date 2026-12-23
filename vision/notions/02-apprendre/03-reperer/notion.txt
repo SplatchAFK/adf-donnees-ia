@@ -1,0 +1,10 @@
+titre: Où est l'objet
+genre: liens
+
+ressource: Microsoft, AI for Beginners, ObjectDetection | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/4-ComputerVision/11-ObjectDetection/README.md | anglais | cours | MIT
+ressource: Dive into Deep Learning, Object Detection and Bounding Boxes | https://d2l.ai/chapter_computer-vision/bounding-box.html | anglais | cours | CC BY-SA
+ressource: Dive into Deep Learning, Single Shot Multibox Detection | https://d2l.ai/chapter_computer-vision/ssd.html | anglais | cours | CC BY-SA
+ressource: Wikipédia, Détection d'objet | https://fr.wikipedia.org/wiki/D%C3%A9tection_d'objet | français | article | CC BY-SA
+ressource: Wikipedia, Object detection | https://en.wikipedia.org/wiki/Object_detection | anglais | article | CC BY-SA
+ressource: Wikipedia, You Only Look Once | https://en.wikipedia.org/wiki/You_Only_Look_Once | anglais | article | CC BY-SA
+ressource: Wikipedia, Image segmentation | https://en.wikipedia.org/wiki/Image_segmentation | anglais | article | CC BY-SA

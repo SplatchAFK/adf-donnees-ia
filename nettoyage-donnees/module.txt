@@ -1,0 +1,9 @@
+id: nettoyage-donnees
+genre: cursus
+nom: Nettoyer des données
+description: La partie longue et cachée de toute analyse.
+version: 0.1.0
+base: 0.1.0
+groupe: voir | Voir les problèmes
+groupe: corriger | Corriger
+groupe: garder | Garder la trace

@@ -1,0 +1,10 @@
+titre: Un graphique en trois lignes
+genre: liens
+
+ressource: Programming Historian, Créer des visualisations interactives avec Plotly | https://programminghistorian.org/fr/lecons/visualisations-interactives-plotly | français | cours | CC BY
+ressource: Data Carpentry, Making Plots With plotnine | https://datacarpentry.github.io/python-ecology-lesson/07-visualization-ggplot-python.html | anglais | cours | CC BY
+ressource: Documentation de pandas, How do I create plots in pandas? | https://pandas.pydata.org/docs/getting_started/intro_tutorials/04_plotting.html | anglais | cours | BSD
+ressource: Programming Historian, Visualizing Data with Bokeh and Pandas | https://programminghistorian.org/en/lessons/visualizing-with-bokeh | anglais | cours | CC BY
+ressource: Rosetta Code, Plot coordinate pairs | https://rosettacode.org/wiki/Plot_coordinate_pairs | anglais | exemples | GNU FDL
+ressource: Wikipédia, Matplotlib | https://fr.wikipedia.org/wiki/Matplotlib | français | article | CC BY-SA
+ressource: Wikipedia, Matplotlib | https://en.wikipedia.org/wiki/Matplotlib | anglais | article | CC BY-SA

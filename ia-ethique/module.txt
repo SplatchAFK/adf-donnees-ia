@@ -1,0 +1,9 @@
+id: ia-ethique
+genre: cursus
+nom: IA, biais et société
+description: Qui décide, et qui en paie le prix ?
+version: 0.1.0
+base: 0.1.0
+groupe: biais | Les biais
+groupe: societe | La société
+groupe: agir | Agir

@@ -1,0 +1,11 @@
+titre: Les dates, ce piège
+genre: liens
+
+ressource: Data Carpentry, Dates as data | https://datacarpentry.github.io/spreadsheet-ecology-lesson/03-dates-as-data.html | anglais | cours | CC BY
+ressource: Rosetta Code, Date format | https://rosettacode.org/wiki/Date_format | anglais | exemples | GNU FDL
+ressource: Wikipédia, ISO 8601 | https://fr.wikipedia.org/wiki/ISO_8601 | français | article | CC BY-SA
+ressource: Wikipédia, Passage informatique à l'an 2000 | https://fr.wikipedia.org/wiki/Passage_informatique_%C3%A0_l'an_2000 | français | article | CC BY-SA
+ressource: Wikipedia, ISO 8601 | https://en.wikipedia.org/wiki/ISO_8601 | anglais | article | CC BY-SA
+ressource: Wikipedia, Epoch (computing) | https://en.wikipedia.org/wiki/Epoch_(computing) | anglais | article | CC BY-SA
+ressource: Wikipedia, Leap year problem | https://en.wikipedia.org/wiki/Leap_year_problem | anglais | article | CC BY-SA
+ressource: Wikipedia, Calendar date | https://en.wikipedia.org/wiki/Calendar_date | anglais | article | CC BY-SA

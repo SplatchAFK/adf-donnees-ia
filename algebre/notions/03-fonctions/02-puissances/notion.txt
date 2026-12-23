@@ -1,0 +1,12 @@
+titre: Puissances et logarithmes
+genre: liens
+
+ressource: Wikiversité, Fonction logarithme | https://fr.wikiversity.org/wiki/Fonction_logarithme | français | cours | CC BY-SA
+ressource: Wikibooks, Chapter 12/Logarithms | https://en.wikibooks.org/wiki/Algebra/Chapter_12/Logarithms | anglais | cours | CC BY-SA
+ressource: Wikibooks, Chapter 2/Exponents | https://en.wikibooks.org/wiki/Algebra/Chapter_2/Exponents | anglais | cours | CC BY-SA
+ressource: Rosetta Code, Exponentiation operator | https://rosettacode.org/wiki/Exponentiation_operator | anglais | exemples | GNU FDL
+ressource: Wikipédia, Logarithme | https://fr.wikipedia.org/wiki/Logarithme | français | article | CC BY-SA
+ressource: Wikipédia, Puissance d'un nombre | https://fr.wikipedia.org/wiki/Puissance_d'un_nombre | français | article | CC BY-SA
+ressource: Wikipédia, Croissance exponentielle | https://fr.wikipedia.org/wiki/Croissance_exponentielle | français | article | CC BY-SA
+ressource: Wikipedia, Logarithm | https://en.wikipedia.org/wiki/Logarithm | anglais | article | CC BY-SA
+ressource: Wikipedia, Exponentiation | https://en.wikipedia.org/wiki/Exponentiation | anglais | article | CC BY-SA

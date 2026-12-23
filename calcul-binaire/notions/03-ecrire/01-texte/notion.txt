@@ -1,0 +1,11 @@
+titre: Des lettres en nombres
+genre: liens
+
+ressource: Documentation de Python, Guide Unicode | https://docs.python.org/fr/3.11/howto/unicode.html | français | cours | PSF
+ressource: Rosetta Code, UTF-8 encode and decode | https://rosettacode.org/wiki/UTF-8_encode_and_decode | anglais | exemples | GNU FDL
+ressource: Rosetta Code, Character codes | https://rosettacode.org/wiki/Character_codes | anglais | exemples | GNU FDL
+ressource: Wikipédia, American Standard Code for Information Interchange | https://fr.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange | français | article | CC BY-SA
+ressource: Wikipédia, Unicode | https://fr.wikipedia.org/wiki/Unicode | français | article | CC BY-SA
+ressource: Wikipédia, UTF-8 | https://fr.wikipedia.org/wiki/UTF-8 | français | article | CC BY-SA
+ressource: Wikipedia, UTF-8 | https://en.wikipedia.org/wiki/UTF-8 | anglais | article | CC BY-SA
+ressource: Wikipedia, Character encoding | https://en.wikipedia.org/wiki/Character_encoding | anglais | article | CC BY-SA

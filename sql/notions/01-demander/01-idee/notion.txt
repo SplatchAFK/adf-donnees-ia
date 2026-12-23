@@ -1,0 +1,11 @@
+titre: Des tables et des questions
+genre: liens
+
+ressource: Wikilivres, Introduction | https://fr.wikibooks.org/wiki/Programmation_SQL/Introduction | français | cours | CC BY-SA
+ressource: Software Carpentry, Selecting Data | https://swcarpentry.github.io/sql-novice-survey/01-select.html | anglais | cours | CC BY
+ressource: Data Carpentry, Introducing Databases and SQL | https://datacarpentry.github.io/sql-ecology-lesson/00-sql-introduction.html | anglais | cours | CC BY
+ressource: School of SRE, Relational Databases | https://linkedin.github.io/school-of-sre/level101/databases_sql/intro/ | anglais | cours | CC BY
+ressource: Learn X in Y minutes, SQL | https://learnxinyminutes.com/fr/sql/ | français | exemples | CC BY-SA
+ressource: Wikipédia, Structured Query Language | https://fr.wikipedia.org/wiki/Structured_Query_Language | français | article | CC BY-SA
+ressource: Wikipédia, Base de données relationnelle | https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle | français | article | CC BY-SA
+ressource: Wikipedia, SQL | https://en.wikipedia.org/wiki/SQL | anglais | article | CC BY-SA

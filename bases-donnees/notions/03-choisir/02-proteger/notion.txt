@@ -1,0 +1,10 @@
+titre: Sauvegarder et protéger
+genre: liens
+
+ressource: Wikilivres, Mysqldump | https://fr.wikibooks.org/wiki/MySQL/mysqldump | français | cours | CC BY-SA
+ressource: Wikilivres, Sécurité | https://fr.wikibooks.org/wiki/PostgreSQL/S%C3%A9curit%C3%A9 | français | cours | CC BY-SA
+ressource: School of SRE, Backup and Recovery | https://linkedin.github.io/school-of-sre/level101/databases_sql/backup_recovery/ | anglais | cours | CC BY
+ressource: tldr, mysqldump | https://github.com/tldr-pages/tldr/blob/main/pages/common/mysqldump.md | anglais | exemples | CC BY
+ressource: Wikipedia, Information security | https://en.wikipedia.org/wiki/Information_security | anglais | article | CC BY-SA
+ressource: OWASP Cheat Sheets, Database Security Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html | anglais | référence | CC BY-SA
+ressource: Documentation de SQLite, SQLite Backup API | https://sqlite.org/backup.html | anglais | référence | domaine public

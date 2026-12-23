@@ -1,0 +1,11 @@
+titre: Pourquoi une base
+genre: liens
+
+ressource: School of SRE, Key Concepts | https://linkedin.github.io/school-of-sre/level101/databases_sql/concepts/ | anglais | cours | CC BY
+ressource: Microsoft, Data Science for Beginners, Relational databases | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/2-Working-With-Data/05-relational-databases/README.md | anglais | cours | MIT
+ressource: Wikibooks, Database Design | https://en.wikibooks.org/wiki/Database_Design | anglais | cours | CC BY-SA
+ressource: Wikipédia, Base de données | https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Système de gestion de base de données | https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_gestion_de_base_de_donn%C3%A9es | français | article | CC BY-SA
+ressource: Wikipédia, Edgar Frank Codd | https://fr.wikipedia.org/wiki/Edgar_Frank_Codd | français | article | CC BY-SA
+ressource: Wikipedia, Database | https://en.wikipedia.org/wiki/Database | anglais | article | CC BY-SA
+ressource: Wikipedia, Relational model | https://en.wikipedia.org/wiki/Relational_model | anglais | article | CC BY-SA

@@ -1,0 +1,11 @@
+titre: Ajouter, corriger, effacer
+genre: liens
+
+ressource: Wikilivres, Langage de manipulation de données | https://fr.wikibooks.org/wiki/Programmation_SQL/Langage_de_manipulation_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Wikilivres, Manipulation de données | https://fr.wikibooks.org/wiki/MySQL/Manipulation_de_donn%C3%A9es | français | cours | CC BY-SA
+ressource: Software Carpentry, Creating and Modifying Data | https://swcarpentry.github.io/sql-novice-survey/09-create.html | anglais | cours | CC BY
+ressource: Wikibooks, Data Manipulation Language | https://en.wikibooks.org/wiki/Structured_Query_Language/Data_Manipulation_Language | anglais | cours | CC BY-SA
+ressource: Wikipedia, Insert (SQL) | https://en.wikipedia.org/wiki/Insert_(SQL) | anglais | article | CC BY-SA
+ressource: Wikipedia, Merge (SQL) | https://en.wikipedia.org/wiki/Merge_(SQL) | anglais | article | CC BY-SA
+ressource: Documentation de SQLite, INSERT | https://sqlite.org/lang_insert.html | anglais | référence | domaine public
+ressource: Documentation de SQLite, UPDATE | https://sqlite.org/lang_update.html | anglais | référence | domaine public
