@@ -2,7 +2,7 @@
 
 La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
 
-Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
+Dernière mise à jour : 25/12/2026. Licences lues sur ces pages :
 
 - https://genai.owasp.org/ : CC BY-SA, https://genai.owasp.org/llm-top-10/
 - https://github.com/microsoft/generative-ai-for-beginners/blob/main/ : MIT, https://github.com/microsoft/generative-ai-for-beginners

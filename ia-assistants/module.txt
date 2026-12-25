@@ -2,7 +2,7 @@ id: ia-assistants
 genre: cursus
 nom: Bien utiliser un assistant
 description: Poser une bonne question, et vérifier la réponse.
-version: 0.2.0
+version: 0.2.1
 base: 0.1.0
 groupe: demander | Bien demander
 groupe: verifier | Vérifier

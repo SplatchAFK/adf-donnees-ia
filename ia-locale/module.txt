@@ -2,7 +2,7 @@ id: ia-locale
 genre: cursus
 nom: Une IA sur ta machine
 description: Garder tes données chez toi.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: choisir | Choisir
 groupe: faire | Le faire tourner

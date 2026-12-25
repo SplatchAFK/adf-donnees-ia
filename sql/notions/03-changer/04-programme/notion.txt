@@ -7,5 +7,5 @@ ressource: Data Carpentry, Accessing SQLite Databases Using Python and Pandas | 
 ressource: Rosetta Code, Parameterized SQL statement | https://rosettacode.org/wiki/Parameterized_SQL_statement | anglais | exemples | GNU FDL
 ressource: Wikipédia, Injection SQL | https://fr.wikipedia.org/wiki/Injection_SQL | français | article | CC BY-SA
 ressource: Wikipédia, SQLite | https://fr.wikipedia.org/wiki/SQLite | français | article | CC BY-SA
-ressource: Documentation de Python, sqlite3 : Interface DB-API 2.0 pour bases de données SQLite | https://docs.python.org/fr/3.11/library/sqlite3.html | français | référence | PSF
+ressource: Documentation de Python, sqlite3 : Interface DB-API 2.0 pour bases de données SQLite | https://docs.python.org/fr/3.11/library/sqlite3.html | anglais | référence | PSF
 ressource: OWASP Cheat Sheets, SQL Injection Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html | anglais | référence | CC BY-SA

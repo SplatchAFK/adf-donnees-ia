@@ -1,8 +1,8 @@
 titre: Lui faire dire un secret
 genre: liens
 
-ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | français | cours | CC BY
 ressource: OWASP, IA générative, OWASP LLM02: 2025 Sensitive Information Disclosure | https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/ | anglais | cours | CC BY-SA
+ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | anglais | cours | CC BY
 ressource: Wikipédia, Confidentialité différentielle | https://fr.wikipedia.org/wiki/Confidentialit%C3%A9_diff%C3%A9rentielle | français | article | CC BY-SA
 ressource: Wikipedia, Differential privacy | https://en.wikipedia.org/wiki/Differential_privacy | anglais | article | CC BY-SA
 ressource: Wikipedia, Membership inference attack | https://en.wikipedia.org/wiki/Membership_inference_attack | anglais | article | CC BY-SA

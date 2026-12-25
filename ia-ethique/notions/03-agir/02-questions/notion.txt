@@ -1,9 +1,9 @@
 titre: Les bonnes questions avant d'utiliser un outil
 genre: liens
 
-ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | français | cours | CC BY
 ressource: Microsoft, AI for Beginners, Ethics | https://github.com/microsoft/AI-For-Beginners/blob/main/lessons/7-Ethics/README.md | anglais | cours | MIT
 ressource: Microsoft, Data Science for Beginners, Ethics | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/1-Introduction/02-ethics/README.md | anglais | cours | MIT
+ressource: Autodéfense contre la surveillance, EFF, Privacy Considerations with AI Tools | https://ssd.eff.org/fr/module/privacy-considerations-with-ai-tools | anglais | cours | CC BY
 ressource: Wikipédia, Principe de précaution | https://fr.wikipedia.org/wiki/Principe_de_pr%C3%A9caution | français | article | CC BY-SA
 ressource: Wikipedia, Algorithmic transparency | https://en.wikipedia.org/wiki/Algorithmic_transparency | anglais | article | CC BY-SA
 ressource: Wikipedia, Impact assessment | https://en.wikipedia.org/wiki/Impact_assessment | anglais | article | CC BY-SA
