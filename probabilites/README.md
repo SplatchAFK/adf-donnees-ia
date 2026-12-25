@@ -12,7 +12,7 @@ Il n'y a **aucun cours ici** : les notions sont des liens vers le travail des au
 | Exercism | MIT |
 | Programming Historian | CC BY |
 | Rosetta Code | GNU FDL |
-| Wikilivres | CC BY-SA |
+| Wikibooks | CC BY-SA |
 | Wikipedia | CC BY-SA |
 | Wikipédia | CC BY-SA |
 | Wikiversité | CC BY-SA |

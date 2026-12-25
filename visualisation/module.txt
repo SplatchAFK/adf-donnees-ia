@@ -2,7 +2,7 @@ id: visualisation
 genre: cursus
 nom: Montrer des données
 description: Un bon graphique évite un long discours.
-version: 0.1.1
+version: 0.1.2
 base: 0.1.0
 groupe: choisir | Choisir
 groupe: bien | Bien le faire

@@ -1,7 +1,7 @@
 titre: L'intuition se trompe
 genre: liens
 
-ressource: Wikilivres, Probabilité | https://fr.wikibooks.org/wiki/Statistiques/Probabilit%C3%A9 | français | cours | CC BY-SA
+ressource: Wikibooks, Conditional Probability | https://en.wikibooks.org/wiki/Probability/Conditional_Probability | anglais | cours | CC BY-SA
 ressource: Rosetta Code, Birthday problem | https://rosettacode.org/wiki/Birthday_problem | anglais | exemples | GNU FDL
 ressource: Wikipédia, Problème de Monty Hall | https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall | français | article | CC BY-SA
 ressource: Wikipédia, Paradoxe des anniversaires | https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires | français | article | CC BY-SA

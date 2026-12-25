@@ -1,7 +1,6 @@
 titre: Une chance sur combien
 genre: liens
 
-ressource: Wikilivres, Probabilité | https://fr.wikibooks.org/wiki/Statistiques/Probabilit%C3%A9 | français | cours | CC BY-SA
 ressource: Dive into Deep Learning, Probability and Statistics | https://d2l.ai/chapter_preliminaries/probability.html | anglais | cours | CC BY-SA
 ressource: Exercism, Personnage de D&D | https://exercism.org/fr/tracks/python/exercises/dnd-character | français | exercice | MIT
 ressource: Rosetta Code, Dice game probabilities | https://rosettacode.org/wiki/Dice_game_probabilities | anglais | exemples | GNU FDL

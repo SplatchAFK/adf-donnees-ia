@@ -2,7 +2,7 @@
 
 La sélection et le classement des liens ont été faits pour ce projet. Aucun texte, exercice ou image des sites cités n'est recopié : seuls le titre des pages et leur adresse apparaissent.
 
-Dernière mise à jour : 24/12/2026. Licences lues sur ces pages :
+Dernière mise à jour : 25/12/2026. Licences lues sur ces pages :
 
 - https://swcarpentry.github.io/r-novice-gapminder/ : CC BY, https://swcarpentry.github.io/r-novice-gapminder/LICENSE.html
 - https://exercism.org/fr/tracks/r/exercises/ : MIT, https://github.com/exercism/r/blob/main/LICENSE

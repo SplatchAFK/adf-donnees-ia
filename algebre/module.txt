@@ -2,7 +2,7 @@ id: algebre
 genre: cursus
 nom: L'algèbre utile
 description: Les lettres remplacent les nombres, rien de plus.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: lettres | Des lettres
 groupe: equations | Des équations

@@ -1,7 +1,6 @@
 titre: Quelle base pour quoi
 genre: liens
 
-ressource: Wikilivres, Sommaire | https://fr.wikibooks.org/wiki/PostgreSQL/Sommaire | français | cours | CC BY-SA
 ressource: School of SRE, NoSQL Concepts | https://linkedin.github.io/school-of-sre/level101/databases_nosql/intro/ | anglais | cours | CC BY
 ressource: School of SRE, Key Concepts | https://linkedin.github.io/school-of-sre/level101/databases_nosql/key_concepts/ | anglais | cours | CC BY
 ressource: Microsoft, Data Science for Beginners, Non relational | https://github.com/microsoft/Data-Science-For-Beginners/blob/main/2-Working-With-Data/06-non-relational/README.md | anglais | cours | MIT

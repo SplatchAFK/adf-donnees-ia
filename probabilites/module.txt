@@ -2,7 +2,7 @@ id: probabilites
 genre: cursus
 nom: Les probabilités
 description: Mesurer le hasard pour mieux décider.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0
 groupe: hasard | Mesurer le hasard
 groupe: predire | Prédire
