@@ -1,0 +1,10 @@
+titre: Les machines qui dessinent
+genre: liens
+
+ressource: Microsoft, Generative AI for Beginners, Building image applications | https://github.com/microsoft/generative-ai-for-beginners/blob/main/09-building-image-applications/README.md | anglais | cours | MIT
+ressource: Wikipédia, Stable Diffusion | https://fr.wikipedia.org/wiki/Stable_Diffusion | français | article | CC BY-SA
+ressource: Wikipédia, Intelligence artificielle générative | https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rative | français | article | CC BY-SA
+ressource: Wikipedia, Diffusion model | https://en.wikipedia.org/wiki/Diffusion_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Text-to-image model | https://en.wikipedia.org/wiki/Text-to-image_model | anglais | article | CC BY-SA
+ressource: Wikipedia, Generative AI | https://en.wikipedia.org/wiki/Generative_AI | anglais | article | CC BY-SA
+ressource: Wikipedia, AI art | https://en.wikipedia.org/wiki/AI_art | anglais | article | CC BY-SA

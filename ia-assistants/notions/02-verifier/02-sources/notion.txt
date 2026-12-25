@@ -1,0 +1,9 @@
+titre: Lui faire citer ses sources
+genre: liens
+
+ressource: Exposing the Invisible, le kit, Tirez les Choses au Clair : Les bases de la vérification des faits | https://kit.exposingtheinvisible.org/fr/fact-checking.html | français | cours | CC BY-SA
+ressource: Guide des requêtes, Factualité | https://www.promptingguide.ai/fr/risks/factuality | français | cours | MIT
+ressource: Microsoft, Generative AI for Beginners, Using generative ai responsibly | https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md | anglais | cours | MIT
+ressource: Wikipédia, Vérification des faits | https://fr.wikipedia.org/wiki/V%C3%A9rification_des_faits | français | article | CC BY-SA
+ressource: Wikipedia, Source criticism | https://en.wikipedia.org/wiki/Source_criticism | anglais | article | CC BY-SA
+ressource: Wikipedia, Citation | https://en.wikipedia.org/wiki/Citation | anglais | article | CC BY-SA
