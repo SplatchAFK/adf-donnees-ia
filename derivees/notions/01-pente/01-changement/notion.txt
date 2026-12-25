@@ -5,6 +5,6 @@ ressource: Wikiversité, Fonction dérivée | https://fr.wikiversity.org/wiki/Fo
 ressource: Active Calculus, Section 1.1 How do we measure velocity? | https://activecalculus.org/single/sec-1-1-vel.html | anglais | cours | CC BY-SA
 ressource: Wikipédia, Vitesse | https://fr.wikipedia.org/wiki/Vitesse | français | article | CC BY-SA
 ressource: Wikipédia, Dérivée | https://fr.wikipedia.org/wiki/D%C3%A9riv%C3%A9e | français | article | CC BY-SA
-ressource: Wikipédia, Taux de croissance économique | https://fr.wikipedia.org/wiki/Taux_de_croissance_%C3%A9conomique | français | article | CC BY-SA
+ressource: Wikipédia, Pente (mathématiques) | https://fr.wikipedia.org/wiki/Pente_(math%C3%A9matiques) | français | article | CC BY-SA
 ressource: Wikipedia, Derivative | https://en.wikipedia.org/wiki/Derivative | anglais | article | CC BY-SA
 ressource: Wikipedia, Rate (mathematics) | https://en.wikipedia.org/wiki/Rate_(mathematics) | anglais | article | CC BY-SA
